@@ -11,7 +11,7 @@
    "najgorszy": 140.0
   }
  },
- "przeliczonych": 82,
+ "przeliczonych": 44,
  "par_sprzecznych": {
   "monitor": 0,
   "pc": 0,
@@ -20,164 +20,217 @@
  "bez_podstawy": [],
  "zmiany": [
   {
-   "nazwa": "AOC Q27G41ZDF",
+   "nazwa": "Gigabyte MO27Q2A",
    "rodzaj": "monitor",
-   "podstawa": 5.84,
+   "podstawa": 7.57,
    "zmiany": {
     "value": [
-     69,
-     68
+     51,
+     49
+    ],
+    "overall": [
+     70,
+     69
     ]
    }
   },
   {
-   "nazwa": "MSI MAG 274QP QD-OLED X24",
+   "nazwa": "Gigabyte GO27Q24A",
    "rodzaj": "monitor",
-   "podstawa": 6.25,
+   "podstawa": 6.44,
    "zmiany": {
     "value": [
-     61,
-     64
+     74,
+     62
+    ],
+    "overall": [
+     76,
+     73
+    ]
+   }
+  },
+  {
+   "nazwa": "LG UltraGear 27GX704A-B",
+   "rodzaj": "monitor",
+   "podstawa": 7.35,
+   "zmiany": {
+    "value": [
+     64,
+     52
     ],
     "overall": [
      70,
-     71
+     67
     ]
    }
   },
   {
    "nazwa": "AOC Q27G4SRU",
    "rodzaj": "monitor",
-   "podstawa": 3.56,
+   "podstawa": 3.3,
    "zmiany": {
     "value": [
-     98,
-     94
+     94,
+     97
     ],
     "overall": [
-     82,
-     81
+     81,
+     82
     ]
    }
   },
   {
-   "nazwa": "AOC AGON PRO AG276QZD2",
+   "nazwa": "Gigabyte GO27Q24G",
    "rodzaj": "monitor",
-   "podstawa": 6.45,
+   "podstawa": 6.66,
    "zmiany": {
     "value": [
-     59,
-     62
+     62,
+     59
+    ],
+    "overall": [
+     69,
+     68
     ]
    }
   },
   {
    "nazwa": "Lenovo Legion Pro 27Q-10",
    "rodzaj": "monitor",
-   "podstawa": 7.46,
+   "podstawa": 7.44,
    "zmiany": {
     "value": [
-     59,
-     50
+     50,
+     51
     ],
     "overall": [
-     72,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC AGON PRO AG276QKD2",
-   "rodzaj": "monitor",
-   "podstawa": 5.77,
-   "zmiany": {
-    "value": [
-     71,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "LG UltraGear 27GS95QE-B",
-   "rodzaj": "monitor",
-   "podstawa": 10.9,
-   "zmiany": {
-    "value": [
-     13,
-     12
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer X27UF5bmiippruzx",
-   "rodzaj": "monitor",
-   "podstawa": 5.73,
-   "zmiany": {
-    "value": [
      69,
      70
     ]
    }
   },
   {
-   "nazwa": "Acer XV270UF3BMIIPRX",
+   "nazwa": "Acer CE270UXwmiipprx",
    "rodzaj": "monitor",
-   "podstawa": 3.11,
+   "podstawa": 7.25,
    "zmiany": {
     "value": [
-     100,
-     99
+     52,
+     53
+    ],
+    "overall": [
+     68,
+     69
     ]
    }
   },
   {
-   "nazwa": "AOC Agon Pro AG276QSG2 Pulsar",
+   "nazwa": "Gigabyte MO27Q3",
    "rodzaj": "monitor",
-   "podstawa": 9.86,
+   "podstawa": 5.55,
    "zmiany": {
     "value": [
-     22,
-     24
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
-   "rodzaj": "monitor",
-   "podstawa": 7.9,
-   "zmiany": {
-    "value": [
-     45,
-     46
+     74,
+     72
+    ],
+    "overall": [
+     80,
+     79
     ]
    }
   },
   {
    "nazwa": "ASUS ROG Strix XG27ACMEG",
    "rodzaj": "monitor",
-   "podstawa": 4.53,
+   "podstawa": 5.0,
    "zmiany": {
     "value": [
-     78,
-     83
+     83,
+     78
     ]
    }
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27AQME5F",
+   "nazwa": "ASUS ROG Strix XG27ACMES",
    "rodzaj": "monitor",
-   "podstawa": 4.27,
+   "podstawa": 3.92,
    "zmiany": {
     "value": [
-     85,
-     86
+     88,
+     90
+    ]
+   }
+  },
+  {
+   "nazwa": "Dell Alienware AW2725D QD-OLED",
+   "rodzaj": "monitor",
+   "podstawa": 5.92,
+   "zmiany": {
+    "value": [
+     66,
+     68
     ]
    }
   },
   {
    "nazwa": "Gigabyte Aorus FO27Q5P",
    "rodzaj": "monitor",
-   "podstawa": 6.63,
+   "podstawa": 7.52,
+   "zmiany": {
+    "value": [
+     60,
+     50
+    ]
+   }
+  },
+  {
+   "nazwa": "Minifire MFG27F4Q Pro",
+   "rodzaj": "monitor",
+   "podstawa": 3.8,
+   "zmiany": {
+    "value": [
+     77,
+     91
+    ]
+   }
+  },
+  {
+   "nazwa": "MSI 272QRF X36 Pulsar",
+   "rodzaj": "monitor",
+   "podstawa": 9.44,
+   "zmiany": {
+    "value": [
+     29,
+     28
+    ]
+   }
+  },
+  {
+   "nazwa": "MSI MAG 272QPW QD-OLED X28",
+   "rodzaj": "monitor",
+   "podstawa": 8.22,
+   "zmiany": {
+    "value": [
+     48,
+     42
+    ]
+   }
+  },
+  {
+   "nazwa": "Koorui G2721E",
+   "rodzaj": "monitor",
+   "podstawa": 5.18,
+   "zmiany": {
+    "value": [
+     75,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "HP Omen 27qs G2 AW3V0E9#ABB",
+   "rodzaj": "monitor",
+   "podstawa": 6.64,
    "zmiany": {
     "value": [
      59,
@@ -186,53 +239,64 @@
    }
   },
   {
-   "nazwa": "Minifire MFG27F4Q Pro",
+   "nazwa": "LG 27GS95QX-B",
    "rodzaj": "monitor",
-   "podstawa": 5.11,
+   "podstawa": 10.24,
    "zmiany": {
     "value": [
-     86,
-     77
+     22,
+     20
     ]
    }
   },
   {
-   "nazwa": "MSI 272QRF X36 Pulsar",
+   "nazwa": "MSI MAG 272QPDE QD-OLED X24",
    "rodzaj": "monitor",
-   "podstawa": 9.42,
+   "podstawa": 9.27,
    "zmiany": {
     "value": [
-     28,
-     29
+     33,
+     30
     ]
    }
   },
   {
-   "nazwa": "Samsung Odyssey OLED G6 G60SF LS27FG604SUXEN",
+   "nazwa": "Acer B247YD3bmiqprcuzxv",
    "rodzaj": "monitor",
-   "podstawa": 5.13,
+   "podstawa": 7.25,
    "zmiany": {
     "value": [
-     75,
-     76
+     35,
+     53
     ]
    }
   },
   {
-   "nazwa": "ViewSonic VX2738-2K",
+   "nazwa": "Acer B247YGbmiprx",
    "rodzaj": "monitor",
-   "podstawa": 3.0,
+   "podstawa": 5.01,
    "zmiany": {
     "value": [
-     97,
-     100
+     77,
+     78
     ]
    }
   },
   {
-   "nazwa": "ViewSonic VX27G32A-2K",
+   "nazwa": "Acer Nitro ED270P0bmipx",
    "rodzaj": "monitor",
-   "podstawa": 2.87,
+   "podstawa": 3.24,
+   "zmiany": {
+    "value": [
+     99,
+     97
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Nitro VG240YP6BMIPX",
+   "rodzaj": "monitor",
+   "podstawa": 3.02,
    "zmiany": {
     "value": [
      99,
@@ -241,185 +305,97 @@
    }
   },
   {
-   "nazwa": "MSI MAG 272QP QD-OLED X50",
+   "nazwa": "Acer Nitro VG270P6bmipx",
    "rodzaj": "monitor",
-   "podstawa": 5.92,
+   "podstawa": 3.82,
    "zmiany": {
     "value": [
-     67,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMES",
-   "rodzaj": "monitor",
-   "podstawa": 7.44,
-   "zmiany": {
-    "value": [
-     50,
-     51
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B247YD3bmiqprcuzxv",
-   "rodzaj": "monitor",
-   "podstawa": 8.83,
-   "zmiany": {
-    "value": [
-     42,
-     35
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B247YGbmiprx",
-   "rodzaj": "monitor",
-   "podstawa": 5.03,
-   "zmiany": {
-    "value": [
-     78,
-     77
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B247YGbmiqpruzx",
-   "rodzaj": "monitor",
-   "podstawa": 8.47,
-   "zmiany": {
-    "value": [
-     38,
-     39
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B277Gbmiqprzx",
-   "rodzaj": "monitor",
-   "podstawa": 7.62,
-   "zmiany": {
-    "value": [
-     48,
-     49
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B277KLBbmipruzx",
-   "rodzaj": "monitor",
-   "podstawa": 9.24,
-   "zmiany": {
-    "value": [
-     12,
-     31
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B277UGbemiqpruzx",
-   "rodzaj": "monitor",
-   "podstawa": 11.88,
-   "zmiany": {
-    "value": [
-     0,
-     1
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer CB2 CB272UGbmiiprx",
-   "rodzaj": "monitor",
-   "podstawa": 5.41,
-   "zmiany": {
-    "value": [
-     74,
-     73
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer KA272UGbmiipx",
-   "rodzaj": "monitor",
-   "podstawa": 6.26,
-   "zmiany": {
-    "value": [
-     63,
-     64
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Predator XB3 XB273KV5bmiiprx",
-   "rodzaj": "monitor",
-   "podstawa": 10.81,
-   "zmiany": {
-    "value": [
-     17,
-     13
+     92,
+     91
     ]
    }
   },
   {
    "nazwa": "Acer Vero B7 B247YGbmiqprzx",
    "rodzaj": "monitor",
-   "podstawa": 5.13,
+   "podstawa": 5.07,
    "zmiany": {
     "value": [
-     77,
-     76
+     76,
+     77
     ]
    }
   },
   {
    "nazwa": "Acer Vero B7 B277UGbmiiprzx",
    "rodzaj": "monitor",
-   "podstawa": 7.08,
+   "podstawa": 6.72,
    "zmiany": {
     "value": [
-     54,
-     55
+     55,
+     59
     ]
    }
   },
   {
-   "nazwa": "Acer Vero B7 B277UGbmiiqprzx",
+   "nazwa": "Acer XB273UX2BMIIPRX",
    "rodzaj": "monitor",
-   "podstawa": 7.1,
+   "podstawa": 3.42,
    "zmiany": {
     "value": [
-     57,
-     54
+     96,
+     95
     ]
    }
   },
   {
-   "nazwa": "AOC 24B3CF2",
+   "nazwa": "AOC 27B3HA2",
    "rodzaj": "monitor",
-   "podstawa": 5.21,
+   "podstawa": 4.39,
    "zmiany": {
     "value": [
-     74,
-     75
+     87,
+     85
     ]
    }
   },
   {
-   "nazwa": "AOC 24E4U",
+   "nazwa": "AOC 27G4HA",
    "rodzaj": "monitor",
-   "podstawa": 4.29,
+   "podstawa": 3.4,
    "zmiany": {
     "value": [
-     85,
-     86
+     95,
+     96
     ]
    }
   },
   {
-   "nazwa": "AOC 24G2U/BK",
+   "nazwa": "AOC Q27B36X",
    "rodzaj": "monitor",
-   "podstawa": 10.9,
+   "podstawa": 3.74,
+   "zmiany": {
+    "value": [
+     93,
+     92
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27E4U",
+   "rodzaj": "monitor",
+   "podstawa": 6.28,
+   "zmiany": {
+    "value": [
+     66,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC U27G4XM",
+   "rodzaj": "monitor",
+   "podstawa": 10.96,
    "zmiany": {
     "value": [
      11,
@@ -428,576 +404,134 @@
    }
   },
   {
-   "nazwa": "AOC 24P4U",
-   "rodzaj": "monitor",
-   "podstawa": 4.84,
-   "zmiany": {
-    "value": [
-     79,
-     80
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC 27E4U",
-   "rodzaj": "monitor",
-   "podstawa": 5.95,
-   "zmiany": {
-    "value": [
-     68,
-     67
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC 27G4X",
-   "rodzaj": "monitor",
-   "podstawa": 4.03,
-   "zmiany": {
-    "value": [
-     91,
-     89
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC C27G42FE",
-   "rodzaj": "monitor",
-   "podstawa": 3.09,
-   "zmiany": {
-    "value": [
-     100,
-     99
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC CQ32G4VE",
-   "rodzaj": "monitor",
-   "podstawa": 4.37,
-   "zmiany": {
-    "value": [
-     90,
-     85
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27E4CV",
-   "rodzaj": "monitor",
-   "podstawa": 8.64,
-   "zmiany": {
-    "value": [
-     29,
-     37
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27G42XE",
-   "rodzaj": "monitor",
-   "podstawa": 3.16,
-   "zmiany": {
-    "value": [
-     89,
-     98
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27G4XF",
-   "rodzaj": "monitor",
-   "podstawa": 3.16,
-   "zmiany": {
-    "value": [
-     95,
-     98
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC U27G4R",
-   "rodzaj": "monitor",
-   "podstawa": 7.34,
-   "zmiany": {
-    "value": [
-     57,
-     52
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock Phantom Gaming PG27QFT2A",
-   "rodzaj": "monitor",
-   "podstawa": 3.41,
-   "zmiany": {
-    "value": [
-     94,
-     95
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS Business VB279QG",
-   "rodzaj": "monitor",
-   "podstawa": 5.68,
-   "zmiany": {
-    "value": [
-     73,
-     70
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ProArt PA278CGV",
-   "rodzaj": "monitor",
-   "podstawa": 10.79,
-   "zmiany": {
-    "value": [
-     8,
-     13
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27ACS-W Gen2",
-   "rodzaj": "monitor",
-   "podstawa": 6.07,
-   "zmiany": {
-    "value": [
-     65,
-     66
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27WCS",
-   "rodzaj": "monitor",
-   "podstawa": 5.06,
-   "zmiany": {
-    "value": [
-     75,
-     77
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG32WCMS",
-   "rodzaj": "monitor",
-   "podstawa": 5.42,
-   "zmiany": {
-    "value": [
-     70,
-     73
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQA1A",
-   "rodzaj": "monitor",
-   "podstawa": 4.25,
-   "zmiany": {
-    "value": [
-     81,
-     86
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQL5A",
-   "rodzaj": "monitor",
-   "podstawa": 3.78,
-   "zmiany": {
-    "value": [
-     95,
-     91
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27UQ1A",
-   "rodzaj": "monitor",
-   "podstawa": 11.14,
-   "zmiany": {
-    "value": [
-     14,
-     10
-    ]
-   }
-  },
-  {
    "nazwa": "ASUS TUF Gaming VG27VQM",
    "rodzaj": "monitor",
-   "podstawa": 3.45,
+   "podstawa": 3.67,
    "zmiany": {
     "value": [
-     98,
-     95
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27WQ3B",
-   "rodzaj": "monitor",
-   "podstawa": 4.16,
-   "zmiany": {
-    "value": [
-     81,
-     87
+     95,
+     93
     ]
    }
   },
   {
    "nazwa": "ASUS VA249HG",
    "rodzaj": "monitor",
-   "podstawa": 3.77,
+   "podstawa": 4.18,
    "zmiany": {
     "value": [
-     95,
-     91
+     91,
+     87
     ]
    }
   },
   {
-   "nazwa": "ASUS VA249QG",
+   "nazwa": "ASUS VU249CFE-G",
    "rodzaj": "monitor",
-   "podstawa": 4.08,
+   "podstawa": 9.25,
    "zmiany": {
     "value": [
-     87,
-     88
+     32,
+     31
     ]
    }
   },
   {
-   "nazwa": "ASUS VA24DQFS",
+   "nazwa": "BenQ BL2490C",
    "rodzaj": "monitor",
-   "podstawa": 5.35,
+   "podstawa": 3.32,
    "zmiany": {
     "value": [
-     73,
-     74
+     97,
+     96
     ]
    }
   },
   {
-   "nazwa": "ASUS VA27DQFS",
+   "nazwa": "BenQ GW2790TC",
    "rodzaj": "monitor",
-   "podstawa": 6.99,
+   "podstawa": 4.34,
    "zmiany": {
     "value": [
-     42,
-     56
+     84,
+     85
     ]
    }
   },
   {
-   "nazwa": "ASUS VU249HFI-W",
+   "nazwa": "iiyama G-Master GB2741QSU-B1 Black Hawk",
    "rodzaj": "monitor",
-   "podstawa": 6.15,
-   "zmiany": {
-    "value": [
-     62,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VY249HF-W",
-   "rodzaj": "monitor",
-   "podstawa": 5.37,
-   "zmiany": {
-    "value": [
-     73,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ BL2790TC",
-   "rodzaj": "monitor",
-   "podstawa": 5.56,
-   "zmiany": {
-    "value": [
-     73,
-     72
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ GW2490T",
-   "rodzaj": "monitor",
-   "podstawa": 6.69,
-   "zmiany": {
-    "value": [
-     58,
-     59
-    ]
-   }
-  },
-  {
-   "nazwa": "iiyama G-Master G2741QSU-B1 Black Hawk",
-   "rodzaj": "monitor",
-   "podstawa": 4.37,
+   "podstawa": 4.85,
    "zmiany": {
     "value": [
      82,
-     85
+     79
     ]
    }
   },
   {
    "nazwa": "iiyama G-Master GB2771QSU-B1 Red Eagle",
    "rodzaj": "monitor",
-   "podstawa": 4.0,
+   "podstawa": 3.79,
    "zmiany": {
     "value": [
-     91,
-     89
+     89,
+     91
     ]
    }
   },
   {
    "nazwa": "Samsung LS27FG502SUXEN",
    "rodzaj": "monitor",
-   "podstawa": 9.68,
+   "podstawa": 8.28,
    "zmiany": {
     "value": [
-     41,
-     26
+     26,
+     41
     ]
    }
   },
   {
    "nazwa": "Samsung LS32CG552EUXEN",
    "rodzaj": "monitor",
-   "podstawa": 5.27,
+   "podstawa": 5.45,
    "zmiany": {
     "value": [
-     73,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS BE249QFK",
-   "rodzaj": "monitor",
-   "podstawa": 9.39,
-   "zmiany": {
-    "value": [
-     34,
-     29
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Vero CB243Y Ebemipruzxv",
-   "rodzaj": "monitor",
-   "podstawa": 7.91,
-   "zmiany": {
-    "value": [
-     46,
-     45
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung Odyssey G5 LS27HG552EUXEN",
-   "rodzaj": "monitor",
-   "podstawa": 3.88,
-   "zmiany": {
-    "value": [
-     92,
-     90
-    ]
-   }
-  },
-  {
-   "nazwa": "Utopiec (GoblinPC)",
-   "rodzaj": "pc",
-   "podstawa": 117.33,
-   "zmiany": {
-    "value": [
-     41,
-     32
-    ],
-    "overall": [
-     56,
-     53
-    ],
-    "ultra": [
-     35,
-     33
-    ]
-   }
-  },
-  {
-   "nazwa": "Utopiec (custom: 32GB RAM) (GoblinPC)",
-   "rodzaj": "pc",
-   "podstawa": 135.78,
-   "zmiany": {
-    "value": [
-     15,
-     6
-    ],
-    "overall": [
-     60,
-     57
-    ],
-    "ultra": [
-     43,
-     42
-    ]
-   }
-  },
-  {
-   "nazwa": "Goblin (GoblinPC)",
-   "rodzaj": "pc",
-   "podstawa": 139.25,
-   "zmiany": {
-    "value": [
-     7,
-     1
-    ],
-    "overall": [
-     59,
-     57
-    ],
-    "ultra": [
-     48,
-     47
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 124.39,
-   "zmiany": {
-    "value": [
-     24,
-     22
-    ],
-    "ultra": [
-     71,
-     70
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 136.3,
-   "zmiany": {
-    "value": [
-     10,
-     5
-    ],
-    "overall": [
-     64,
-     62
-    ],
-    "ultra": [
-     68,
-     67
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 104.85,
-   "zmiany": {
-    "value": [
-     52,
-     50
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 102.1,
-   "zmiany": {
-    "value": [
-     56,
-     54
-    ],
-    "overall": [
-     74,
-     73
-    ],
-    "ultra": [
-     62,
-     61
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 109.25,
-   "zmiany": {
-    "value": [
-     53,
-     44
-    ],
-    "overall": [
-     76,
-     73
-    ],
-    "ultra": [
      75,
      73
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 109.02,
+   "nazwa": "Amzfast AMZG27C1Q Pro",
+   "rodzaj": "monitor",
+   "podstawa": 4.58,
    "zmiany": {
     "value": [
-     46,
-     44
+     69,
+     82
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (6)",
-   "rodzaj": "pc",
-   "podstawa": 117.7,
+   "nazwa": "iiyama G-Master GB2771UHSU-B1 Red Eagle",
+   "rodzaj": "monitor",
+   "podstawa": 4.86,
    "zmiany": {
     "value": [
-     28,
-     32
-    ],
-    "overall": [
-     68,
-     69
-    ],
-    "ultra": [
-     70,
-     71
+     85,
+     79
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (7)",
-   "rodzaj": "pc",
-   "podstawa": 118.23,
+   "nazwa": "MSI MAG 321CQF E18",
+   "rodzaj": "monitor",
+   "podstawa": 7.31,
    "zmiany": {
     "value": [
-     27,
-     31
-    ],
-    "overall": [
-     68,
-     69
-    ],
-    "ultra": [
-     70,
-     71
+     53,
+     52
     ]
    }
   }

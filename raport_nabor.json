@@ -1,15 +1,9 @@
 {
- "dopisane_monitory": [
-  "LG UltraGear 27GS75Q-B",
-  "Samsung Odyssey G5 LS32HG550EUXEN"
+ "dopisane_monitory": [],
+ "dopisane_pc": [
+  "PlugNPlay | Ryzen 5 7500F, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD M.2, Krux Tano + 3 wentylatory reverse"
  ],
- "dopisane_pc": [],
- "uzupelnione": [
-  [
-   "Gigabyte GS27FC2",
-   "mediamarkt"
-  ]
- ],
+ "uzupelnione": [],
  "konflikty": [],
  "pominiete": [
   [
@@ -22,137 +16,141 @@
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 604 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 603 adresów w następnych przebiegach"
+  ],
+  [
+   "https://mediamarkt.pl/pl/product/_monitor-samsung-lcd-27-flat-180-hz-003ms-oled-czarny-168642665.html",
+   "tytuł karty nie jest nazwą modelu: 'Monitor SAMSUNG LCD 27 FLAT 180 HZ 0,03MS OLED Czarny'"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480520/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-i5-14400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575741/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480561/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575628/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480418/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575629/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480462/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575655/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480516/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575609/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480563/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575635/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480413/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575651/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480476/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575617/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480527/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575622/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480557/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575637/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480425/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575648/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480455/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575619/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480523/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575632/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480569/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575649/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480430/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575652/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480457/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575610/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480525/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575626/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600480567/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575650/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480426/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575659/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480469/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575674/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480518/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575689/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600480565/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575696/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480626/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575662/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480662/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575684/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-gaming-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600480696/",
+   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575691/",
    "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 161 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 132 adresów w następnych przebiegach"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 933, do sprawdzenia 629"
+   "monitor": "lista 931, do sprawdzenia 628"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 58, do sprawdzenia 3",
+   "monitor": "lista 55, do sprawdzenia 1",
    "pc": "lista 11, do sprawdzenia 0"
   },
   "plugnplay": {
-   "pc": "lista 78, do sprawdzenia 0"
+   "pc": "lista 79, do sprawdzenia 1"
   },
   "goblinpc": {
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 209, do sprawdzenia 186"
+   "pc": "lista 180, do sprawdzenia 157"
   }
  }
 }
