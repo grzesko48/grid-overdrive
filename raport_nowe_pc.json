@@ -1,8 +1,7 @@
 {
  "dopisane": [
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ (2)",
-  "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Signum 300 ARGB",
-  "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD, 850W, Night Hunter"
+  "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 ARGB (3)",
+  "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD, 850W, Pano 130"
  ],
  "pominiete": [
   [
@@ -324,6 +323,10 @@
   [
    "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
    "towar niedostępny"
+  ],
+  [
+   "Zestaw | Ryzen 7 9800X3D, RTX 5070 TI 16GB, 32GB DDR5, 1TB SSD, 850W, Lian Li V100",
+   "cena poza progiem: 12529 zł bez systemu, 13068 z Windowsem"
   ]
  ]
 }

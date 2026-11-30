@@ -1,11 +1,31 @@
 {
- "dopisane_monitory": [],
- "dopisane_pc": [
-  "PlugNPlay | Ryzen 5 7500F, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD M.2, Krux Tano + 3 wentylatory reverse"
+ "dopisane_monitory": [
+  "ASUS BE279QFK"
  ],
- "uzupelnione": [],
+ "dopisane_pc": [
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 7 7700, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 7 7800X3D, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (9)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (4)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (10)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (2)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (11)"
+ ],
+ "uzupelnione": [
+  [
+   "iiyama G-Master G2771HSU-B1 Red Eagle",
+   "mediamarkt"
+  ]
+ ],
  "konflikty": [],
  "pominiete": [
+  [
+   "https://www.morele.net/monitor-acer-v227qe3bipv-um-wv7ee-309-13809046/",
+   "przekątna 21.5\" poza zakresem 23.8–32\""
+  ],
   [
    "https://www.morele.net/monitor-acer-vg270kl1bmiipx-um-hv0ee-111-15784959/",
    "nie ma w sprzedaży (availability ≠ InStock)"
@@ -16,124 +36,80 @@
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 603 adresów w następnych przebiegach"
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_monitor-samsung-lcd-27-flat-180-hz-003ms-oled-czarny-168642665.html",
-   "tytuł karty nie jest nazwą modelu: 'Monitor SAMSUNG LCD 27 FLAT 180 HZ 0,03MS OLED Czarny'"
+   "limit pobrań (25 na sklep) — 605 adresów w następnych przebiegach"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-i5-14400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575741/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-aurora-ryzen-7-8700f-32gb-radeon-rx-9060-xt-1tb-m-2-pcie-windows-11-home-15600062/",
+   "brak pola „Moc” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575628/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-aurora-ryzen-7-9700x-32gb-radeon-rx-9060-xt-1tb-m-2-pcie-windows-11-home-15587822/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575629/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-aurora-ryzen-7-9700x-32gb-radeon-rx-9060-xt-2tb-m-2-pcie-windows-11-home-15587817/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575655/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-core-i5-14400f-16gb-rx-9060-xt-1tb-m-2-pcie-windows-11-home-15487433/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575609/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-core-i5-14400f-32gb-rx-9060-xt-1tb-m-2-pcie-windows-11-home-15491608/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575635/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-ryzen-5-7600-16gb-rx-9060xt-1tb-m-2-pcie-windows-11-home-15487677/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575651/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-ryzen-5-7600-32gb-rx-9060xt-1tb-m-2-pcie-windows-11-home-15491610/",
+   "brak pola „Moc” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575617/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-ryzen-5-9600x-32gb-rx-9060xt-1tb-m-2-pcie-windows-11-home-15573959/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575622/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-ryzen-7-7700-16gb-rx-9060xt-1tb-m-2-pcie-windows-11-home-15511723/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575637/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-gamer-ryzen-7-9700x-32gb-rx-9060-xt-2tb-m-2-pcie-windows-11-home-15573955/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575648/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-komputer-aurora-amd-ryzen-5-7500x3d-rx-9060xt-16gb-32gb-ram-1tb-ssd-wifi-w11h-15619957/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575619/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-komputer-gamer-amd-ryzen-5-7500x3d-rx-9060xt-16gb-32gb-ram-1tb-ssd-wifi-w11h-15619960/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575632/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-hiro-wingman-ryzen-7-9850x3d-32gb-rx-9060-xt-1tb-m-2-pcie-windows-11-home-15791768/",
+   "brak dysku SSD w specyfikacji"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575649/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-komfig-gamingowy-ryzen-5-7500-rx-9060-xt-32gb-ddr5-1tb-m2-600854501/",
+   "pamięć karty w tytule (32 GB) różni się od specyfikacji (8 GB)"
   ],
   [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575652/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575610/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575626/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-225f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-512-gb-ssd-windows-11-600575650/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575659/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575674/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575689/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575696/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575662/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575684/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
-  ],
-  [
-   "https://www.morele.net/komputer-error-gaming-pc-core-ultra-5-245kf-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-2-tb-ssd-windows-11-600575691/",
-   "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków"
+   "https://www.morele.net/komputer-komfig-gamingowy-ryzen-7-7700-rx-9060-xt-32gb-ddr5-2tb-m2-600854504/",
+   "pamięć karty w tytule (32 GB) różni się od specyfikacji (8 GB)"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 132 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 65 adresów w następnych przebiegach"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 931, do sprawdzenia 628"
+   "monitor": "lista 929, do sprawdzenia 630"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
@@ -144,13 +120,13 @@
    "pc": "lista 11, do sprawdzenia 0"
   },
   "plugnplay": {
-   "pc": "lista 79, do sprawdzenia 1"
+   "pc": "lista 79, do sprawdzenia 0"
   },
   "goblinpc": {
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 180, do sprawdzenia 157"
+   "pc": "lista 90, do sprawdzenia 90"
   }
  }
 }
