@@ -1,7 +1,10 @@
 {
  "dopisane": [
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 ARGB (3)",
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD, 850W, Pano 130"
+  "Zestaw | Ryzen 5 7600, RTX 5060 Ti 16GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
+  "Zestaw | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 500GB SSD, 650W, Pano 130R (2)",
+  "Zestaw | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 500GB SSD, 650W, Pano 130R (2) (custom: 32GB RAM)",
+  "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB, 850W",
+  "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB, 850W (custom: 32GB RAM)"
  ],
  "pominiete": [
   [
@@ -265,10 +268,6 @@
    "karta spoza słownika klas: 'RTX 3050 6GB' — dopisz ją do KLASA_GPU z klasą ustaloną na podstawie testów albo pomiń zestaw"
   ],
   [
-   "Zestaw | Intel Ultra 9 285K, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "cena poza progiem: 12889 zł bez systemu, 13428 z Windowsem"
-  ],
-  [
    "Zestaw | Intel Ultra 7 265KF, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
    "cena poza progiem: 12899 zł bez systemu, 13438 z Windowsem"
   ],
@@ -306,10 +305,14 @@
   ],
   [
    "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Fishtank Corona",
-   "cena poza progiem: 12529 zł bez systemu, 13068 z Windowsem"
+   "cena poza progiem: 12729 zł bez systemu, 13268 z Windowsem"
   ],
   [
    "Zestaw | Intel Ultra 5 250KF Plus, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Pure Base 501",
+   "towar niedostępny"
+  ],
+  [
+   "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
    "towar niedostępny"
   ],
   [

@@ -1,6 +1,6 @@
 {
- "katalog_pozycji": 870,
- "nasze_identyfikatory": 544,
+ "katalog_pozycji": 874,
+ "nasze_identyfikatory": 547,
  "zniknely": [
   {
    "id": "19716",
@@ -368,6 +368,12 @@
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR, 1TB SSD, 850W, Aquarius 8000",
    "cena": 9799,
    "url": "https://sklep.hard-pc.pl/p26508,zestaw-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr-1tb-ssd-850w-aquarius-8000.html"
+  },
+  {
+   "id": "26748",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
+   "cena": 6529,
+   "url": "https://sklep.hard-pc.pl/p26748,zestaw-ryzen-5-7500f-rtx-5060-ti-8gb-16gb-ddr5-1tb-ssd-650w-signum-300-argb.html"
   },
   {
    "id": "26777",
