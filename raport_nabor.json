@@ -1,37 +1,21 @@
 {
- "dopisane_monitory": [],
+ "dopisane_monitory": [
+  "ASUS TUF Gaming VG27AQE5A"
+ ],
  "dopisane_pc": [
-  "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (7)",
-  "Morele | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD (4)",
-  "Morele | Ryzen 7 8700F, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD (2)",
-  "Morele | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD",
-  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD",
-  "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD",
-  "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD (2)",
-  "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD",
-  "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (6)",
-  "Morele | Ryzen 7 7800X3D, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
-  "Morele | Ryzen 7 7800X3D, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (2)",
-  "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD (2)",
-  "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
-  "Morele | Core Ultra 5 225F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (8)",
-  "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
-  "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)"
+  "Morele | Core Ultra 5 245KF, RTX 5060 8GB, 16GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 9600X, RTX 5060 Ti 16GB, 32GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 7500X3D, RTX 5060 Ti 16GB, 32GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 1TB SSD",
+  "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD",
+  "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD (2)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD"
  ],
- "uzupelnione": [
-  [
-   "ASUS TUF Gaming VG27VQ3B",
-   "mediamarkt"
-  ]
- ],
+ "uzupelnione": [],
  "konflikty": [],
  "pominiete": [
   [
    "https://www.morele.net/monitor-acer-vg270kl1bmiipx-um-hv0ee-111-15784959/",
-   "nie ma w sprzedaży (availability ≠ InStock)"
-  ],
-  [
-   "https://www.morele.net/monitor-acer-xz323quz1bmiiprx-um-hx3ee-105-15541916/",
    "nie ma w sprzedaży (availability ≠ InStock)"
   ],
   [
@@ -40,64 +24,100 @@
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 593 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 595 adresów w następnych przebiegach"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-adax-draco-extreme-core-ultra-5-245kf-32gb-rx-9070-xt-1tb-m-2-pcie-windows-11-pro-600383414/",
-   "brak pola „Moc” w specyfikacji (sklep podaje: 'Brak danych')"
+   "https://www.morele.net/komputer-adronix-stormreaper-ryzen-5-8400f-16gb-rtx-5050-1tb-ssd-monitor-27-600137815/",
+   "pamięć RAM w tytule (16 GB) różni się od specyfikacji (32 GB)"
   ],
   [
-   "https://www.morele.net/komputer-adronix-arrow-storm-core-ultra-5-250k-plus-32gb-rtx-5060-ti-1tb-ssd-monitor-27-600560463/",
-   "brak pola „Model procesora” w specyfikacji"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292763/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-adronix-hellstorm-ryzen-5-7600x-32gb-rx-9060-xt-1tb-m-2-pcie-monitor-27-16238601/",
-   "pamięć RAM w tytule (32 GB) różni się od specyfikacji (16 GB)"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-1-tb-m-2-pcie-windows-11-pro-600296550/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-2-tb-m-2-pcie-windows-11-pro-600296502/",
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-2-tb-m-2-pcie-windows-11-pro-600296488/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-2-tb-m-2-pcie-windows-11-pro-600296490/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600296434/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600296439/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600296447/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-1-tb-m-2-pcie-windows-11-pro-600273006/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-1-tb-m-2-pcie-windows-11-pro-600293018/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-1-tb-m-2-pcie-windows-11-pro-600292949/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-1-tb-m-2-pcie-windows-11-pro-600296946/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-1-tb-m-2-pcie-windows-11-pro-600296947/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-1-tb-m-2-pcie-windows-11-pro-600297815/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600292875/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600292890/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600292892/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600296853/",
    "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 1898 adresów w następnych przebiegach"
-  ],
-  [
-   "https://www.morele.net/komputer-adronix-quantum-core-i7-14700f-32gb-rtx-5050-1tb-ssd-m-2-monitor-27-15847708/",
-   "cena 6399 zł poniżej progu 6500 zł"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600288351/",
-   "cena 6480 zł poniżej progu 6500 zł"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-14400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600288262/",
-   "cena 6260 zł poniżej progu 6500 zł"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-7500f-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600297034/",
-   "cena 6360 zł poniżej progu 6500 zł"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-7500f-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600297035/",
-   "cena 6360 zł poniżej progu 6500 zł"
+   "limit pobrań (25 na sklep) — 1446 adresów w następnych przebiegach"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 915, do sprawdzenia 618"
+   "monitor": "lista 914, do sprawdzenia 620"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 51, do sprawdzenia 1",
-   "pc": "lista 11, do sprawdzenia 0"
+   "monitor": "lista 50, do sprawdzenia 0",
+   "pc": "lista 12, do sprawdzenia 0"
   },
   "plugnplay": {
    "pc": "lista 79, do sprawdzenia 0"
@@ -106,7 +126,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 1981, do sprawdzenia 1923"
+   "pc": "lista 1506, do sprawdzenia 1471"
   }
  }
 }
