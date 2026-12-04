@@ -1,43 +1,31 @@
 {
  "dopisane_monitory": [
-  "ASUS 90LM0CS0-B01371",
-  "MSI MAG 272F X24"
+  "Lenovo 68F2GACBEU"
  ],
  "dopisane_pc": [
-  "MediaMarkt | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD",
-  "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (7)",
-  "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (7)",
-  "Morele | Ryzen 5 8400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (4)",
-  "Morele | Core i5-14400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (2)",
-  "Morele | Ryzen 5 7600X, RTX 5070 12GB, 32GB DDR5, 1TB SSD (3)",
-  "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (8)",
-  "Morele | Core i7-7700, RTX 5060 8GB, 32GB DDR5, 1TB SSD (2)",
-  "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (8)",
-  "Morele | Ryzen 5 7600X, RTX 5070 12GB, 32GB DDR5, 1TB SSD (4)",
-  "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (8)",
-  "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (9)",
-  "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (9)",
-  "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (9)",
-  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (2)"
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (2)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (2)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (12)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (5)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (3)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (2)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (2)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (2)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (5)"
  ],
- "uzupelnione": [
-  [
-   "ASUS TUF Gaming VG27AQME5F",
-   "mediamarkt"
-  ],
-  [
-   "AOC Q27G4ZD",
-   "mediamarkt"
-  ]
- ],
+ "uzupelnione": [],
  "konflikty": [],
  "pominiete": [
   [
    "https://www.morele.net/monitor-acer-vg270kl1bmiipx-um-hv0ee-111-15784959/",
-   "nie ma w sprzedaży (availability ≠ InStock)"
-  ],
-  [
-   "https://www.morele.net/monitor-acer-xz323quz1bmiiprx-um-hx3ee-105-15541916/",
    "nie ma w sprzedaży (availability ≠ InStock)"
   ],
   [
@@ -49,85 +37,61 @@
    "limit pobrań (25 na sklep) — 596 adresów w następnych przebiegach"
   ],
   [
-   "https://mediamarkt.pl/pl/product/_gaming-monitor-asus-tuf-gamingvg34wq5a-czarny-189953058.html",
-   "przekątna 34\" poza zakresem 23.8–32\""
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_monitor-arzopa-z3fc-szary-168989406.html",
-   "przekątna 16\" poza zakresem 23.8–32\""
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_monitor-asus-90lm0ci1-b01171-czarny-188744115.html",
-   "przekątna 34\" poza zakresem 23.8–32\""
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_monitor-samsung-27-led-odyssey-g6-s27fg606eu-czarny-187564424.html",
-   "rozdzielczość „brak” (wymagane FHD, QHD albo 4K)"
+   "https://mediamarkt.pl/pl/product/_monitor-lg-27g411a-b-czarny-165172768.html",
+   "tytuł karty nie jest nazwą modelu: 'Monitor LG 27\" UltraGear 27G411A-B.AEU IPS FHD 144Hz HDMI DP'"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-actina-view-core-ultra-5-250kf-16gb-rtx-5070-1tb-m-2-pcie-600011137/",
-   "procesor w specyfikacji (Core Ultra 5 250KF Plus) różni się od procesora w tytule (Core Ultra 5 250KF)"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600292793/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-adronix-nexus-storm-ryzen-5-8400f-16gb-rtx-5060-1tb-m-2-pcie-600137813/",
-   "pamięć RAM w tytule (16 GB) różni się od specyfikacji (32 GB)"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600292772/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-adronix-nexus-storm-ryzen-5-8400f-16gb-rtx-5060-1tb-ssd-m-2-monitor-27-600137811/",
-   "pamięć RAM w tytule (16 GB) różni się od specyfikacji (32 GB)"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600296051/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-adronix-pulse-core-i7-14700f-16gb-rtx-5060-1tb-ssd-monitor-27-600137824/",
-   "pamięć RAM w tytule (16 GB) różni się od specyfikacji (32 GB)"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292690/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600292283/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292692/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600292295/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292761/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600292303/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292265/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292267/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292272/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292765/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 1125 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 691 adresów w następnych przebiegach"
   ],
   [
-   "https://www.morele.net/komputer-actina-view-ryzen-5-8400f-16gb-rtx-5060-1tb-m-2-pcie-16224590/",
-   "cena 6389 zł poniżej progu 6500 zł"
+   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-7500f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600297724/",
+   "cena 6480 zł poniżej progu 6500 zł"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 916, do sprawdzenia 621"
+   "monitor": "lista 915, do sprawdzenia 621"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 59, do sprawdzenia 8",
-   "pc": "lista 12, do sprawdzenia 1"
+   "monitor": "lista 62, do sprawdzenia 2",
+   "pc": "lista 12, do sprawdzenia 0"
   },
   "plugnplay": {
    "pc": "lista 79, do sprawdzenia 0"
@@ -136,7 +100,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 1196, do sprawdzenia 1150"
+   "pc": "lista 764, do sprawdzenia 716"
   }
  }
 }
