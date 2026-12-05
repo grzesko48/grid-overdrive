@@ -11,7 +11,7 @@
    "najgorszy": 140.0
   }
  },
- "przeliczonych": 158,
+ "przeliczonych": 104,
  "par_sprzecznych": {
   "monitor": 0,
   "pc": 0,
@@ -20,113 +20,125 @@
  "bez_podstawy": [],
  "zmiany": [
   {
-   "nazwa": "Philips Evnia 27M2N3501PA/00",
-   "rodzaj": "monitor",
-   "podstawa": 3.1,
-   "zmiany": {
-    "value": [
-     97,
-     99
-    ]
-   }
-  },
-  {
    "nazwa": "Samsung Odyssey G6 LS27FG602EUXEN",
    "rodzaj": "monitor",
-   "podstawa": 3.33,
+   "podstawa": 3.2,
    "zmiany": {
     "value": [
-     97,
-     96
+     96,
+     98
+    ],
+    "overall": [
+     78,
+     79
     ]
    }
   },
   {
    "nazwa": "LG UltraGear 27GX704A-B",
    "rodzaj": "monitor",
-   "podstawa": 7.29,
+   "podstawa": 6.25,
    "zmiany": {
     "value": [
-     54,
-     52
+     52,
+     64
+    ],
+    "overall": [
+     67,
+     70
     ]
    }
   },
   {
    "nazwa": "MSI MAG 274QP QD-OLED X24",
    "rodzaj": "monitor",
-   "podstawa": 8.33,
+   "podstawa": 7.25,
    "zmiany": {
     "value": [
-     62,
-     41
+     41,
+     53
     ],
     "overall": [
-     71,
-     64
+     64,
+     68
     ]
    }
   },
   {
    "nazwa": "AOC Q27G4SRU",
    "rodzaj": "monitor",
-   "podstawa": 3.17,
+   "podstawa": 3.13,
    "zmiany": {
     "value": [
-     97,
-     98
+     98,
+     99
     ]
    }
   },
   {
-   "nazwa": "AOC AGON PRO AG276QZD2",
+   "nazwa": "Gigabyte GO27Q24G",
    "rodzaj": "monitor",
-   "podstawa": 6.66,
+   "podstawa": 7.8,
    "zmiany": {
     "value": [
-     58,
-     59
+     51,
+     47
     ],
     "overall": [
-     69,
-     70
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27G4ZD",
-   "rodzaj": "monitor",
-   "podstawa": 5.74,
-   "zmiany": {
-    "value": [
-     72,
-     70
+     65,
+     64
     ]
    }
   },
   {
    "nazwa": "Lenovo Legion Pro 27Q-10",
    "rodzaj": "monitor",
-   "podstawa": 6.66,
+   "podstawa": 7.42,
    "zmiany": {
     "value": [
-     51,
-     59
+     59,
+     51
     ],
     "overall": [
-     70,
-     72
+     72,
+     70
     ]
    }
   },
   {
    "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
    "rodzaj": "monitor",
-   "podstawa": 7.02,
+   "podstawa": 6.78,
    "zmiany": {
     "value": [
-     50,
-     55
+     55,
+     58
+    ],
+    "overall": [
+     67,
+     68
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27G4SDR",
+   "rodzaj": "monitor",
+   "podstawa": 5.46,
+   "zmiany": {
+    "value": [
+     72,
+     73
+    ]
+   }
+  },
+  {
+   "nazwa": "Gigabyte MO27Q28GR",
+   "rodzaj": "monitor",
+   "podstawa": 7.85,
+   "zmiany": {
+    "value": [
+     44,
+     46
     ],
     "overall": [
      66,
@@ -135,9 +147,134 @@
    }
   },
   {
-   "nazwa": "Acer CE270UXwmiipprx",
+   "nazwa": "LG UltraGear 27GS95QE-B",
    "rodzaj": "monitor",
-   "podstawa": 7.19,
+   "podstawa": 10.68,
+   "zmiany": {
+    "value": [
+     14,
+     15
+    ],
+    "overall": [
+     55,
+     56
+    ]
+   }
+  },
+  {
+   "nazwa": "ASRock Phantom Gaming PGO27QFS",
+   "rodzaj": "monitor",
+   "podstawa": 9.15,
+   "zmiany": {
+    "value": [
+     52,
+     32
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix Pulsar XG27AQNGV",
+   "rodzaj": "monitor",
+   "podstawa": 8.32,
+   "zmiany": {
+    "value": [
+     58,
+     41
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix QD-OLED XG27ACDNG",
+   "rodzaj": "monitor",
+   "podstawa": 7.15,
+   "zmiany": {
+    "value": [
+     53,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
+   "rodzaj": "monitor",
+   "podstawa": 7.84,
+   "zmiany": {
+    "value": [
+     51,
+     46
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQME5F",
+   "rodzaj": "monitor",
+   "podstawa": 4.11,
+   "zmiany": {
+    "value": [
+     86,
+     88
+    ]
+   }
+  },
+  {
+   "nazwa": "iiyama G-Master GOB2701QSC-B1 Titan Falcon Tandem OLED",
+   "rodzaj": "monitor",
+   "podstawa": 7.14,
+   "zmiany": {
+    "value": [
+     58,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "LC-Power LC-M27QO",
+   "rodzaj": "monitor",
+   "podstawa": 8.1,
+   "zmiany": {
+    "value": [
+     49,
+     43
+    ]
+   }
+  },
+  {
+   "nazwa": "MSI MAG 271QPX QD-OLED E2",
+   "rodzaj": "monitor",
+   "podstawa": 8.83,
+   "zmiany": {
+    "value": [
+     0,
+     35
+    ]
+   }
+  },
+  {
+   "nazwa": "Samsung Odyssey G6 OLED LS27DG600SUXEN",
+   "rodzaj": "monitor",
+   "podstawa": 6.69,
+   "zmiany": {
+    "value": [
+     58,
+     59
+    ]
+   }
+  },
+  {
+   "nazwa": "MSI MAG 272QP QD-OLED X50",
+   "rodzaj": "monitor",
+   "podstawa": 6.0,
+   "zmiany": {
+    "value": [
+     66,
+     67
+    ]
+   }
+  },
+  {
+   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
+   "rodzaj": "monitor",
+   "podstawa": 7.22,
    "zmiany": {
     "value": [
      54,
@@ -146,64 +283,9 @@
    }
   },
   {
-   "nazwa": "Acer XV270UF3BMIIPRX",
+   "nazwa": "Samsung OdysseyG60SD",
    "rodzaj": "monitor",
-   "podstawa": 3.96,
-   "zmiany": {
-    "value": [
-     99,
-     89
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Agon Pro AG276QSG2 Pulsar",
-   "rodzaj": "monitor",
-   "podstawa": 9.82,
-   "zmiany": {
-    "value": [
-     25,
-     24
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27ACDMS",
-   "rodzaj": "monitor",
-   "podstawa": 7.32,
-   "zmiany": {
-    "value": [
-     45,
-     52
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27ACDNG",
-   "rodzaj": "monitor",
-   "podstawa": 7.24,
-   "zmiany": {
-    "value": [
-     55,
-     53
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
-   "rodzaj": "monitor",
-   "podstawa": 7.4,
-   "zmiany": {
-    "value": [
-     45,
-     51
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDNG",
-   "rodzaj": "monitor",
-   "podstawa": 7.41,
+   "podstawa": 7.39,
    "zmiany": {
     "value": [
      52,
@@ -212,130 +294,504 @@
    }
   },
   {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
+   "nazwa": "MSI MAG 272QPDE QD-OLED X24",
    "rodzaj": "monitor",
-   "podstawa": 6.96,
+   "podstawa": 9.78,
    "zmiany": {
     "value": [
-     58,
-     56
+     26,
+     25
     ]
    }
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27AQM5F",
+   "nazwa": "Acer B247YGbemiqpruzx",
    "rodzaj": "monitor",
-   "podstawa": 4.04,
-   "zmiany": {
-    "value": [
-     90,
-     88
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQME5F",
-   "rodzaj": "monitor",
-   "podstawa": 4.22,
-   "zmiany": {
-    "value": [
-     90,
-     86
-    ]
-   }
-  },
-  {
-   "nazwa": "Dell Alienware AW2725D QD-OLED",
-   "rodzaj": "monitor",
-   "podstawa": 6.65,
-   "zmiany": {
-    "value": [
-     61,
-     59
-    ]
-   }
-  },
-  {
-   "nazwa": "Gigabyte Aorus FO27Q5P",
-   "rodzaj": "monitor",
-   "podstawa": 8.07,
-   "zmiany": {
-    "value": [
-     46,
-     44
-    ]
-   }
-  },
-  {
-   "nazwa": "LC-Power LC-M27QO",
-   "rodzaj": "monitor",
-   "podstawa": 7.63,
-   "zmiany": {
-    "value": [
-     48,
-     49
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI MAG 272QPW QD-OLED X28",
-   "rodzaj": "monitor",
-   "podstawa": 7.69,
+   "podstawa": 7.78,
    "zmiany": {
     "value": [
      54,
-     48
+     47
     ]
    }
   },
   {
-   "nazwa": "Samsung Odyssey G6 OLED LS27DG600SUXEN",
+   "nazwa": "Acer B247YGbmiprx",
    "rodzaj": "monitor",
-   "podstawa": 6.82,
+   "podstawa": 5.04,
    "zmiany": {
     "value": [
-     57,
-     58
+     78,
+     77
     ]
    }
   },
   {
-   "nazwa": "Samsung Odyssey G6 OLED LS27FG602SUXEN",
+   "nazwa": "Acer B277UGbemiqpruzx",
    "rodzaj": "monitor",
-   "podstawa": 5.6,
+   "podstawa": 11.84,
    "zmiany": {
     "value": [
-     67,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer B277UGbmiqpruzx",
+   "rodzaj": "monitor",
+   "podstawa": 10.98,
+   "zmiany": {
+    "value": [
+     12,
+     11
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer CB2 CB272UGbmiiprx",
+   "rodzaj": "monitor",
+   "podstawa": 5.36,
+   "zmiany": {
+    "value": [
+     73,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer CB272P6bmiprx",
+   "rodzaj": "monitor",
+   "podstawa": 4.33,
+   "zmiany": {
+    "value": [
+     81,
+     85
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer KA272UGbmiipx",
+   "rodzaj": "monitor",
+   "podstawa": 5.74,
+   "zmiany": {
+    "value": [
+     62,
+     70
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Nitro VG240YP6BMIPX",
+   "rodzaj": "monitor",
+   "podstawa": 3.08,
+   "zmiany": {
+    "value": [
+     100,
+     99
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Predator XB3 XB273KV4bmiiprx",
+   "rodzaj": "monitor",
+   "podstawa": 3.71,
+   "zmiany": {
+    "value": [
+     95,
+     92
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Vero B7 B247YGbmiprzx",
+   "rodzaj": "monitor",
+   "podstawa": 5.63,
+   "zmiany": {
+    "value": [
+     78,
      71
     ]
    }
   },
   {
-   "nazwa": "Samsung Odyssey OLED G6 G60SF LS27FG604SUXEN",
+   "nazwa": "Acer Vero B7 B277Gbmiprzx",
    "rodzaj": "monitor",
-   "podstawa": 4.9,
+   "podstawa": 7.4,
    "zmiany": {
     "value": [
-     76,
-     79
+     62,
+     51
     ]
    }
   },
   {
-   "nazwa": "Koorui G2721E",
+   "nazwa": "Acer Vero B7 B277UGbmiiprzx",
    "rodzaj": "monitor",
-   "podstawa": 5.56,
+   "podstawa": 7.05,
    "zmiany": {
     "value": [
-     76,
+     43,
+     55
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Vero B7 B277UGbmiiqprzx",
+   "rodzaj": "monitor",
+   "podstawa": 7.41,
+   "zmiany": {
+    "value": [
+     55,
+     51
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 24B3CF2",
+   "rodzaj": "monitor",
+   "podstawa": 5.72,
+   "zmiany": {
+    "value": [
+     75,
+     70
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 24B3HA2",
+   "rodzaj": "monitor",
+   "podstawa": 3.53,
+   "zmiany": {
+    "value": [
+     95,
+     94
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 24E4CV",
+   "rodzaj": "monitor",
+   "podstawa": 6.09,
+   "zmiany": {
+    "value": [
+     61,
+     66
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 24E4U",
+   "rodzaj": "monitor",
+   "podstawa": 4.26,
+   "zmiany": {
+    "value": [
+     85,
+     86
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 27E4CV",
+   "rodzaj": "monitor",
+   "podstawa": 6.38,
+   "zmiany": {
+    "value": [
+     67,
+     62
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 27E4U",
+   "rodzaj": "monitor",
+   "podstawa": 5.84,
+   "zmiany": {
+    "value": [
+     67,
+     68
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27E4CV",
+   "rodzaj": "monitor",
+   "podstawa": 9.3,
+   "zmiany": {
+    "value": [
+     34,
+     30
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27G4XF",
+   "rodzaj": "monitor",
+   "podstawa": 3.55,
+   "zmiany": {
+    "value": [
+     93,
+     94
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q32E4U",
+   "rodzaj": "monitor",
+   "podstawa": 11.06,
+   "zmiany": {
+    "value": [
+     11,
+     10
+    ]
+   }
+  },
+  {
+   "nazwa": "ASRock PG27FFS2E",
+   "rodzaj": "monitor",
+   "podstawa": 3.0,
+   "zmiany": {
+    "value": [
+     98,
+     100
+    ]
+   }
+  },
+  {
+   "nazwa": "ASRock Phantom Gaming PG27QFT1B",
+   "rodzaj": "monitor",
+   "podstawa": 4.13,
+   "zmiany": {
+    "value": [
+     88,
+     87
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS Eye Care Gaming VY249HGR",
+   "rodzaj": "monitor",
+   "podstawa": 4.58,
+   "zmiany": {
+    "value": [
+     83,
+     82
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG27ACSR",
+   "rodzaj": "monitor",
+   "podstawa": 5.28,
+   "zmiany": {
+    "value": [
+     68,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG32WCS",
+   "rodzaj": "monitor",
+   "podstawa": 9.08,
+   "zmiany": {
+    "value": [
+     33,
+     32
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG279Q3R",
+   "rodzaj": "monitor",
+   "podstawa": 3.32,
+   "zmiany": {
+    "value": [
+     88,
+     96
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG279Q5A",
+   "rodzaj": "monitor",
+   "podstawa": 3.45,
+   "zmiany": {
+    "value": [
+     97,
+     95
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQL3A",
+   "rodzaj": "monitor",
+   "podstawa": 7.38,
+   "zmiany": {
+    "value": [
+     39,
+     51
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQL5A",
+   "rodzaj": "monitor",
+   "podstawa": 4.0,
+   "zmiany": {
+    "value": [
+     83,
+     89
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27WQ3B",
+   "rodzaj": "monitor",
+   "podstawa": 5.49,
+   "zmiany": {
+    "value": [
+     73,
      72
     ]
    }
   },
   {
-   "nazwa": "MSI MAG 272QP QD-OLED X50",
+   "nazwa": "ASUS TUF Gaming VG328QA1A",
    "rodzaj": "monitor",
-   "podstawa": 6.02,
+   "podstawa": 4.96,
+   "zmiany": {
+    "value": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG32AQA1A",
+   "rodzaj": "monitor",
+   "podstawa": 7.05,
+   "zmiany": {
+    "value": [
+     56,
+     55
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS VA249QG",
+   "rodzaj": "monitor",
+   "podstawa": 4.98,
+   "zmiany": {
+    "value": [
+     85,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS VA249QGSE",
+   "rodzaj": "monitor",
+   "podstawa": 6.13,
+   "zmiany": {
+    "value": [
+     56,
+     65
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS VY249HF-W",
+   "rodzaj": "monitor",
+   "podstawa": 5.44,
+   "zmiany": {
+    "value": [
+     74,
+     73
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS VZ279HG",
+   "rodzaj": "monitor",
+   "podstawa": 6.12,
+   "zmiany": {
+    "value": [
+     66,
+     65
+    ]
+   }
+  },
+  {
+   "nazwa": "BenQ BL2490C",
+   "rodzaj": "monitor",
+   "podstawa": 3.35,
+   "zmiany": {
+    "value": [
+     97,
+     96
+    ]
+   }
+  },
+  {
+   "nazwa": "BenQ BL2790TC",
+   "rodzaj": "monitor",
+   "podstawa": 5.76,
+   "zmiany": {
+    "value": [
+     72,
+     69
+    ]
+   }
+  },
+  {
+   "nazwa": "BenQ GW2490P",
+   "rodzaj": "monitor",
+   "podstawa": 3.5,
+   "zmiany": {
+    "value": [
+     95,
+     94
+    ]
+   }
+  },
+  {
+   "nazwa": "iiyama G-Master G2741QSU-B1 Black Hawk",
+   "rodzaj": "monitor",
+   "podstawa": 4.37,
+   "zmiany": {
+    "value": [
+     82,
+     85
+    ]
+   }
+  },
+  {
+   "nazwa": "iiyama G-Master GB2741QSU-B1 Black Hawk",
+   "rodzaj": "monitor",
+   "podstawa": 4.65,
+   "zmiany": {
+    "value": [
+     79,
+     82
+    ]
+   }
+  },
+  {
+   "nazwa": "Samsung Odyssey G5 LS27CG552EUXEN",
+   "rodzaj": "monitor",
+   "podstawa": 3.93,
+   "zmiany": {
+    "value": [
+     84,
+     90
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC G4CQ32VE",
+   "rodzaj": "monitor",
+   "podstawa": 6.04,
    "zmiany": {
     "value": [
      67,
@@ -344,141 +800,9 @@
    }
   },
   {
-   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
+   "nazwa": "iiyama G-Master GB2771UHSU-B1 Red Eagle",
    "rodzaj": "monitor",
-   "podstawa": 7.13,
-   "zmiany": {
-    "value": [
-     55,
-     54
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung OdysseyG60SD",
-   "rodzaj": "monitor",
-   "podstawa": 7.31,
-   "zmiany": {
-    "value": [
-     53,
-     52
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI MAG 272QPDE QD-OLED X24",
-   "rodzaj": "monitor",
-   "podstawa": 9.62,
-   "zmiany": {
-    "value": [
-     23,
-     26
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B247YGbmiprx",
-   "rodzaj": "monitor",
-   "podstawa": 5.02,
-   "zmiany": {
-    "value": [
-     76,
-     78
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B248YEbemiqprcuzx",
-   "rodzaj": "monitor",
-   "podstawa": 10.02,
-   "zmiany": {
-    "value": [
-     21,
-     22
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B277UGbemiqpruzx",
-   "rodzaj": "monitor",
-   "podstawa": 11.87,
-   "zmiany": {
-    "value": [
-     2,
-     1
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer B277UGbmiqpruzx",
-   "rodzaj": "monitor",
-   "podstawa": 10.94,
-   "zmiany": {
-    "value": [
-     7,
-     12
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer ED320QUS3BMIIPX",
-   "rodzaj": "monitor",
-   "podstawa": 4.84,
-   "zmiany": {
-    "value": [
-     79,
-     80
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer KA272UGbmiipx",
-   "rodzaj": "monitor",
-   "podstawa": 6.41,
-   "zmiany": {
-    "value": [
-     61,
-     62
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Nitro ED270P0bmipx",
-   "rodzaj": "monitor",
-   "podstawa": 3.62,
-   "zmiany": {
-    "value": [
-     91,
-     93
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Predator XB3 XB273KV5bmiiprx",
-   "rodzaj": "monitor",
-   "podstawa": 10.72,
-   "zmiany": {
-    "value": [
-     12,
-     14
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Vero B7 B277Gbmiprzx",
-   "rodzaj": "monitor",
-   "podstawa": 6.4,
-   "zmiany": {
-    "value": [
-     60,
-     62
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC 24E4U",
-   "rodzaj": "monitor",
-   "podstawa": 4.32,
+   "podstawa": 4.33,
    "zmiany": {
     "value": [
      86,
@@ -487,227 +811,62 @@
    }
   },
   {
-   "nazwa": "AOC 27B3HA2",
+   "nazwa": "LG UltraGear G6 32G620B-B",
    "rodzaj": "monitor",
-   "podstawa": 4.49,
+   "podstawa": 6.8,
    "zmiany": {
     "value": [
-     85,
-     83
+     59,
+     58
     ]
    }
   },
   {
-   "nazwa": "AOC 27E4CV",
+   "nazwa": "MSI MAG 321CQF E18",
    "rodzaj": "monitor",
-   "podstawa": 5.97,
+   "podstawa": 7.13,
    "zmiany": {
     "value": [
-     60,
-     67
+     56,
+     54
     ]
    }
   },
   {
-   "nazwa": "AOC 27E4U",
+   "nazwa": "ASUS BE249QFK",
    "rodzaj": "monitor",
-   "podstawa": 5.94,
+   "podstawa": 9.35,
    "zmiany": {
     "value": [
-     68,
-     67
+     30,
+     29
     ]
    }
   },
   {
-   "nazwa": "AOC 27G4X",
+   "nazwa": "Acer Vero CB243Y Ebemipruzxv",
    "rodzaj": "monitor",
-   "podstawa": 3.93,
+   "podstawa": 9.99,
    "zmiany": {
     "value": [
-     89,
-     90
+     46,
+     22
     ]
    }
   },
   {
-   "nazwa": "AOC Q24G4RE",
+   "nazwa": "ASUS TUF Gaming VG27AQL5F",
    "rodzaj": "monitor",
-   "podstawa": 3.53,
+   "podstawa": 4.62,
    "zmiany": {
     "value": [
-     90,
-     94
+     80,
+     82
     ]
    }
   },
   {
-   "nazwa": "AOC Q27B36X",
-   "rodzaj": "monitor",
-   "podstawa": 3.96,
-   "zmiany": {
-    "value": [
-     90,
-     89
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27E4CV",
-   "rodzaj": "monitor",
-   "podstawa": 8.94,
-   "zmiany": {
-    "value": [
-     33,
-     34
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27G42XE",
-   "rodzaj": "monitor",
-   "podstawa": 3.16,
-   "zmiany": {
-    "value": [
-     93,
-     98
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27G4XF",
-   "rodzaj": "monitor",
-   "podstawa": 3.61,
-   "zmiany": {
-    "value": [
-     94,
-     93
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC U27G4XM",
-   "rodzaj": "monitor",
-   "podstawa": 14.25,
-   "zmiany": {
-    "value": [
-     12,
-     0
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock PG27FFS2E",
-   "rodzaj": "monitor",
-   "podstawa": 3.15,
-   "zmiany": {
-    "value": [
-     100,
-     98
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock Phantom Gaming PG32QF2B",
-   "rodzaj": "monitor",
-   "podstawa": 6.2,
-   "zmiany": {
-    "value": [
-     65,
-     64
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS Business VB249QG",
-   "rodzaj": "monitor",
-   "podstawa": 4.73,
-   "zmiany": {
-    "value": [
-     75,
-     81
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ProArt PA278CGV",
-   "rodzaj": "monitor",
-   "podstawa": 10.76,
-   "zmiany": {
-    "value": [
-     1,
-     14
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ProArt PA278QGV",
-   "rodzaj": "monitor",
-   "podstawa": 8.74,
-   "zmiany": {
-    "value": [
-     32,
-     36
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27ACSR",
-   "rodzaj": "monitor",
-   "podstawa": 5.88,
-   "zmiany": {
-    "value": [
-     70,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG32WCMS",
-   "rodzaj": "monitor",
-   "podstawa": 8.92,
-   "zmiany": {
-    "value": [
-     51,
-     34
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG259Q3A",
-   "rodzaj": "monitor",
-   "podstawa": 4.76,
-   "zmiany": {
-    "value": [
-     78,
-     80
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG279Q5A",
-   "rodzaj": "monitor",
-   "podstawa": 3.31,
-   "zmiany": {
-    "value": [
-     96,
-     97
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQL5A",
-   "rodzaj": "monitor",
-   "podstawa": 4.5,
-   "zmiany": {
-    "value": [
-     91,
-     83
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27VQ3B",
+   "nazwa": "Samsung Odyssey G5 LS27HG552EUXEN",
    "rodzaj": "monitor",
    "podstawa": 3.72,
    "zmiany": {
@@ -718,1418 +877,469 @@
    }
   },
   {
-   "nazwa": "ASUS TUF Gaming VG32AQA1A",
+   "nazwa": "LG UltraGear 27GS75Q-B",
    "rodzaj": "monitor",
-   "podstawa": 6.96,
-   "zmiany": {
-    "value": [
-     55,
-     56
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG32WQ3B",
-   "rodzaj": "monitor",
-   "podstawa": 5.18,
-   "zmiany": {
-    "value": [
-     77,
-     76
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA249HG",
-   "rodzaj": "monitor",
-   "podstawa": 4.31,
-   "zmiany": {
-    "value": [
-     86,
-     85
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA249QGSE",
-   "rodzaj": "monitor",
-   "podstawa": 6.92,
+   "podstawa": 7.04,
    "zmiany": {
     "value": [
      57,
-     56
+     55
     ]
    }
   },
   {
-   "nazwa": "ASUS VU249HFI-W",
-   "rodzaj": "monitor",
-   "podstawa": 6.11,
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, KRUX EXO",
+   "rodzaj": "pc",
+   "podstawa": 109.85,
    "zmiany": {
     "value": [
+     33,
+     43
+    ],
+    "overall": [
+     68,
+     71
+    ],
+    "ultra": [
+     57,
+     59
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, Zalman Z10",
+   "rodzaj": "pc",
+   "podstawa": 109.85,
+   "zmiany": {
+    "value": [
+     33,
+     43
+    ],
+    "overall": [
+     67,
+     70
+    ],
+    "ultra": [
+     57,
+     59
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, MSI M100R ARGB (2)",
+   "rodzaj": "pc",
+   "podstawa": 102.8,
+   "zmiany": {
+    "value": [
+     43,
+     53
+    ],
+    "overall": [
+     70,
+     73
+    ],
+    "ultra": [
+     59,
+     61
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, MSI M100R ARGB Biały",
+   "rodzaj": "pc",
+   "podstawa": 111.25,
+   "zmiany": {
+    "value": [
+     31,
+     41
+    ],
+    "overall": [
      66,
-     65
+     70
+    ],
+    "ultra": [
+     57,
+     59
     ]
    }
   },
   {
-   "nazwa": "ASUS VZ249HG",
-   "rodzaj": "monitor",
-   "podstawa": 4.01,
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, KRUX EXO Biały",
+   "rodzaj": "pc",
+   "podstawa": 115.48,
    "zmiany": {
     "value": [
-     90,
-     89
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VZ279HG",
-   "rodzaj": "monitor",
-   "podstawa": 6.1,
-   "zmiany": {
-    "value": [
-     71,
-     66
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ BL2490TC",
-   "rodzaj": "monitor",
-   "podstawa": 4.65,
-   "zmiany": {
-    "value": [
-     73,
-     82
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ BL2786TC",
-   "rodzaj": "monitor",
-   "podstawa": 6.99,
-   "zmiany": {
-    "value": [
-     32,
-     56
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ BL2790C",
-   "rodzaj": "monitor",
-   "podstawa": 3.96,
-   "zmiany": {
-    "value": [
-     82,
-     89
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ GW2490P",
-   "rodzaj": "monitor",
-   "podstawa": 3.44,
-   "zmiany": {
-    "value": [
-     93,
-     95
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ GW2491P",
-   "rodzaj": "monitor",
-   "podstawa": 3.21,
-   "zmiany": {
-    "value": [
-     99,
-     98
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ GW2790C",
-   "rodzaj": "monitor",
-   "podstawa": 3.16,
-   "zmiany": {
-    "value": [
-     97,
-     98
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung Odyssey G5 S27FG530EUX G53F",
-   "rodzaj": "monitor",
-   "podstawa": 3.1,
-   "zmiany": {
-    "value": [
-     96,
-     99
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung Odyssey G5 S27FG500SUX G50SF",
-   "rodzaj": "monitor",
-   "podstawa": 7.77,
-   "zmiany": {
-    "value": [
-     65,
-     47
-    ]
-   }
-  },
-  {
-   "nazwa": "iiyama G-Master G2741QSU-B1 Black Hawk",
-   "rodzaj": "monitor",
-   "podstawa": 4.58,
-   "zmiany": {
-    "value": [
-     85,
-     82
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung LS27FG502SUXEN",
-   "rodzaj": "monitor",
-   "podstawa": 9.3,
-   "zmiany": {
-    "value": [
-     41,
-     30
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung LS32CG552EUXEN",
-   "rodzaj": "monitor",
-   "podstawa": 5.08,
-   "zmiany": {
-    "value": [
-     78,
-     77
-    ]
-   }
-  },
-  {
-   "nazwa": "Samsung Odyssey G5 LS27CG552EUXEN",
-   "rodzaj": "monitor",
-   "podstawa": 4.48,
-   "zmiany": {
-    "value": [
-     86,
-     84
-    ]
-   }
-  },
-  {
-   "nazwa": "LG UltraGear 24GS60F-B",
-   "rodzaj": "monitor",
-   "podstawa": 2.49,
-   "zmiany": {
-    "value": [
-     98,
-     100
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC G4CQ32VE",
-   "rodzaj": "monitor",
-   "podstawa": 5.93,
-   "zmiany": {
-    "value": [
-     73,
-     67
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ Mobiuz EX271 9H.LNALA.TBE",
-   "rodzaj": "monitor",
-   "podstawa": 3.39,
-   "zmiany": {
-    "value": [
-     95,
-     96
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Monitor AOC LED 27 27B3HA2",
-   "rodzaj": "monitor",
-   "podstawa": 5.26,
-   "zmiany": {
-    "value": [
-     91,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ Mobiuz EX2710S",
-   "rodzaj": "monitor",
-   "podstawa": 5.02,
-   "zmiany": {
-    "value": [
-     61,
-     78
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC G4252E",
-   "rodzaj": "monitor",
-   "podstawa": 2.87,
-   "zmiany": {
-    "value": [
-     99,
-     100
-    ]
-   }
-  },
-  {
-   "nazwa": "LG 27GS60F",
-   "rodzaj": "monitor",
-   "podstawa": 2.49,
-   "zmiany": {
-    "value": [
-     98,
-     100
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI MAG 321CQF E18",
-   "rodzaj": "monitor",
-   "podstawa": 6.97,
-   "zmiany": {
-    "value": [
-     53,
-     56
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQL5F",
-   "rodzaj": "monitor",
-   "podstawa": 4.81,
-   "zmiany": {
-    "value": [
-     82,
-     80
-    ]
-   }
-  },
-  {
-   "nazwa": "LG UltraGear 27GS75Q-B",
-   "rodzaj": "monitor",
-   "podstawa": 6.89,
-   "zmiany": {
-    "value": [
-     58,
+     25,
+     35
+    ],
+    "overall": [
+     64,
+     68
+    ],
+    "ultra": [
+     55,
      57
     ]
    }
   },
   {
-   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 850W, V100R",
-   "rodzaj": "pc",
-   "podstawa": 105.69,
-   "zmiany": {
-    "value": [
-     52,
-     49
-    ],
-    "overall": [
-     67,
-     66
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Exo ARGB",
-   "rodzaj": "pc",
-   "podstawa": 116.02,
-   "zmiany": {
-    "value": [
-     38,
-     34
-    ],
-    "overall": [
-     72,
-     70
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R ARGB",
-   "rodzaj": "pc",
-   "podstawa": 116.4,
-   "zmiany": {
-    "value": [
-     37,
-     34
-    ],
-    "overall": [
-     71,
-     70
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 118.62,
-   "zmiany": {
-    "value": [
-     34,
-     31
-    ],
-    "ultra": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "rodzaj": "pc",
-   "podstawa": 122.83,
-   "zmiany": {
-    "value": [
-     28,
-     25
-    ],
-    "overall": [
-     70,
-     69
-    ],
-    "ultra": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 115.04,
-   "zmiany": {
-    "value": [
-     39,
-     36
-    ],
-    "overall": [
-     72,
-     71
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 117.26,
-   "zmiany": {
-    "value": [
-     36,
-     32
-    ],
-    "overall": [
-     71,
-     70
-    ],
-    "ultra": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir (2)",
-   "rodzaj": "pc",
-   "podstawa": 117.75,
-   "zmiany": {
-    "value": [
-     35,
-     32
-    ],
-    "overall": [
-     71,
-     70
-    ],
-    "ultra": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 115.28,
-   "zmiany": {
-    "value": [
-     39,
-     35
-    ],
-    "overall": [
-     73,
-     72
-    ],
-    "ultra": [
-     77,
-     76
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 123.43,
-   "zmiany": {
-    "value": [
-     27,
-     24
-    ],
-    "overall": [
-     68,
-     67
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel I7-14700KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 126.36,
-   "zmiany": {
-    "value": [
-     23,
-     19
-    ],
-    "overall": [
-     68,
-     66
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 121.18,
-   "zmiany": {
-    "value": [
-     30,
-     27
-    ],
-    "overall": [
-     70,
-     69
-    ],
-    "ultra": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 121.6,
-   "zmiany": {
-    "value": [
-     30,
-     26
-    ],
-    "overall": [
-     71,
-     70
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 120.81,
-   "zmiany": {
-    "value": [
-     31,
-     27
-    ],
-    "overall": [
-     71,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, MSI MAG Pano M100R PZ ARGB",
    "rodzaj": "pc",
    "podstawa": 116.89,
    "zmiany": {
     "value": [
-     37,
+     23,
      33
     ],
     "overall": [
-     71,
-     70
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 119.11,
-   "zmiany": {
-    "value": [
-     33,
-     30
-    ],
-    "overall": [
-     70,
-     69
+     64,
+     67
     ],
     "ultra": [
-     75,
-     74
+     55,
+     57
     ]
    }
   },
   {
-   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, Fractal Design North",
    "rodzaj": "pc",
-   "podstawa": 119.73,
+   "podstawa": 111.25,
    "zmiany": {
     "value": [
-     32,
-     29
-    ],
-    "overall": [
-     70,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 117.2,
-   "zmiany": {
-    "value": [
-     36,
-     33
-    ],
-    "overall": [
-     72,
-     71
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 125.16,
-   "zmiany": {
-    "value": [
-     25,
-     21
-    ],
-    "overall": [
-     68,
-     66
-    ],
-    "ultra": [
-     73,
-     72
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 123.23,
-   "zmiany": {
-    "value": [
-     27,
-     24
-    ],
-    "overall": [
-     69,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "rodzaj": "pc",
-   "podstawa": 115.93,
-   "zmiany": {
-    "value": [
-     38,
-     34
-    ],
-    "overall": [
-     73,
-     72
-    ],
-    "ultra": [
-     77,
-     76
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Flux Pro",
-   "rodzaj": "pc",
-   "podstawa": 116.15,
-   "zmiany": {
-    "value": [
-     38,
-     34
-    ],
-    "overall": [
-     72,
-     70
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 114.74,
-   "zmiany": {
-    "value": [
-     39,
-     36
-    ],
-    "overall": [
-     73,
-     72
-    ],
-    "ultra": [
-     77,
-     76
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
-   "rodzaj": "pc",
-   "podstawa": 123.19,
-   "zmiany": {
-    "value": [
-     27,
-     24
-    ],
-    "overall": [
-     69,
-     68
-    ],
-    "ultra": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 850W, Night Hunter",
-   "rodzaj": "pc",
-   "podstawa": 111.52,
-   "zmiany": {
-    "value": [
-     44,
+     31,
      41
     ],
     "overall": [
-     65,
-     64
+     66,
+     70
     ],
     "ultra": [
-     65,
-     64
+     57,
+     59
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, Krux Tano + 3 wentylatory reverse",
    "rodzaj": "pc",
-   "podstawa": 121.42,
+   "podstawa": 116.89,
    "zmiany": {
     "value": [
-     28,
+     23,
+     33
+    ],
+    "overall": [
+     64,
+     67
+    ],
+    "ultra": [
+     55,
+     57
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, ENDORFY ARX 700 Biały",
+   "rodzaj": "pc",
+   "podstawa": 121.11,
+   "zmiany": {
+    "value": [
+     17,
      27
     ],
     "overall": [
-     70,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 125.57,
-   "zmiany": {
-    "value": [
-     24,
-     21
-    ],
-    "overall": [
-     68,
-     67
-    ],
-    "ultra": [
-     74,
-     73
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 123.23,
-   "zmiany": {
-    "value": [
-     27,
-     24
-    ],
-    "overall": [
-     70,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
-   "rodzaj": "pc",
-   "podstawa": 125.45,
-   "zmiany": {
-    "value": [
-     24,
-     21
-    ],
-    "overall": [
-     68,
-     67
-    ],
-    "ultra": [
-     74,
-     73
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 136.49,
-   "zmiany": {
-    "value": [
-     8,
-     5
-    ],
-    "overall": [
-     65,
-     64
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Stellar Plus 5F",
-   "rodzaj": "pc",
-   "podstawa": 137.84,
-   "zmiany": {
-    "value": [
-     6,
-     3
-    ],
-    "overall": [
-     64,
-     63
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Night Hunter",
-   "rodzaj": "pc",
-   "podstawa": 139.63,
-   "zmiany": {
-    "value": [
-     7,
-     1
-    ],
-    "overall": [
      62,
-     60
+     65
     ],
     "ultra": [
-     70,
-     69
+     54,
+     56
     ]
    }
   },
   {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "nazwa": "PlugNPlay | Core Ultra 5 245KF, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, Krux Tano + 3 wentylatory reverse",
    "rodzaj": "pc",
-   "podstawa": 133.2,
+   "podstawa": 124.99,
    "zmiany": {
     "value": [
-     13,
-     10
+     12,
+     21
     ],
     "overall": [
-     64,
+     61,
      63
+    ],
+    "ultra": [
+     53,
+     55
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, Fractal Design North Biały",
+   "rodzaj": "pc",
+   "podstawa": 107.03,
+   "zmiany": {
+    "value": [
+     37,
+     47
+    ],
+    "overall": [
+     68,
+     71
+    ],
+    "ultra": [
+     58,
+     60
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, MSI M100R ARGB",
+   "rodzaj": "pc",
+   "podstawa": 105.62,
+   "zmiany": {
+    "value": [
+     39,
+     49
+    ],
+    "overall": [
+     69,
+     72
+    ],
+    "ultra": [
+     58,
+     60
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD NVMe, Thermalright A70 ARGB FAN",
+   "rodzaj": "pc",
+   "podstawa": 111.25,
+   "zmiany": {
+    "value": [
+     31,
+     41
+    ],
+    "overall": [
+     66,
+     70
+    ],
+    "ultra": [
+     57,
+     59
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
-   "podstawa": 126.06,
+   "podstawa": 125.23,
    "zmiany": {
     "value": [
-     22,
-     20
-    ],
-    "overall": [
-     68,
-     67
+     20,
+     21
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
+   "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 94.06,
+   "podstawa": 99.0,
    "zmiany": {
     "value": [
-     67,
-     66
-    ],
-    "overall": [
-     69,
-     68
+     60,
+     59
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 108.51,
+   "podstawa": 107.77,
    "zmiany": {
     "value": [
-     47,
-     45
+     45,
+     46
     ],
     "overall": [
-     74,
-     73
-    ],
-    "ultra": [
-     74,
-     73
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 94.81,
-   "zmiany": {
-    "value": [
-     67,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 108.78,
-   "zmiany": {
-    "value": [
-     46,
-     45
+     73,
+     74
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
-   "podstawa": 140.23,
+   "podstawa": 137.37,
    "zmiany": {
     "value": [
-     2,
-     0
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 108.19,
-   "zmiany": {
-    "value": [
-     48,
-     45
+     0,
+     4
     ],
     "overall": [
-     71,
-     70
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 102.24,
-   "zmiany": {
-    "value": [
-     56,
-     54
-    ],
-    "overall": [
-     74,
-     73
-    ],
-    "ultra": [
-     62,
-     61
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 110.85,
-   "zmiany": {
-    "value": [
-     44,
-     42
-    ],
-    "overall": [
-     73,
-     72
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 133.68,
-   "zmiany": {
-    "value": [
-     10,
-     9
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 132.49,
-   "zmiany": {
-    "value": [
-     12,
-     11
-    ],
-    "overall": [
-     65,
-     64
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 111.31,
-   "zmiany": {
-    "value": [
-     43,
-     41
-    ],
-    "ultra": [
-     74,
-     73
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 96.53,
-   "zmiany": {
-    "value": [
-     63,
+     61,
      62
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 750W, Hunter 3",
-   "rodzaj": "pc",
-   "podstawa": 117.11,
-   "zmiany": {
-    "value": [
-     36,
-     33
-    ],
-    "overall": [
-     62,
-     61
     ],
     "ultra": [
-     63,
-     62
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (4)",
-   "rodzaj": "pc",
-   "podstawa": 97.53,
-   "zmiany": {
-    "value": [
-     59,
-     61
-    ],
-    "overall": [
-     67,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 120.57,
-   "zmiany": {
-    "value": [
-     31,
-     28
-    ],
-    "overall": [
      66,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (5)",
-   "rodzaj": "pc",
-   "podstawa": 109.98,
-   "zmiany": {
-    "value": [
-     45,
-     43
-    ],
-    "overall": [
-     69,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
-   "rodzaj": "pc",
-   "podstawa": 96.65,
-   "zmiany": {
-    "value": [
-     65,
-     62
-    ],
-    "overall": [
-     69,
-     68
-    ],
-    "ultra": [
-     68,
      67
     ]
    }
   },
   {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
-   "podstawa": 109.75,
+   "podstawa": 104.01,
    "zmiany": {
     "value": [
-     47,
-     43
-    ],
-    "overall": [
-     75,
-     73
-    ],
-    "ultra": [
-     78,
-     77
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ (2)",
-   "rodzaj": "pc",
-   "podstawa": 124.62,
-   "zmiany": {
-    "value": [
-     25,
-     22
-    ],
-    "overall": [
-     69,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 ARGB (3)",
-   "rodzaj": "pc",
-   "podstawa": 136.83,
-   "zmiany": {
-    "value": [
-     8,
-     5
-    ],
-    "overall": [
-     65,
-     64
-    ],
-    "ultra": [
-     76,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 99.28,
-   "zmiany": {
-    "value": [
-     60,
-     58
-    ],
-    "ultra": [
-     56,
-     55
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 116.85,
-   "zmiany": {
-    "value": [
-     35,
-     33
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 110.45,
-   "zmiany": {
-    "value": [
-     44,
-     42
-    ],
-    "overall": [
-     75,
-     74
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD",
-   "rodzaj": "pc",
-   "podstawa": 97.61,
-   "zmiany": {
-    "value": [
-     58,
-     61
-    ],
-    "overall": [
-     68,
-     69
-    ],
-    "ultra": [
-     64,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (6)",
-   "rodzaj": "pc",
-   "podstawa": 118.44,
-   "zmiany": {
-    "value": [
-     32,
-     31
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 100.58,
-   "zmiany": {
-    "value": [
-     54,
-     56
-    ],
-    "overall": [
-     67,
-     68
-    ],
-    "ultra": [
-     63,
-     64
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 128.66,
-   "zmiany": {
-    "value": [
-     18,
-     16
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 104.06,
-   "zmiany": {
-    "value": [
-     53,
-     51
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 97.66,
-   "zmiany": {
-    "value": [
-     63,
-     60
-    ],
-    "overall": [
-     69,
-     68
-    ],
-    "ultra": [
-     72,
-     71
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 115.48,
-   "zmiany": {
-    "value": [
-     38,
-     35
-    ],
-    "overall": [
-     69,
-     68
-    ],
-    "ultra": [
-     65,
-     64
-    ]
-   }
-  },
-  {
-   "nazwa": "MediaMarkt | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 100.22,
-   "zmiany": {
-    "value": [
-     58,
-     57
-    ],
-    "overall": [
-     66,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (9)",
-   "rodzaj": "pc",
-   "podstawa": 118.45,
-   "zmiany": {
-    "value": [
-     33,
-     31
-    ],
-    "overall": [
-     65,
-     64
-    ],
-    "ultra": [
      52,
      51
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (2)",
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 123.23,
+   "podstawa": 101.82,
    "zmiany": {
     "value": [
-     27,
-     24
+     54,
+     55
     ],
     "overall": [
-     66,
+     73,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "podstawa": 110.23,
+   "zmiany": {
+    "value": [
+     42,
+     43
+    ],
+    "overall": [
+     72,
+     73
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
+   "rodzaj": "pc",
+   "podstawa": 130.7,
+   "zmiany": {
+    "value": [
+     9,
+     13
+    ],
+    "overall": [
+     64,
      65
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "podstawa": 131.77,
+   "zmiany": {
+    "value": [
+     11,
+     12
+    ],
+    "overall": [
+     64,
+     65
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "podstawa": 110.71,
+   "zmiany": {
+    "value": [
+     41,
+     42
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "podstawa": 95.91,
+   "zmiany": {
+    "value": [
+     62,
+     63
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "podstawa": 155.17,
+   "zmiany": {
+    "value": [
+     13,
+     0
+    ],
+    "overall": [
+     64,
+     60
     ],
     "ultra": [
-     63,
-     62
+     68,
+     65
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
+   "rodzaj": "pc",
+   "podstawa": 118.54,
+   "zmiany": {
+    "value": [
+     30,
+     31
+    ],
+    "overall": [
+     55,
+     56
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "podstawa": 136.68,
+   "zmiany": {
+    "value": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "nazwa": "MediaMarkt | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "podstawa": 101.41,
+   "zmiany": {
+    "value": [
+     57,
+     55
+    ],
+    "ultra": [
+     50,
+     49
     ]
    }
   }
