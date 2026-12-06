@@ -1,33 +1,29 @@
 {
- "dopisane_monitory": [
-  "Philips 27M2N3201PL/00 Evnia 3000"
- ],
+ "dopisane_monitory": [],
  "dopisane_pc": [
-  "Morele | Core i5-14400F, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD",
-  "Morele | Core i5-14400F, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD (2)",
-  "Morele | Core i5-14400F, RTX 5060 Ti 16GB, 64GB DDR5, 2TB SSD",
-  "Morele | Core i5-14400F, RTX 5060 Ti 16GB, 64GB DDR5, 2TB SSD (2)",
-  "Morele | Core i5-14400F, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
-  "Morele | Core i5-14400F, RTX 5070 12GB, 64GB DDR5, 1TB SSD (2)",
-  "Morele | Core i5-14400F, RTX 5070 12GB, 64GB DDR5, 2TB SSD",
-  "Morele | Core i5-14400F, RTX 5070 12GB, 64GB DDR5, 2TB SSD (2)",
-  "Morele | Core i7-12700KF, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD",
-  "Morele | Core i7-12700KF, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD (2)",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD (2)",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD (3)",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD (4)",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 2TB SSD",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 2TB SSD (2)",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 2TB SSD (3)",
-  "Morele | Core Ultra 5 225F, RTX 5060 Ti 16GB, 64GB DDR5, 2TB SSD (4)",
-  "Morele | Core Ultra 5 225F, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
-  "Morele | Core Ultra 5 225F, RTX 5070 12GB, 64GB DDR5, 1TB SSD (2)",
-  "Morele | Core Ultra 5 225F, RTX 5070 12GB, 64GB DDR5, 1TB SSD (3)",
-  "Morele | Core Ultra 5 225F, RTX 5070 12GB, 64GB DDR5, 1TB SSD (4)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
-  "Morele | Core Ultra 5 245KF, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD",
-  "Morele | Core Ultra 5 245KF, RTX 5060 Ti 16GB, 64GB DDR5, 1TB SSD (2)"
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (6)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (7)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (7)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (3)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (4)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
+  "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (4)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (2)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
+  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (11)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (12)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
+  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (7)"
  ],
  "uzupelnione": [],
  "konflikty": [],
@@ -37,20 +33,16 @@
    "nie ma w sprzedaży (availability ≠ InStock)"
   ],
   [
+   "https://www.morele.net/monitor-acer-xz323quz1bmiiprx-um-hx3ee-105-15541916/",
+   "nie ma w sprzedaży (availability ≠ InStock)"
+  ],
+  [
    "https://www.morele.net/monitor-asus-rog-strix-xg259cms-90lm0a40-b01370-13266797/",
    "nie ma w sprzedaży (availability ≠ InStock)"
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 591 adresów w następnych przebiegach"
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_gaming-monitor-lg-34g600a-b-czarny-161071027.html",
-   "przekątna 34\" poza zakresem 23.8–32\""
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_monitor-aoc-g4-q27xf-czarny-150714460.html",
-   "rozdzielczość „brak” (wymagane FHD, QHD albo 4K)"
+   "limit pobrań (25 na sklep) — 592 adresów w następnych przebiegach"
   ],
   [
    "https://goblinpc.pl/product/widmo",
@@ -58,20 +50,28 @@
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 290 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 155 adresów w następnych przebiegach"
+  ],
+  [
+   "https://www.morele.net/komputer-error-gaming-pc-core-i5-14400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-600575722/",
+   "cena 6475 zł poniżej progu 6500 zł"
+  ],
+  [
+   "https://www.morele.net/komputer-error-gaming-pc-core-i5-14400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-600575741/",
+   "cena 6480 zł poniżej progu 6500 zł"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 908, do sprawdzenia 616"
+   "monitor": "lista 910, do sprawdzenia 617"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 58, do sprawdzenia 3",
-   "pc": "lista 16, do sprawdzenia 0"
+   "monitor": "lista 60, do sprawdzenia 1",
+   "pc": "lista 20, do sprawdzenia 0"
   },
   "plugnplay": {
    "pc": "lista 79, do sprawdzenia 0"
@@ -80,7 +80,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 315, do sprawdzenia 315"
+   "pc": "lista 180, do sprawdzenia 180"
   }
  }
 }
