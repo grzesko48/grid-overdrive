@@ -11,7 +11,7 @@
    "najgorszy": 140.0
   }
  },
- "przeliczonych": 31,
+ "przeliczonych": 34,
  "par_sprzecznych": {
   "monitor": 0,
   "pc": 0,
@@ -22,205 +22,257 @@
   {
    "nazwa": "MSI MAG 274QP QD-OLED X24",
    "rodzaj": "monitor",
-   "podstawa": 6.5,
+   "podstawa": 6.9,
    "zmiany": {
     "value": [
-     53,
-     61
+     61,
+     57
     ],
     "overall": [
-     68,
-     70
+     70,
+     69
     ]
    }
   },
   {
-   "nazwa": "Gigabyte MO27Q3",
+   "nazwa": "AOC AGON PRO AG276QZD2",
    "rodzaj": "monitor",
-   "podstawa": 5.55,
+   "podstawa": 6.76,
+   "zmiany": {
+    "value": [
+     59,
+     58
+    ],
+    "overall": [
+     70,
+     69
+    ]
+   }
+  },
+  {
+   "nazwa": "Lenovo Legion Pro 27Q-10",
+   "rodzaj": "monitor",
+   "podstawa": 7.13,
+   "zmiany": {
+    "value": [
+     51,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
+   "rodzaj": "monitor",
+   "podstawa": 6.96,
+   "zmiany": {
+    "value": [
+     58,
+     56
+    ]
+   }
+  },
+  {
+   "nazwa": "MSI MAG 271QP QD-OLED X28",
+   "rodzaj": "monitor",
+   "podstawa": 8.0,
+   "zmiany": {
+    "value": [
+     54,
+     44
+    ],
+    "overall": [
+     70,
+     67
+    ]
+   }
+  },
+  {
+   "nazwa": "Gigabyte MO27Q28GR",
+   "rodzaj": "monitor",
+   "podstawa": 8.03,
+   "zmiany": {
+    "value": [
+     46,
+     44
+    ],
+    "overall": [
+     67,
+     66
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Predator XB273UF5bmiiprzx",
+   "rodzaj": "monitor",
+   "podstawa": 5.41,
+   "zmiany": {
+    "value": [
+     75,
+     73
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer X27UF5bmiippruzx",
+   "rodzaj": "monitor",
+   "podstawa": 7.18,
    "zmiany": {
     "value": [
      70,
-     72
-    ],
-    "overall": [
-     78,
-     79
+     54
     ]
    }
   },
   {
    "nazwa": "Acer XV270UF3BMIIPRX",
    "rodzaj": "monitor",
-   "podstawa": 3.1,
+   "podstawa": 3.27,
    "zmiany": {
     "value": [
-     89,
-     99
+     99,
+     97
     ]
    }
   },
   {
-   "nazwa": "AOC Agon Pro AG276QSG2 Pulsar",
+   "nazwa": "ASRock Phantom Gaming PGO27QFS",
    "rodzaj": "monitor",
-   "podstawa": 9.79,
+   "podstawa": 7.32,
    "zmiany": {
     "value": [
-     24,
-     25
+     32,
+     52
     ]
    }
   },
   {
-   "nazwa": "Gigabyte Aorus FO27Q5P",
+   "nazwa": "ASUS ROG Strix Pulsar XG27AQNGV",
    "rodzaj": "monitor",
-   "podstawa": 7.97,
+   "podstawa": 7.42,
    "zmiany": {
     "value": [
-     44,
-     45
+     41,
+     51
     ]
    }
   },
   {
-   "nazwa": "MSI 272QRF X36 Pulsar",
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
    "rodzaj": "monitor",
-   "podstawa": 9.35,
+   "podstawa": 7.1,
    "zmiany": {
     "value": [
-     30,
-     29
+     56,
+     54
     ]
    }
   },
   {
-   "nazwa": "Samsung Odyssey G6 OLED LS27DG600SUXEN",
+   "nazwa": "Lenovo Legion 27Q-2c 67EFGAC1EU",
    "rodzaj": "monitor",
-   "podstawa": 6.83,
+   "podstawa": 3.54,
    "zmiany": {
     "value": [
-     59,
-     57
+     95,
+     94
     ]
    }
   },
   {
-   "nazwa": "Samsung Odyssey OLED G6 G60SF LS27FG604SUXEN",
+   "nazwa": "MSI MAG 272QPW QD-OLED X28",
    "rodzaj": "monitor",
-   "podstawa": 5.1,
+   "podstawa": 7.73,
    "zmiany": {
     "value": [
-     79,
-     77
+     48,
+     47
     ]
    }
   },
   {
-   "nazwa": "HP Omen 27qs G2 AW3V0E9#ABB",
+   "nazwa": "Koorui G2721E",
    "rodzaj": "monitor",
-   "podstawa": 5.77,
+   "podstawa": 5.15,
    "zmiany": {
     "value": [
-     60,
-     69
+     72,
+     76
     ]
    }
   },
   {
    "nazwa": "LG 27GS95QX-B",
    "rodzaj": "monitor",
-   "podstawa": 10.12,
+   "podstawa": 10.45,
    "zmiany": {
     "value": [
-     20,
-     21
+     21,
+     17
     ]
    }
   },
   {
    "nazwa": "MSI MAG 272QPDE QD-OLED X24",
    "rodzaj": "monitor",
-   "podstawa": 9.32,
+   "podstawa": 11.05,
    "zmiany": {
     "value": [
-     25,
-     30
+     30,
+     11
     ]
    }
   },
   {
-   "nazwa": "Acer Predator XB3 XB273KV4bmiiprx",
+   "nazwa": "Acer B277KLBbmiiprzx",
    "rodzaj": "monitor",
-   "podstawa": 3.61,
+   "podstawa": 9.0,
    "zmiany": {
     "value": [
-     92,
-     93
+     34,
+     33
     ]
    }
   },
   {
-   "nazwa": "Acer XB253QFbmiiprx",
+   "nazwa": "Acer B277UGbemiqpruzx",
    "rodzaj": "monitor",
-   "podstawa": 2.82,
+   "podstawa": 11.22,
    "zmiany": {
     "value": [
-     99,
-     100
+     2,
+     9
     ]
    }
   },
   {
    "nazwa": "Acer XB273UX2BMIIPRX",
    "rodzaj": "monitor",
-   "podstawa": 2.61,
+   "podstawa": 3.31,
    "zmiany": {
     "value": [
-     96,
-     100
+     100,
+     97
     ]
    }
   },
   {
-   "nazwa": "Alienware AW3226DM",
+   "nazwa": "AOC CQ32G4VE",
    "rodzaj": "monitor",
-   "podstawa": 5.13,
+   "podstawa": 5.21,
    "zmiany": {
     "value": [
-     77,
-     76
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC 27E4CV",
-   "rodzaj": "monitor",
-   "podstawa": 5.96,
-   "zmiany": {
-    "value": [
-     62,
-     67
+     83,
+     75
     ]
    }
   },
   {
    "nazwa": "AOC Q24B36X",
    "rodzaj": "monitor",
-   "podstawa": 3.31,
+   "podstawa": 3.79,
    "zmiany": {
     "value": [
-     91,
-     97
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27B36X",
-   "rodzaj": "monitor",
-   "podstawa": 3.81,
-   "zmiany": {
-    "value": [
-     89,
+     97,
      91
     ]
    }
@@ -228,143 +280,132 @@
   {
    "nazwa": "AOC Q27E4CV",
    "rodzaj": "monitor",
-   "podstawa": 8.88,
+   "podstawa": 9.03,
    "zmiany": {
     "value": [
-     30,
-     35
+     35,
+     33
     ]
    }
   },
   {
-   "nazwa": "AOC Q27E4U",
+   "nazwa": "AOC Q27G42XE",
    "rodzaj": "monitor",
-   "podstawa": 6.16,
+   "podstawa": 3.98,
    "zmiany": {
     "value": [
-     64,
-     65
+     98,
+     89
     ]
    }
   },
   {
-   "nazwa": "ASRock Phantom Gaming PG27QFT2A",
+   "nazwa": "AOC U27G4R",
    "rodzaj": "monitor",
-   "podstawa": 3.41,
+   "podstawa": 8.97,
    "zmiany": {
     "value": [
-     97,
-     95
+     27,
+     34
     ]
    }
   },
   {
-   "nazwa": "ASUS ROG Strix XG259QNS",
+   "nazwa": "ASUS ROG Strix XG32WCMS",
    "rodzaj": "monitor",
-   "podstawa": 5.18,
+   "podstawa": 6.71,
    "zmiany": {
     "value": [
-     70,
-     76
+     34,
+     59
     ]
    }
   },
   {
-   "nazwa": "ASUS ROG Strix XG32WCS",
+   "nazwa": "ASUS TUF Gaming VG32VQM5B",
    "rodzaj": "monitor",
-   "podstawa": 7.68,
+   "podstawa": 4.78,
    "zmiany": {
     "value": [
-     32,
-     48
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA249HG",
-   "rodzaj": "monitor",
-   "podstawa": 4.18,
-   "zmiany": {
-    "value": [
-     85,
-     87
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA249QG",
-   "rodzaj": "monitor",
-   "podstawa": 4.17,
-   "zmiany": {
-    "value": [
-     78,
-     87
+     90,
+     80
     ]
    }
   },
   {
    "nazwa": "ASUS VA24DQFS",
    "rodzaj": "monitor",
-   "podstawa": 5.41,
+   "podstawa": 5.37,
    "zmiany": {
     "value": [
-     74,
-     73
+     73,
+     74
     ]
    }
   },
   {
-   "nazwa": "iiyama G-Master G2741QSU-B1 Black Hawk",
+   "nazwa": "ASUS VU249CFE-G",
    "rodzaj": "monitor",
-   "podstawa": 4.58,
+   "podstawa": 9.27,
    "zmiany": {
     "value": [
-     85,
-     82
+     31,
+     30
     ]
    }
   },
   {
-   "nazwa": "iiyama G-Master GB2741QSU-B1 Black Hawk",
+   "nazwa": "BenQ EW270Q",
    "rodzaj": "monitor",
-   "podstawa": 4.85,
+   "podstawa": 4.4,
    "zmiany": {
     "value": [
-     82,
-     79
-    ]
-   }
-  },
-  {
-   "nazwa": "iiyama G-Master GB3295QSU-B1 Gold Phoenix",
-   "rodzaj": "monitor",
-   "podstawa": 5.07,
-   "zmiany": {
-    "value": [
-     84,
-     77
+     86,
+     84
     ]
    }
   },
   {
    "nazwa": "LG UltraGear 32G600A-B",
    "rodzaj": "monitor",
-   "podstawa": 4.8,
+   "podstawa": 6.0,
    "zmiany": {
     "value": [
-     81,
-     80
+     80,
+     67
+    ]
+   }
+  },
+  {
+   "nazwa": "LG UltraGear 24GS60F-B",
+   "rodzaj": "monitor",
+   "podstawa": 3.22,
+   "zmiany": {
+    "value": [
+     100,
+     98
+    ]
+   }
+  },
+  {
+   "nazwa": "LG 27GS60F",
+   "rodzaj": "monitor",
+   "podstawa": 3.22,
+   "zmiany": {
+    "value": [
+     100,
+     98
     ]
    }
   },
   {
    "nazwa": "MSI MAG 321CQF E18",
    "rodzaj": "monitor",
-   "podstawa": 7.01,
+   "podstawa": 7.26,
    "zmiany": {
     "value": [
-     54,
-     55
+     55,
+     53
     ]
    }
   }

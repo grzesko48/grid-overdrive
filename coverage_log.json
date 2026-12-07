@@ -3714,5 +3714,52 @@
     "adresow": 438
    }
   }
+ },
+ {
+  "data": "7 grudnia 2026",
+  "pobrano": {
+   "ok": 2111,
+   "brak_ceny": 0,
+   "wycofany": 48,
+   "zablokowane": 0,
+   "robots": 0,
+   "blad": 465
+  },
+  "pokrycie_proc": 80,
+  "zmian_cen": 89,
+  "wg_sklepu": {
+   "goblinpc": {
+    "ok": 3,
+    "adresow": 3
+   },
+   "hardpc": {
+    "ok": 551,
+    "adresow": 551
+   },
+   "mediaexpert": {
+    "ok": 0,
+    "adresow": 19
+   },
+   "mediamarkt": {
+    "ok": 146,
+    "adresow": 148
+   },
+   "morele": {
+    "ok": 1380,
+    "adresow": 1380
+   },
+   "plugnplay": {
+    "ok": 79,
+    "adresow": 79
+   },
+   "rtveuroagd": {
+    "ok": 0,
+    "adresow": 6
+   },
+   "xkom": {
+    "ok": 0,
+    "adresow": 438
+   }
+  }
  }
 ]
