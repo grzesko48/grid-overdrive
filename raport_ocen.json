@@ -11,7 +11,7 @@
    "najgorszy": 140.0
   }
  },
- "przeliczonych": 131,
+ "przeliczonych": 212,
  "par_sprzecznych": {
   "monitor": 0,
   "pc": 0,
@@ -20,369 +20,703 @@
  "bez_podstawy": [],
  "zmiany": [
   {
-   "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
+   "nazwa": "Gigabyte MO27Q2A",
    "rodzaj": "monitor",
-   "podstawa": 7.37,
+   "podstawa": 7.75,
    "zmiany": {
     "value": [
-     64,
-     51
+     46,
+     47
+    ]
+   }
+  },
+  {
+   "nazwa": "Asus TUF Gaming VG27AQML5A",
+   "rodzaj": "monitor",
+   "podstawa": 4.87,
+   "zmiany": {
+    "value": [
+     88,
+     79
     ],
     "overall": [
-     64,
-     60
+     75,
+     72
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
+   "rodzaj": "monitor",
+   "podstawa": 7.36,
+   "zmiany": {
+    "value": [
+     51,
+     52
     ]
    }
   },
   {
    "nazwa": "LG UltraGear 27GX704A-B",
    "rodzaj": "monitor",
-   "podstawa": 7.38,
+   "podstawa": 9.57,
    "zmiany": {
     "value": [
-     64,
-     51
+     51,
+     27
     ],
     "overall": [
-     70,
-     66
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI MAG 274QP QD-OLED X24",
-   "rodzaj": "monitor",
-   "podstawa": 6.65,
-   "zmiany": {
-    "value": [
-     57,
+     66,
      59
-    ],
-    "overall": [
-     69,
-     70
     ]
    }
   },
   {
    "nazwa": "AOC Q27G4SRU",
    "rodzaj": "monitor",
-   "podstawa": 3.41,
+   "podstawa": 3.57,
    "zmiany": {
     "value": [
-     99,
-     95
-    ],
-    "overall": [
-     82,
-     81
+     95,
+     94
     ]
    }
   },
   {
-   "nazwa": "Gigabyte GO27Q24G",
+   "nazwa": "AOC Q27G4ZD",
    "rodzaj": "monitor",
-   "podstawa": 7.43,
+   "podstawa": 5.89,
    "zmiany": {
     "value": [
-     47,
-     51
+     70,
+     68
     ],
     "overall": [
-     64,
-     65
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Lenovo Legion Pro 27Q-10",
+   "rodzaj": "monitor",
+   "podstawa": 7.24,
+   "zmiany": {
+    "value": [
+     54,
+     53
     ]
    }
   },
   {
    "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
    "rodzaj": "monitor",
-   "podstawa": 7.49,
+   "podstawa": 8.53,
    "zmiany": {
     "value": [
-     56,
-     50
+     50,
+     39
     ],
     "overall": [
-     68,
-     66
+     66,
+     62
     ]
    }
   },
   {
    "nazwa": "AOC Q27G4SDR",
    "rodzaj": "monitor",
-   "podstawa": 7.05,
+   "podstawa": 6.11,
    "zmiany": {
     "value": [
-     73,
-     55
+     55,
+     65
     ],
     "overall": [
-     79,
-     74
+     74,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC AGON PRO AG276QKD2",
+   "rodzaj": "monitor",
+   "podstawa": 5.88,
+   "zmiany": {
+    "value": [
+     69,
+     68
+    ],
+    "overall": [
+     84,
+     83
+    ]
+   }
+  },
+  {
+   "nazwa": "Samsung Odyssey OLED G60SD",
+   "rodzaj": "monitor",
+   "podstawa": 5.55,
+   "zmiany": {
+    "value": [
+     65,
+     72
+    ],
+    "overall": [
+     77,
+     79
     ]
    }
   },
   {
    "nazwa": "Gigabyte MO27Q28GR",
    "rodzaj": "monitor",
-   "podstawa": 7.71,
+   "podstawa": 7.85,
    "zmiany": {
     "value": [
-     44,
-     48
+     48,
+     46
     ],
     "overall": [
-     66,
-     68
+     68,
+     67
     ]
    }
   },
   {
-   "nazwa": "Acer Predator XB273UF5bmiiprzx",
+   "nazwa": "LG UltraGear 27GX700A-B",
    "rodzaj": "monitor",
-   "podstawa": 5.25,
+   "podstawa": 7.14,
    "zmiany": {
     "value": [
-     73,
-     75
+     48,
+     54
+    ],
+    "overall": [
+     68,
+     69
     ]
    }
   },
   {
-   "nazwa": "Acer X27UF5bmiippruzx",
+   "nazwa": "Acer XV270UF3BMIIPRX",
    "rodzaj": "monitor",
-   "podstawa": 5.7,
+   "podstawa": 3.36,
    "zmiany": {
     "value": [
-     54,
-     70
+     97,
+     96
     ]
    }
   },
   {
    "nazwa": "AOC Agon Pro AG276QSG2 Pulsar",
    "rodzaj": "monitor",
-   "podstawa": 9.8,
+   "podstawa": 9.77,
    "zmiany": {
     "value": [
-     25,
-     24
+     24,
+     25
     ]
    }
   },
   {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
+   "nazwa": "ASRock Phantom Gaming PGO27QFS",
    "rodzaj": "monitor",
-   "podstawa": 7.42,
+   "podstawa": 7.45,
    "zmiany": {
     "value": [
-     46,
+     52,
      51
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix Pulsar XG27AQNGV",
+   "rodzaj": "monitor",
+   "podstawa": 7.5,
+   "zmiany": {
+    "value": [
+     51,
+     50
     ]
    }
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
    "rodzaj": "monitor",
-   "podstawa": 6.97,
+   "podstawa": 6.65,
    "zmiany": {
     "value": [
-     54,
-     56
+     56,
+     59
     ]
    }
   },
   {
    "nazwa": "ASUS ROG Strix Tandem OLED XG27AQWMG",
    "rodzaj": "monitor",
-   "podstawa": 9.49,
+   "podstawa": 9.02,
    "zmiany": {
     "value": [
-     42,
-     28
+     28,
+     33
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG27ACMEG",
+   "rodzaj": "monitor",
+   "podstawa": 4.06,
+   "zmiany": {
+    "value": [
+     84,
+     88
     ]
    }
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQML5F",
    "rodzaj": "monitor",
-   "podstawa": 4.56,
+   "podstawa": 4.42,
    "zmiany": {
     "value": [
-     86,
-     83
+     83,
+     84
     ]
    }
   },
   {
    "nazwa": "Cooler Master GM27QPA",
    "rodzaj": "monitor",
-   "podstawa": 3.58,
+   "podstawa": 3.6,
    "zmiany": {
     "value": [
-     93,
-     94
+     94,
+     93
     ]
    }
   },
   {
-   "nazwa": "Gigabyte Aorus FO27Q5P",
+   "nazwa": "Dell Alienware AW2725D QD-OLED",
    "rodzaj": "monitor",
-   "podstawa": 7.53,
+   "podstawa": 6.21,
    "zmiany": {
     "value": [
-     45,
-     50
+     59,
+     64
     ]
    }
   },
   {
-   "nazwa": "LC-Power LC-M27QO",
+   "nazwa": "LG UltraGear OLED 27GX790A-B",
    "rodzaj": "monitor",
-   "podstawa": 7.66,
+   "podstawa": 5.18,
    "zmiany": {
     "value": [
-     43,
-     48
-    ]
-   }
-  },
-  {
-   "nazwa": "Minifire MFG27F4Q Pro",
-   "rodzaj": "monitor",
-   "podstawa": 4.23,
-   "zmiany": {
-    "value": [
-     91,
-     86
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI 272QRF X36 Pulsar",
-   "rodzaj": "monitor",
-   "podstawa": 9.3,
-   "zmiany": {
-    "value": [
-     29,
-     30
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI MAG 271QPX QD-OLED E2",
-   "rodzaj": "monitor",
-   "podstawa": 12.31,
-   "zmiany": {
-    "value": [
-     35,
-     0
-    ]
-   }
-  },
-  {
-   "nazwa": "MSI MAG 272QPW QD-OLED X28",
-   "rodzaj": "monitor",
-   "podstawa": 7.69,
-   "zmiany": {
-    "value": [
-     47,
-     48
-    ]
-   }
-  },
-  {
-   "nazwa": "Rampage Slice SL27F275Q",
-   "rodzaj": "monitor",
-   "podstawa": 3.45,
-   "zmiany": {
-    "value": [
-     84,
-     95
+     67,
+     76
     ]
    }
   },
   {
    "nazwa": "Samsung Odyssey G6 OLED LS27DG600SUXEN",
    "rodzaj": "monitor",
-   "podstawa": 7.06,
+   "podstawa": 7.15,
    "zmiany": {
     "value": [
-     57,
-     55
+     55,
+     54
     ]
    }
   },
   {
    "nazwa": "Samsung Odyssey G6 OLED LS27DG612SUXEN",
    "rodzaj": "monitor",
-   "podstawa": 9.15,
+   "podstawa": 8.33,
    "zmiany": {
     "value": [
-     36,
-     32
+     32,
+     41
     ]
    }
   },
   {
    "nazwa": "Koorui G2721E",
    "rodzaj": "monitor",
-   "podstawa": 5.56,
+   "podstawa": 5.15,
    "zmiany": {
     "value": [
-     76,
-     72
-    ]
-   }
-  },
-  {
-   "nazwa": "HP Omen 27qs G2 AW3V0E9#ABB",
-   "rodzaj": "monitor",
-   "podstawa": 6.64,
-   "zmiany": {
-    "value": [
-     69,
-     60
-    ]
-   }
-  },
-  {
-   "nazwa": "LG 27GS95QX-B",
-   "rodzaj": "monitor",
-   "podstawa": 10.75,
-   "zmiany": {
-    "value": [
-     17,
-     14
+     72,
+     76
     ]
    }
   },
   {
    "nazwa": "MSI MAG 272QPDE QD-OLED X24",
    "rodzaj": "monitor",
-   "podstawa": 9.52,
+   "podstawa": 9.83,
    "zmiany": {
     "value": [
-     11,
+     28,
+     24
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMES",
+   "rodzaj": "monitor",
+   "podstawa": 9.49,
+   "zmiany": {
+    "value": [
+     51,
      28
     ]
    }
   },
   {
-   "nazwa": "Acer B247YGbemiqpruzx",
+   "nazwa": "Acer B247YGbmiqpruzx",
    "rodzaj": "monitor",
-   "podstawa": 7.17,
+   "podstawa": 8.52,
    "zmiany": {
     "value": [
-     47,
-     54
+     38,
+     39
     ]
    }
   },
   {
    "nazwa": "Acer B277Gbmiqprzx",
+   "rodzaj": "monitor",
+   "podstawa": 7.5,
+   "zmiany": {
+    "value": [
+     46,
+     50
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer B277KLBbmiiprzx",
+   "rodzaj": "monitor",
+   "podstawa": 8.97,
+   "zmiany": {
+    "value": [
+     30,
+     34
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer B277UGbmiqpruzx",
+   "rodzaj": "monitor",
+   "podstawa": 10.44,
+   "zmiany": {
+    "value": [
+     11,
+     17
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer CB272P6bmiprx",
+   "rodzaj": "monitor",
+   "podstawa": 4.32,
+   "zmiany": {
+    "value": [
+     86,
+     85
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer ED320QUS3BMIIPX",
+   "rodzaj": "monitor",
+   "podstawa": 4.71,
+   "zmiany": {
+    "value": [
+     80,
+     81
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer SA273P1bip",
+   "rodzaj": "monitor",
+   "podstawa": 3.6,
+   "zmiany": {
+    "value": [
+     100,
+     93
+    ]
+   }
+  },
+  {
+   "nazwa": "Acer Vero B7 B277UGbmiiqprzx",
+   "rodzaj": "monitor",
+   "podstawa": 7.01,
+   "zmiany": {
+    "value": [
+     51,
+     55
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 24E4CV",
+   "rodzaj": "monitor",
+   "podstawa": 6.11,
+   "zmiany": {
+    "value": [
+     66,
+     65
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 27E4U",
+   "rodzaj": "monitor",
+   "podstawa": 5.73,
+   "zmiany": {
+    "value": [
+     68,
+     70
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC 27G4X",
+   "rodzaj": "monitor",
+   "podstawa": 3.47,
+   "zmiany": {
+    "value": [
+     90,
+     95
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC C27G42FE",
+   "rodzaj": "monitor",
+   "podstawa": 2.76,
+   "zmiany": {
+    "value": [
+     99,
+     100
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC CQ32G4VE",
+   "rodzaj": "monitor",
+   "podstawa": 4.61,
+   "zmiany": {
+    "value": [
+     79,
+     82
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC G1 24G15N2",
+   "rodzaj": "monitor",
+   "podstawa": 3.08,
+   "zmiany": {
+    "value": [
+     100,
+     99
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q25G4SR",
+   "rodzaj": "monitor",
+   "podstawa": 3.64,
+   "zmiany": {
+    "value": [
+     99,
+     93
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27B35S3",
+   "rodzaj": "monitor",
+   "podstawa": 4.33,
+   "zmiany": {
+    "value": [
+     84,
+     85
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27B36X",
+   "rodzaj": "monitor",
+   "podstawa": 3.97,
+   "zmiany": {
+    "value": [
+     91,
+     89
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27E4CV",
+   "rodzaj": "monitor",
+   "podstawa": 9.28,
+   "zmiany": {
+    "value": [
+     35,
+     30
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27G42XE",
+   "rodzaj": "monitor",
+   "podstawa": 3.63,
+   "zmiany": {
+    "value": [
+     96,
+     93
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q27P4CV",
+   "rodzaj": "monitor",
+   "podstawa": 9.74,
+   "zmiany": {
+    "value": [
+     26,
+     25
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC Q32E4U",
+   "rodzaj": "monitor",
+   "podstawa": 11.0,
+   "zmiany": {
+    "value": [
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "nazwa": "AOC U27G4R",
+   "rodzaj": "monitor",
+   "podstawa": 9.15,
+   "zmiany": {
+    "value": [
+     34,
+     32
+    ]
+   }
+  },
+  {
+   "nazwa": "Arozzi Nova 32 AZ-NO-32T2K180-BK",
+   "rodzaj": "monitor",
+   "podstawa": 7.78,
+   "zmiany": {
+    "value": [
+     48,
+     47
+    ]
+   }
+  },
+  {
+   "nazwa": "ASRock PG32QFT",
+   "rodzaj": "monitor",
+   "podstawa": 6.44,
+   "zmiany": {
+    "value": [
+     61,
+     62
+    ]
+   }
+  },
+  {
+   "nazwa": "ASRock Phantom Gaming PG27QFT2A",
+   "rodzaj": "monitor",
+   "podstawa": 4.59,
+   "zmiany": {
+    "value": [
+     97,
+     82
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS Business BE27ACGN",
+   "rodzaj": "monitor",
+   "podstawa": 10.0,
+   "zmiany": {
+    "value": [
+     21,
+     22
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS Eye Care Gaming VY249HGR",
+   "rodzaj": "monitor",
+   "podstawa": 5.32,
+   "zmiany": {
+    "value": [
+     77,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG259QNS",
+   "rodzaj": "monitor",
+   "podstawa": 5.29,
+   "zmiany": {
+    "value": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG27UCG",
+   "rodzaj": "monitor",
+   "podstawa": 9.99,
+   "zmiany": {
+    "value": [
+     28,
+     22
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG27WCS",
+   "rodzaj": "monitor",
+   "podstawa": 4.91,
+   "zmiany": {
+    "value": [
+     78,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG32WCMS",
+   "rodzaj": "monitor",
+   "podstawa": 6.84,
+   "zmiany": {
+    "value": [
+     59,
+     57
+    ]
+   }
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG32WCS",
    "rodzaj": "monitor",
    "podstawa": 7.87,
    "zmiany": {
@@ -393,979 +727,2476 @@
    }
   },
   {
-   "nazwa": "Acer B277KLBbmiiprzx",
+   "nazwa": "ASUS TUF Gaming VG279Q5A",
    "rodzaj": "monitor",
-   "podstawa": 9.34,
+   "podstawa": 3.81,
    "zmiany": {
     "value": [
-     33,
-     30
+     98,
+     91
     ]
    }
   },
   {
-   "nazwa": "Acer CB272P6bmiprx",
+   "nazwa": "ASUS TUF Gaming VG279QE5A",
    "rodzaj": "monitor",
-   "podstawa": 4.3,
-   "zmiany": {
-    "value": [
-     85,
-     86
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Nitro VG271UM3",
-   "rodzaj": "monitor",
-   "podstawa": 10.55,
-   "zmiany": {
-    "value": [
-     15,
-     16
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Vero B7 B247YGbmiprzx",
-   "rodzaj": "monitor",
-   "podstawa": 4.91,
-   "zmiany": {
-    "value": [
-     71,
-     79
-    ]
-   }
-  },
-  {
-   "nazwa": "Acer Vero B7 B277Gbmiprzx",
-   "rodzaj": "monitor",
-   "podstawa": 6.64,
-   "zmiany": {
-    "value": [
-     51,
-     60
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC 24P4U",
-   "rodzaj": "monitor",
-   "podstawa": 5.12,
-   "zmiany": {
-    "value": [
-     80,
-     76
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC CQ32G4VE",
-   "rodzaj": "monitor",
-   "podstawa": 4.91,
-   "zmiany": {
-    "value": [
-     75,
-     79
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q25G4SR",
-   "rodzaj": "monitor",
-   "podstawa": 3.13,
-   "zmiany": {
-    "value": [
-     93,
-     99
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27E4CV",
-   "rodzaj": "monitor",
-   "podstawa": 8.86,
-   "zmiany": {
-    "value": [
-     33,
-     35
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27E4U",
-   "rodzaj": "monitor",
-   "podstawa": 5.83,
-   "zmiany": {
-    "value": [
-     65,
-     69
-    ]
-   }
-  },
-  {
-   "nazwa": "AOC Q27G42XE",
-   "rodzaj": "monitor",
-   "podstawa": 3.33,
-   "zmiany": {
-    "value": [
-     89,
-     96
-    ]
-   }
-  },
-  {
-   "nazwa": "Arozzi Nova 32 AZ-NO-32T2K180-BK",
-   "rodzaj": "monitor",
-   "podstawa": 7.71,
-   "zmiany": {
-    "value": [
-     47,
-     48
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock PG32QFT",
-   "rodzaj": "monitor",
-   "podstawa": 6.47,
-   "zmiany": {
-    "value": [
-     58,
-     61
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock Phantom Gaming PG27QFT1B",
-   "rodzaj": "monitor",
-   "podstawa": 4.12,
+   "podstawa": 4.36,
    "zmiany": {
     "value": [
      87,
-     88
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock Phantom Gaming PG27QFT2A",
-   "rodzaj": "monitor",
-   "podstawa": 3.29,
-   "zmiany": {
-    "value": [
-     95,
-     97
-    ]
-   }
-  },
-  {
-   "nazwa": "ASRock Phantom Gaming PG32QF2B",
-   "rodzaj": "monitor",
-   "podstawa": 6.13,
-   "zmiany": {
-    "value": [
-     64,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS BE249CGN",
-   "rodzaj": "monitor",
-   "podstawa": 7.88,
-   "zmiany": {
-    "value": [
-     45,
-     46
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS Business BE27ACGN",
-   "rodzaj": "monitor",
-   "podstawa": 10.07,
-   "zmiany": {
-    "value": [
-     22,
-     21
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS Eye Care Gaming VY249HGR",
-   "rodzaj": "monitor",
-   "podstawa": 5.04,
-   "zmiany": {
-    "value": [
-     82,
-     77
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27WCS",
-   "rodzaj": "monitor",
-   "podstawa": 5.02,
-   "zmiany": {
-    "value": [
-     79,
-     78
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG32WCS",
-   "rodzaj": "monitor",
-   "podstawa": 7.47,
-   "zmiany": {
-    "value": [
-     48,
-     50
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG259QMRL5A",
-   "rodzaj": "monitor",
-   "podstawa": 3.57,
-   "zmiany": {
-    "value": [
-     100,
-     94
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG279Q5A",
-   "rodzaj": "monitor",
-   "podstawa": 3.19,
-   "zmiany": {
-    "value": [
-     95,
-     98
+     85
     ]
    }
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQL5A",
    "rodzaj": "monitor",
-   "podstawa": 4.5,
+   "podstawa": 3.95,
    "zmiany": {
     "value": [
-     89,
-     83
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27UQEL5A",
-   "rodzaj": "monitor",
-   "podstawa": 3.32,
-   "zmiany": {
-    "value": [
-     95,
-     96
+     83,
+     89
     ]
    }
   },
   {
    "nazwa": "ASUS TUF Gaming VG27VQ3B",
    "rodzaj": "monitor",
-   "podstawa": 3.88,
+   "podstawa": 3.72,
    "zmiany": {
     "value": [
-     92,
-     90
+     90,
+     92
     ]
    }
   },
   {
-   "nazwa": "ASUS TUF Gaming VG32AQA1A",
+   "nazwa": "ASUS TUF Gaming VG27WQ3B",
    "rodzaj": "monitor",
-   "podstawa": 6.98,
+   "podstawa": 4.52,
    "zmiany": {
     "value": [
-     55,
-     56
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG32VQM5B",
-   "rodzaj": "monitor",
-   "podstawa": 3.91,
-   "zmiany": {
-    "value": [
-     80,
-     90
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG32WQ3B",
-   "rodzaj": "monitor",
-   "podstawa": 4.81,
-   "zmiany": {
-    "value": [
-     76,
-     80
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA249HG",
-   "rodzaj": "monitor",
-   "podstawa": 4.33,
-   "zmiany": {
-    "value": [
-     87,
-     85
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA249QGSE",
-   "rodzaj": "monitor",
-   "podstawa": 5.22,
-   "zmiany": {
-    "value": [
-     65,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "ASUS VA27DQFS",
-   "rodzaj": "monitor",
-   "podstawa": 7.26,
-   "zmiany": {
-    "value": [
-     43,
-     53
+     72,
+     83
     ]
    }
   },
   {
    "nazwa": "ASUS VU249CFE-G",
    "rodzaj": "monitor",
-   "podstawa": 8.69,
+   "podstawa": 7.69,
    "zmiany": {
     "value": [
-     30,
-     37
+     37,
+     48
     ]
    }
   },
   {
    "nazwa": "ASUS VU249HFI-W",
    "rodzaj": "monitor",
-   "podstawa": 5.99,
+   "podstawa": 6.02,
    "zmiany": {
     "value": [
-     65,
-     67
+     67,
+     66
     ]
    }
   },
   {
-   "nazwa": "BenQ BL2791P",
+   "nazwa": "BenQ GW2790TC",
    "rodzaj": "monitor",
-   "podstawa": 4.58,
-   "zmiany": {
-    "value": [
-     84,
-     82
-    ]
-   }
-  },
-  {
-   "nazwa": "BenQ GW2490TC",
-   "rodzaj": "monitor",
-   "podstawa": 4.44,
-   "zmiany": {
-    "value": [
-     79,
-     84
-    ]
-   }
-  },
-  {
-   "nazwa": "Lenovo R27qc-30",
-   "rodzaj": "monitor",
-   "podstawa": 3.88,
+   "podstawa": 4.29,
    "zmiany": {
     "value": [
      87,
-     90
+     86
+    ]
+   }
+  },
+  {
+   "nazwa": "LG UltraGear 32G600A-B",
+   "rodzaj": "monitor",
+   "podstawa": 4.79,
+   "zmiany": {
+    "value": [
+     67,
+     80
     ]
    }
   },
   {
    "nazwa": "Samsung Essential Monitor S3 6GD",
    "rodzaj": "monitor",
-   "podstawa": 5.42,
+   "podstawa": 5.49,
    "zmiany": {
     "value": [
-     85,
-     73
+     73,
+     72
     ]
    }
   },
   {
-   "nazwa": "Samsung LS32CG552EUXEN",
+   "nazwa": "LG UltraGear G6 32G620B-B",
    "rodzaj": "monitor",
-   "podstawa": 5.45,
+   "podstawa": 5.78,
    "zmiany": {
     "value": [
-     77,
-     73
+     58,
+     69
     ]
    }
   },
   {
-   "nazwa": "ASUS BE249QFK",
+   "nazwa": "Acer Vero CB243Y Ebemipruzxv",
    "rodzaj": "monitor",
-   "podstawa": 9.33,
+   "podstawa": 9.5,
    "zmiany": {
     "value": [
-     29,
-     30
+     22,
+     28
     ]
    }
   },
   {
    "nazwa": "LG UltraGear 27GS75Q-B",
    "rodzaj": "monitor",
-   "podstawa": 7.14,
+   "podstawa": 7.05,
    "zmiany": {
     "value": [
-     55,
-     54
+     54,
+     55
     ]
    }
   },
   {
    "nazwa": "MSI MAG 272F X24",
    "rodzaj": "monitor",
-   "podstawa": 3.7,
+   "podstawa": 3.82,
    "zmiany": {
     "value": [
-     100,
-     92
+     92,
+     91
     ]
    }
   },
   {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RX 9070 XT 16GB, 16GB DDR5, 500GB SSD, 750W, Pano 130 ARGB",
    "rodzaj": "pc",
-   "podstawa": 95.61,
+   "podstawa": 113.73,
    "zmiany": {
     "value": [
+     42,
+     38
+    ],
+    "overall": [
+     62,
+     61
+    ],
+    "ultra": [
+     68,
+     67
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RX 9070 XT 16GB, 16GB DDR5, 500GB SSD, 750W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "podstawa": 127.35,
+   "zmiany": {
+    "value": [
+     23,
+     18
+    ],
+    "overall": [
+     68,
+     66
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 120.88,
+   "zmiany": {
+    "value": [
+     32,
+     27
+    ],
+    "overall": [
+     72,
+     71
+    ],
+    "ultra": [
+     81,
+     80
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel I5 14600KF, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, PANO 130R PZ ARGB Black",
+   "rodzaj": "pc",
+   "podstawa": 130.09,
+   "zmiany": {
+    "value": [
+     19,
+     14
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD NVMe, KRUX EXO (2)",
+   "rodzaj": "pc",
+   "podstawa": 120.92,
+   "zmiany": {
+    "value": [
+     34,
+     27
+    ],
+    "overall": [
+     72,
+     70
+    ],
+    "ultra": [
+     80,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD NVMe, Zalman Z10",
+   "rodzaj": "pc",
+   "podstawa": 120.92,
+   "zmiany": {
+    "value": [
+     34,
+     27
+    ],
+    "overall": [
+     72,
+     70
+    ],
+    "ultra": [
+     80,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD NVMe, MSI MAG Pano M100R PZ ARGB",
+   "rodzaj": "pc",
+   "podstawa": 126.73,
+   "zmiany": {
+    "value": [
+     26,
+     19
+    ],
+    "overall": [
+     70,
+     67
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD NVMe, Thermalright A70 ARGB FAN",
+   "rodzaj": "pc",
+   "podstawa": 124.41,
+   "zmiany": {
+    "value": [
+     29,
+     22
+    ],
+    "overall": [
+     71,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "PlugNPlay | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD NVMe, KRUX EXO",
+   "rodzaj": "pc",
+   "podstawa": 116.04,
+   "zmiany": {
+    "value": [
+     41,
+     34
+    ],
+    "overall": [
+     73,
+     71
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD, 850W, CG530U 4F",
+   "rodzaj": "pc",
+   "podstawa": 109.42,
+   "zmiany": {
+    "value": [
+     49,
+     44
+    ],
+    "overall": [
+     68,
+     66
+    ],
+    "ultra": [
+     71,
+     70
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD, 750W, Night Hunter",
+   "rodzaj": "pc",
+   "podstawa": 113.8,
+   "zmiany": {
+    "value": [
+     42,
+     37
+    ],
+    "overall": [
      65,
-     63
+     64
+    ],
+    "ultra": [
+     70,
+     69
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 16GB DDR5, 500GB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 107.19,
+   "zmiany": {
+    "value": [
+     52,
+     47
+    ],
+    "overall": [
+     64,
+     62
+    ],
+    "ultra": [
+     69,
+     68
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 16GB DDR5, 500GB SSD, 850W, ARX 700 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "podstawa": 121.13,
+   "zmiany": {
+    "value": [
+     32,
+     27
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 16GB DDR5, 500GB SSD, 850W, Stellar Plus 5F",
+   "rodzaj": "pc",
+   "podstawa": 108.0,
+   "zmiany": {
+    "value": [
+     51,
+     46
     ],
     "overall": [
      63,
      62
     ],
     "ultra": [
-     49,
-     48
+     69,
+     68
     ]
    }
   },
   {
-   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2 (custom: 32GB RAM)",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 16GB DDR5, 500GB SSD, 850W, Stellar Plus 5F (custom: 32GB RAM)",
    "rodzaj": "pc",
-   "podstawa": 112.49,
+   "podstawa": 121.94,
    "zmiany": {
     "value": [
-     41,
-     39
+     31,
+     26
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
+   "rodzaj": "pc",
+   "podstawa": 126.94,
+   "zmiany": {
+    "value": [
+     23,
+     19
+    ],
+    "overall": [
+     69,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 122.88,
+   "zmiany": {
+    "value": [
+     29,
+     24
+    ],
+    "overall": [
+     70,
+     69
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 125.21,
+   "zmiany": {
+    "value": [
+     26,
+     21
+    ],
+    "overall": [
+     69,
+     68
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 124.74,
+   "zmiany": {
+    "value": [
+     27,
+     22
+    ],
+    "overall": [
+     70,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 123.27,
+   "zmiany": {
+    "value": [
+     29,
+     24
+    ],
+    "overall": [
+     71,
+     69
+    ],
+    "ultra": [
+     80,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 129.98,
+   "zmiany": {
+    "value": [
+     19,
+     14
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel I7-14700KF, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 132.7,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 128.27,
+   "zmiany": {
+    "value": [
+     22,
+     17
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 128.99,
+   "zmiany": {
+    "value": [
+     20,
+     16
+    ],
+    "overall": [
+     69,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 140.54,
+   "zmiany": {
+    "value": [
+     4,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (3)",
+   "rodzaj": "pc",
+   "podstawa": 130.99,
+   "zmiany": {
+    "value": [
+     18,
+     13
+    ],
+    "overall": [
+     68,
+     66
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (4)",
+   "rodzaj": "pc",
+   "podstawa": 132.67,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 1TB SSD, 32GB DDR5, 850W, Diaxid 605F",
+   "rodzaj": "pc",
+   "podstawa": 136.83,
+   "zmiany": {
+    "value": [
+     9,
+     5
+    ],
+    "overall": [
+     65,
+     64
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Stellar 8F ARGB",
+   "rodzaj": "pc",
+   "podstawa": 134.13,
+   "zmiany": {
+    "value": [
+     13,
+     8
+    ],
+    "overall": [
+     66,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 2TB SSD, 32GB DDR5, 850W, PANO 130R PZ ARGB Black",
+   "rodzaj": "pc",
+   "podstawa": 142.22,
+   "zmiany": {
+    "value": [
+     2,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, PANO 130R PZ ARGB Black",
+   "rodzaj": "pc",
+   "podstawa": 134.41,
+   "zmiany": {
+    "value": [
+     13,
+     8
+    ],
+    "overall": [
+     66,
+     64
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Exo ARGB",
+   "rodzaj": "pc",
+   "podstawa": 122.3,
+   "zmiany": {
+    "value": [
+     30,
+     25
+    ],
+    "overall": [
+     71,
+     69
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 1000W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 134.47,
+   "zmiany": {
+    "value": [
+     13,
+     8
+    ],
+    "overall": [
+     66,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "podstawa": 122.3,
+   "zmiany": {
+    "value": [
+     30,
+     25
+    ],
+    "overall": [
+     71,
+     69
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 1000W, ARX 700 ARGB (2)",
+   "rodzaj": "pc",
+   "podstawa": 133.12,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Diaxid 605 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 136.16,
+   "zmiany": {
+    "value": [
+     10,
+     5
+    ],
+    "overall": [
+     65,
+     64
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Diaxid 605 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 125.2,
+   "zmiany": {
+    "value": [
+     26,
+     21
+    ],
+    "overall": [
+     70,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
+   "rodzaj": "pc",
+   "podstawa": 122.88,
+   "zmiany": {
+    "value": [
+     29,
+     24
+    ],
+    "overall": [
+     70,
+     69
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7600, RX 9070 XT 16GB, 1TB SSD, 32GB DDR5, 750W, Hunter",
+   "rodzaj": "pc",
+   "podstawa": 120.32,
+   "zmiany": {
+    "value": [
+     33,
+     28
+    ],
+    "overall": [
+     72,
+     71
+    ],
+    "ultra": [
+     81,
+     80
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "podstawa": 122.36,
+   "zmiany": {
+    "value": [
+     30,
+     25
+    ],
+    "overall": [
+     71,
+     70
+    ],
+    "ultra": [
+     80,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Diaxid 605 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 133.01,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "podstawa": 127.62,
+   "zmiany": {
+    "value": [
+     23,
+     18
+    ],
+    "overall": [
+     69,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "podstawa": 123.39,
+   "zmiany": {
+    "value": [
+     29,
+     24
+    ],
+    "overall": [
+     71,
+     69
+    ],
+    "ultra": [
+     80,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500f, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "podstawa": 123.23,
+   "zmiany": {
+    "value": [
+     29,
+     24
+    ],
+    "overall": [
+     70,
+     69
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "podstawa": 124.02,
+   "zmiany": {
+    "value": [
+     28,
+     23
+    ],
+    "overall": [
+     71,
+     69
+    ],
+    "ultra": [
+     80,
+     79
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (5)",
+   "rodzaj": "pc",
+   "podstawa": 127.51,
+   "zmiany": {
+    "value": [
+     23,
+     18
+    ],
+    "overall": [
+     69,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Shadow Base 800 FX",
+   "rodzaj": "pc",
+   "podstawa": 132.9,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
+   "rodzaj": "pc",
+   "podstawa": 140.54,
+   "zmiany": {
+    "value": [
+     4,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 750W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 129.07,
+   "zmiany": {
+    "value": [
+     20,
+     16
+    ],
+    "overall": [
+     68,
+     67
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 270K Plus, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 750W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 132.79,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Frame 5000D ARGB",
+   "rodzaj": "pc",
+   "podstawa": 137.51,
+   "zmiany": {
+    "value": [
+     8,
+     4
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 135.71,
+   "zmiany": {
+    "value": [
+     11,
+     6
+    ],
+    "overall": [
+     66,
+     64
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9850X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 140.66,
+   "zmiany": {
+    "value": [
+     4,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Aquarius 8000",
+   "rodzaj": "pc",
+   "podstawa": 132.79,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 AIR",
+   "rodzaj": "pc",
+   "podstawa": 136.61,
+   "zmiany": {
+    "value": [
+     10,
+     5
+    ],
+    "overall": [
+     65,
+     64
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Fishtank 6000 Corona",
+   "rodzaj": "pc",
+   "podstawa": 130.99,
+   "zmiany": {
+    "value": [
+     18,
+     13
+    ],
+    "overall": [
+     68,
+     66
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "podstawa": 135.26,
+   "zmiany": {
+    "value": [
+     12,
+     7
+    ],
+    "overall": [
+     66,
+     64
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1000GB SSD, 850W, Hunter 3",
+   "rodzaj": "pc",
+   "podstawa": 134.02,
+   "zmiany": {
+    "value": [
+     13,
+     9
+    ],
+    "overall": [
+     66,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ (2)",
+   "rodzaj": "pc",
+   "podstawa": 127.84,
+   "zmiany": {
+    "value": [
+     22,
+     17
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 Air",
+   "rodzaj": "pc",
+   "podstawa": 125.6,
+   "zmiany": {
+    "value": [
+     25,
+     21
+    ],
+    "overall": [
+     70,
+     69
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Hunter 3",
+   "rodzaj": "pc",
+   "podstawa": 128.29,
+   "zmiany": {
+    "value": [
+     22,
+     17
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 2.5TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 142.0,
+   "zmiany": {
+    "value": [
+     2,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 1TB SSD, 32GB DDR5, 850W, Fishtank 6000",
+   "rodzaj": "pc",
+   "podstawa": 138.07,
+   "zmiany": {
+    "value": [
+     8,
+     3
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 139.87,
+   "zmiany": {
+    "value": [
+     5,
+     0
+    ],
+    "overall": [
+     64,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (6)",
+   "rodzaj": "pc",
+   "podstawa": 129.64,
+   "zmiany": {
+    "value": [
+     20,
+     15
+    ],
+    "overall": [
+     68,
+     67
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (7)",
+   "rodzaj": "pc",
+   "podstawa": 133.01,
+   "zmiany": {
+    "value": [
+     15,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (3)",
+   "rodzaj": "pc",
+   "podstawa": 138.52,
+   "zmiany": {
+    "value": [
+     7,
+     2
+    ],
+    "overall": [
+     64,
+     63
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter (2)",
+   "rodzaj": "pc",
+   "podstawa": 133.35,
+   "zmiany": {
+    "value": [
+     14,
+     10
+    ],
+    "overall": [
+     67,
+     65
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (4)",
+   "rodzaj": "pc",
+   "podstawa": 135.71,
+   "zmiany": {
+    "value": [
+     11,
+     6
+    ],
+    "overall": [
+     66,
+     64
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Stellar Plus 5F",
+   "rodzaj": "pc",
+   "podstawa": 137.06,
+   "zmiany": {
+    "value": [
+     9,
+     4
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Stellar Plus 5F (2)",
+   "rodzaj": "pc",
+   "podstawa": 139.75,
+   "zmiany": {
+    "value": [
+     5,
+     0
+    ],
+    "overall": [
+     64,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Stellar Plus 5F",
+   "rodzaj": "pc",
+   "podstawa": 141.21,
+   "zmiany": {
+    "value": [
+     3,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Stellar Plus 5F (3)",
+   "rodzaj": "pc",
+   "podstawa": 142.0,
+   "zmiany": {
+    "value": [
+     2,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (5)",
+   "rodzaj": "pc",
+   "podstawa": 140.88,
+   "zmiany": {
+    "value": [
+     4,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "podstawa": 140.88,
+   "zmiany": {
+    "value": [
+     4,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 AIR",
+   "rodzaj": "pc",
+   "podstawa": 141.1,
+   "zmiany": {
+    "value": [
+     3,
+     0
+    ],
+    "overall": [
+     63,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (8)",
+   "rodzaj": "pc",
+   "podstawa": 134.81,
+   "zmiany": {
+    "value": [
+     12,
+     7
+    ],
+    "overall": [
+     66,
+     64
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter (3)",
+   "rodzaj": "pc",
+   "podstawa": 125.83,
+   "zmiany": {
+    "value": [
+     25,
+     20
+    ],
+    "overall": [
+     69,
+     68
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, A70 ARGB",
+   "rodzaj": "pc",
+   "podstawa": 133.7,
+   "zmiany": {
+    "value": [
+     14,
+     9
+    ],
+    "overall": [
+     66,
+     64
+    ],
+    "ultra": [
+     77,
+     76
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 AIR (2)",
+   "rodzaj": "pc",
+   "podstawa": 135.94,
+   "zmiany": {
+    "value": [
+     11,
+     6
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "podstawa": 129.76,
+   "zmiany": {
+    "value": [
+     19,
+     15
     ],
     "overall": [
      67,
      66
     ],
     "ultra": [
-     58,
-     57
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Hunter 3",
+   "rodzaj": "pc",
+   "podstawa": 129.88,
+   "zmiany": {
+    "value": [
+     19,
+     14
+    ],
+    "overall": [
+     67,
+     66
+    ],
+    "ultra": [
+     78,
+     77
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "podstawa": 139.43,
+   "zmiany": {
+    "value": [
+     6,
+     1
+    ],
+    "overall": [
+     63,
+     61
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Asus AP304",
+   "rodzaj": "pc",
+   "podstawa": 135.94,
+   "zmiany": {
+    "value": [
+     11,
+     6
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     76,
+     75
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Fishtank 6000",
+   "rodzaj": "pc",
+   "podstawa": 129.99,
+   "zmiany": {
+    "value": [
+     19,
+     14
+    ],
+    "overall": [
+     67,
+     66
+    ],
+    "ultra": [
+     78,
+     77
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
-   "podstawa": 95.23,
+   "podstawa": 123.2,
    "zmiany": {
     "value": [
-     21,
-     64
+     64,
+     24
     ],
     "overall": [
-     67,
-     81
+     81,
+     68
     ],
     "ultra": [
-     70,
-     79
+     79,
+     71
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 106.73,
+   "podstawa": 140.21,
    "zmiany": {
     "value": [
-     0,
-     48
+     48,
+     0
     ],
     "overall": [
-     62,
-     77
+     77,
+     62
     ],
     "ultra": [
-     74,
-     84
+     84,
+     74
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 73.44,
+   "podstawa": 91.59,
    "zmiany": {
     "value": [
-     66,
-     95
+     95,
+     69
     ],
     "overall": [
-     68,
-     78
+     78,
+     69
     ],
     "ultra": [
-     64,
-     70
+     70,
+     64
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 78.86,
+   "podstawa": 97.03,
    "zmiany": {
     "value": [
-     59,
-     87
+     87,
+     61
     ],
     "overall": [
-     75,
-     84
+     84,
+     76
     ],
     "ultra": [
-     62,
-     68
+     68,
+     63
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 83.32,
+   "podstawa": 105.91,
    "zmiany": {
     "value": [
-     46,
-     81
+     81,
+     49
     ],
     "overall": [
-     74,
-     85
+     85,
+     74
     ],
     "ultra": [
-     73,
-     80
+     80,
+     74
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
-   "podstawa": 108.98,
+   "podstawa": 145.94,
    "zmiany": {
     "value": [
-     0,
-     44
+     44,
+     0
     ],
     "overall": [
-     62,
-     76
+     76,
+     62
     ],
     "ultra": [
-     74,
-     83
+     83,
+     74
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 74.69,
+   "podstawa": 92.28,
    "zmiany": {
     "value": [
-     65,
-     93
+     93,
+     68
     ],
     "overall": [
-     70,
-     79
+     79,
+     71
     ],
     "ultra": [
-     65,
-     70
+     70,
+     65
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 81.24,
+   "podstawa": 99.01,
    "zmiany": {
     "value": [
-     56,
-     84
+     84,
+     59
     ],
     "overall": [
-     75,
-     84
+     84,
+     76
     ],
     "ultra": [
-     62,
-     68
+     68,
+     63
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 84.33,
+   "podstawa": 106.25,
    "zmiany": {
     "value": [
-     45,
-     80
+     80,
+     48
     ],
     "overall": [
-     74,
-     85
+     85,
+     75
     ],
     "ultra": [
-     74,
-     81
+     81,
+     75
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
-   "podstawa": 125.58,
+   "podstawa": 135.7,
    "zmiany": {
     "value": [
-     4,
-     21
+     21,
+     6
     ],
     "overall": [
-     62,
-     67
+     67,
+     63
     ],
     "ultra": [
-     67,
-     70
+     70,
+     67
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 83.57,
+   "podstawa": 107.3,
    "zmiany": {
     "value": [
-     45,
-     81
+     81,
+     47
     ],
     "overall": [
-     70,
-     81
+     81,
+     70
     ],
     "ultra": [
-     55,
-     62
+     62,
+     55
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
-   "podstawa": 84.01,
+   "podstawa": 103.32,
    "zmiany": {
     "value": [
-     51,
-     80
+     80,
+     52
     ],
     "overall": [
-     73,
-     82
+     82,
+     73
     ],
     "ultra": [
-     61,
-     67
+     67,
+     61
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 88.01,
+   "podstawa": 100.13,
    "zmiany": {
     "value": [
-     55,
-     74
+     74,
+     57
     ],
     "overall": [
-     74,
-     80
+     80,
+     74
     ],
     "ultra": [
-     61,
-     65
+     65,
+     62
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
-   "podstawa": 99.99,
+   "podstawa": 108.51,
    "zmiany": {
     "value": [
-     43,
-     57
+     57,
+     45
     ],
     "overall": [
-     73,
-     77
+     77,
+     73
     ],
     "ultra": [
-     73,
-     76
+     76,
+     73
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
-   "podstawa": 97.61,
+   "podstawa": 129.15,
    "zmiany": {
     "value": [
-     13,
-     61
+     61,
+     15
     ],
     "overall": [
-     65,
-     80
+     80,
+     65
     ],
     "ultra": [
-     68,
-     78
+     78,
+     69
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 113.08,
+   "podstawa": 150.58,
    "zmiany": {
     "value": [
-     0,
-     38
+     38,
+     0
     ],
     "overall": [
-     61,
-     73
+     73,
+     61
     ],
     "ultra": [
-     66,
-     73
+     73,
+     66
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 122.01,
+   "podstawa": 129.75,
    "zmiany": {
     "value": [
-     12,
-     26
+     26,
+     15
     ],
     "overall": [
-     65,
-     69
+     69,
+     65
     ],
     "ultra": [
-     68,
-     71
+     71,
+     69
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
-   "podstawa": 83.12,
+   "podstawa": 109.87,
    "zmiany": {
     "value": [
-     42,
-     81
+     81,
+     43
     ],
     "overall": [
-     73,
-     86
+     86,
+     73
     ],
     "ultra": [
-     73,
-     81
+     81,
+     74
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
-   "podstawa": 88.88,
+   "podstawa": 94.31,
    "zmiany": {
     "value": [
-     63,
-     73
+     73,
+     65
     ],
     "overall": [
-     67,
-     70
+     70,
+     68
     ],
     "ultra": [
-     63,
-     65
+     65,
+     64
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
-   "podstawa": 115.72,
+   "podstawa": 152.12,
    "zmiany": {
     "value": [
-     0,
-     35
+     35,
+     0
     ],
     "overall": [
-     62,
-     73
+     73,
+     62
     ],
     "ultra": [
-     74,
-     81
+     81,
+     74
     ]
    }
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 64GB DDR5, 2TB SSD",
    "rodzaj": "pc",
-   "podstawa": 115.46,
+   "podstawa": 156.65,
    "zmiany": {
     "value": [
-     0,
-     35
+     35,
+     0
     ],
     "overall": [
-     61,
-     72
+     72,
+     61
     ],
     "ultra": [
-     66,
-     73
+     73,
+     66
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, Hunter 3",
    "rodzaj": "pc",
-   "podstawa": 119.1,
+   "podstawa": 128.29,
    "zmiany": {
     "value": [
-     28,
-     30
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (5)",
-   "rodzaj": "pc",
-   "podstawa": 109.22,
-   "zmiany": {
-    "value": [
-     43,
-     44
+     22,
+     17
     ],
     "overall": [
-     68,
+     69,
+     67
+    ],
+    "ultra": [
+     79,
+     78
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, PANO 130R PZ ARGB Black",
+   "rodzaj": "pc",
+   "podstawa": 131.89,
+   "zmiany": {
+    "value": [
+     16,
+     12
+    ],
+    "overall": [
+     67,
+     66
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "podstawa": 131.75,
+   "zmiany": {
+    "value": [
+     26,
+     12
+    ],
+    "overall": [
+     67,
+     63
+    ],
+    "ultra": [
+     69,
+     67
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD, 850W, ARX 700 ARGB (3)",
+   "rodzaj": "pc",
+   "podstawa": 140.2,
+   "zmiany": {
+    "value": [
+     5,
+     0
+    ],
+    "overall": [
+     64,
+     62
+    ],
+    "ultra": [
+     75,
+     74
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD, 850W, Pano 130",
+   "rodzaj": "pc",
+   "podstawa": 113.8,
+   "zmiany": {
+    "value": [
+     42,
+     37
+    ],
+    "overall": [
+     65,
+     64
+    ],
+    "ultra": [
+     70,
      69
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (4)",
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
    "rodzaj": "pc",
-   "podstawa": 106.62,
+   "podstawa": 115.96,
+   "zmiany": {
+    "value": [
+     29,
+     34
+    ],
+    "overall": [
+     66,
+     68
+    ],
+    "ultra": [
+     63,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD, 850W, Pano 130",
+   "rodzaj": "pc",
+   "podstawa": 119.53,
+   "zmiany": {
+    "value": [
+     34,
+     29
+    ],
+    "overall": [
+     63,
+     61
+    ],
+    "ultra": [
+     68,
+     67
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 245KF, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "podstawa": 107.92,
+   "zmiany": {
+    "value": [
+     45,
+     46
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "podstawa": 100.63,
+   "zmiany": {
+    "value": [
+     65,
+     56
+    ],
+    "overall": [
+     65,
+     62
+    ],
+    "ultra": [
+     56,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (7)",
+   "rodzaj": "pc",
+   "podstawa": 100.7,
+   "zmiany": {
+    "value": [
+     65,
+     56
+    ],
+    "overall": [
+     65,
+     62
+    ],
+    "ultra": [
+     56,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "podstawa": 108.38,
    "zmiany": {
     "value": [
      50,
-     48
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
-   "rodzaj": "pc",
-   "podstawa": 104.65,
-   "zmiany": {
-    "value": [
-     53,
-     51
+     45
     ],
     "overall": [
-     63,
-     62
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (7)",
-   "rodzaj": "pc",
-   "podstawa": 104.93,
-   "zmiany": {
-    "value": [
+     62,
+     60
+    ],
+    "ultra": [
      54,
-     50
-    ],
-    "overall": [
-     63,
-     62
+     53
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (8)",
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (7)",
    "rodzaj": "pc",
-   "podstawa": 114.51,
+   "podstawa": 108.45,
    "zmiany": {
     "value": [
-     42,
-     36
+     49,
+     45
+    ],
+    "overall": [
+     61,
+     60
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "podstawa": 123.87,
+   "zmiany": {
+    "value": [
+     27,
+     23
+    ],
+    "overall": [
+     65,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "podstawa": 123.94,
+   "zmiany": {
+    "value": [
+     27,
+     23
+    ],
+    "overall": [
+     65,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "podstawa": 112.61,
+   "zmiany": {
+    "value": [
+     44,
+     39
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     65,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "podstawa": 112.68,
+   "zmiany": {
+    "value": [
+     43,
+     39
+    ],
+    "overall": [
+     69,
+     67
+    ],
+    "ultra": [
+     65,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "podstawa": 109.31,
+   "zmiany": {
+    "value": [
+     48,
+     44
+    ],
+    "overall": [
+     61,
+     60
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "podstawa": 116.94,
+   "zmiany": {
+    "value": [
+     37,
+     33
     ],
     "overall": [
      59,
@@ -1378,400 +3209,17 @@
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (4)",
    "rodzaj": "pc",
-   "podstawa": 106.06,
+   "podstawa": 117.08,
    "zmiany": {
     "value": [
-     53,
-     48
-    ],
-    "overall": [
-     63,
-     61
-    ],
-    "ultra": [
-     48,
-     47
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (9)",
-   "rodzaj": "pc",
-   "podstawa": 116.06,
-   "zmiany": {
-    "value": [
-     39,
-     34
-    ],
-    "overall": [
-     58,
-     56
-    ],
-    "ultra": [
-     51,
-     50
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (6)",
-   "rodzaj": "pc",
-   "podstawa": 106.06,
-   "zmiany": {
-    "value": [
-     53,
-     48
-    ],
-    "overall": [
-     63,
-     61
-    ],
-    "ultra": [
-     48,
-     47
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD",
-   "rodzaj": "pc",
-   "podstawa": 114.51,
-   "zmiany": {
-    "value": [
-     38,
-     36
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
-   "rodzaj": "pc",
-   "podstawa": 119.04,
-   "zmiany": {
-    "value": [
-     31,
-     30
-    ],
-    "overall": [
-     56,
-     55
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (4)",
-   "rodzaj": "pc",
-   "podstawa": 137.07,
-   "zmiany": {
-    "value": [
-     5,
-     4
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 98.58,
-   "zmiany": {
-    "value": [
-     58,
-     59
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 116.27,
-   "zmiany": {
-    "value": [
-     33,
-     34
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 109.87,
-   "zmiany": {
-    "value": [
-     42,
-     43
-    ],
-    "overall": [
-     74,
-     75
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD",
-   "rodzaj": "pc",
-   "podstawa": 99.39,
-   "zmiany": {
-    "value": [
-     61,
-     58
-    ],
-    "overall": [
-     69,
-     68
-    ],
-    "ultra": [
-     65,
-     64
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (6)",
-   "rodzaj": "pc",
-   "podstawa": 117.85,
-   "zmiany": {
-    "value": [
-     31,
-     32
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 102.37,
-   "zmiany": {
-    "value": [
-     56,
-     54
-    ],
-    "overall": [
-     68,
-     67
-    ],
-    "ultra": [
-     64,
-     63
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 127.93,
-   "zmiany": {
-    "value": [
-     16,
-     17
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 103.48,
-   "zmiany": {
-    "value": [
-     51,
-     52
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 96.5,
-   "zmiany": {
-    "value": [
-     60,
-     62
-    ],
-    "overall": [
-     68,
-     69
-    ],
-    "ultra": [
-     71,
-     72
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 114.07,
-   "zmiany": {
-    "value": [
-     35,
-     37
-    ],
-    "overall": [
-     68,
-     69
-    ],
-    "ultra": [
-     64,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (9)",
-   "rodzaj": "pc",
-   "podstawa": 117.68,
-   "zmiany": {
-    "value": [
-     31,
-     32
-    ],
-    "overall": [
-     64,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 122.52,
-   "zmiany": {
-    "value": [
-     24,
-     25
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (2)",
-   "rodzaj": "pc",
-   "podstawa": 94.79,
-   "zmiany": {
-    "value": [
-     67,
-     65
-    ],
-    "overall": [
-     65,
-     64
-    ],
-    "ultra": [
-     50,
-     49
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (3)",
-   "rodzaj": "pc",
-   "podstawa": 114.23,
-   "zmiany": {
-    "value": [
-     39,
-     37
-    ],
-    "overall": [
-     69,
-     68
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (5)",
-   "rodzaj": "pc",
-   "podstawa": 110.28,
-   "zmiany": {
-    "value": [
-     45,
-     42
-    ],
-    "overall": [
-     71,
-     70
-    ],
-    "ultra": [
-     66,
-     65
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (3)",
-   "rodzaj": "pc",
-   "podstawa": 110.28,
-   "zmiany": {
-    "value": [
-     44,
-     42
-    ],
-    "overall": [
-     69,
-     68
-    ],
-    "ultra": [
-     59,
-     58
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
-   "rodzaj": "pc",
-   "podstawa": 105.21,
-   "zmiany": {
-    "value": [
-     51,
-     50
-    ],
-    "overall": [
-     61,
-     60
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (3)",
-   "rodzaj": "pc",
-   "podstawa": 106.48,
-   "zmiany": {
-    "value": [
-     51,
-     48
-    ],
-    "overall": [
-     61,
-     60
-    ],
-    "ultra": [
-     47,
-     46
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (4)",
-   "rodzaj": "pc",
-   "podstawa": 104.37,
-   "zmiany": {
-    "value": [
-     53,
-     51
-    ]
-   }
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD",
-   "rodzaj": "pc",
-   "podstawa": 112.54,
-   "zmiany": {
-    "value": [
-     42,
-     39
+     37,
+     33
     ],
     "overall": [
      59,
-     58
+     57
     ],
     "ultra": [
      52,
@@ -1780,51 +3228,218 @@
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (2)",
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
    "rodzaj": "pc",
-   "podstawa": 110.85,
+   "podstawa": 105.83,
    "zmiany": {
     "value": [
-     44,
-     42
+     53,
+     49
     ],
     "overall": [
+     62,
+     60
+    ],
+    "ultra": [
+     54,
+     53
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "podstawa": 105.97,
+   "zmiany": {
+    "value": [
+     53,
+     49
+    ],
+    "overall": [
+     62,
+     60
+    ],
+    "ultra": [
+     54,
+     53
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "podstawa": 124.58,
+   "zmiany": {
+    "value": [
+     26,
+     22
+    ],
+    "overall": [
+     65,
+     64
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "podstawa": 132.22,
+   "zmiany": {
+    "value": [
+     15,
+     11
+    ],
+    "overall": [
+     61,
+     60
+    ],
+    "ultra": [
      60,
      59
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (2)",
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
    "rodzaj": "pc",
-   "podstawa": 111.83,
+   "podstawa": 121.11,
    "zmiany": {
     "value": [
-     45,
-     40
+     31,
+     27
     ],
     "overall": [
-     60,
-     58
-    ],
-    "ultra": [
-     46,
-     45
+     66,
+     65
     ]
    }
   },
   {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (5)",
+   "nazwa": "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
    "rodzaj": "pc",
-   "podstawa": 112.68,
+   "podstawa": 121.25,
    "zmiany": {
     "value": [
-     42,
-     39
+     31,
+     27
     ],
     "overall": [
+     66,
+     65
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
+   "rodzaj": "pc",
+   "podstawa": 101.88,
+   "zmiany": {
+    "value": [
+     59,
+     54
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     56,
+     55
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)",
+   "rodzaj": "pc",
+   "podstawa": 103.33,
+   "zmiany": {
+    "value": [
      57,
-     56
+     52
+    ],
+    "overall": [
+     64,
+     62
+    ],
+    "ultra": [
+     55,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (11)",
+   "rodzaj": "pc",
+   "podstawa": 101.94,
+   "zmiany": {
+    "value": [
+     59,
+     54
+    ],
+    "overall": [
+     65,
+     63
+    ],
+    "ultra": [
+     56,
+     55
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (12)",
+   "rodzaj": "pc",
+   "podstawa": 103.47,
+   "zmiany": {
+    "value": [
+     57,
+     52
+    ],
+    "overall": [
+     64,
+     62
+    ],
+    "ultra": [
+     55,
+     54
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "podstawa": 109.51,
+   "zmiany": {
+    "value": [
+     48,
+     44
+    ],
+    "overall": [
+     62,
+     61
+    ],
+    "ultra": [
+     54,
+     53
+    ]
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (7)",
+   "rodzaj": "pc",
+   "podstawa": 110.97,
+   "zmiany": {
+    "value": [
+     46,
+     41
+    ],
+    "overall": [
+     61,
+     60
+    ],
+    "ultra": [
+     53,
+     52
     ]
    }
   }

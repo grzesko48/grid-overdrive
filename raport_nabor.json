@@ -1,35 +1,31 @@
 {
  "dopisane_monitory": [
-  "Acer KG240YP0bi"
+  "Samsung Essential G3 LS24HG350EUXEN",
+  "Samsung Essential G3 LS27HG350EUXEN"
  ],
  "dopisane_pc": [
-  "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
-  "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
-  "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
-  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (5)",
-  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (6)",
-  "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (3)",
-  "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
-  "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
-  "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
-  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD",
-  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (2)",
-  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
-  "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (3)",
-  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
-  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (6)",
-  "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (3)",
-  "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
-  "Morele | Ryzen 7 7700, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
-  "Morele | Ryzen 7 7700, RTX 5060 Ti 8GB, 32GB DDR5, 2TB SSD (2)",
-  "Morele | Ryzen 7 9700X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD"
+  "Morele | Core i5-14600KF, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
+  "Morele | Core i5-12400F, RX 9070 16GB, 16GB DDR5, 512GB SSD (3)",
+  "Morele | Core i5-12400F, RX 9070 16GB, 16GB DDR5, 512GB SSD (4)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (2)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (6)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (8)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+  "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (2)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 1TB SSD (3)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 1TB SSD (4)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 2TB SSD (3)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 2TB SSD (4)",
+  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (2)",
+  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (3)"
  ],
- "uzupelnione": [
-  [
-   "MSI MAG 274QPF X32",
-   "mediamarkt"
-  ]
- ],
+ "uzupelnione": [],
  "konflikty": [],
  "pominiete": [
   [
@@ -42,47 +38,47 @@
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 612 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 619 adresów w następnych przebiegach"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600292336/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600296855/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600297831/",
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600297801/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-32-gb-rtx-5050-1-tb-m-2-pcie-windows-11-pro-600296540/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-32-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600296450/",
    "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 1900 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 1379 adresów w następnych przebiegach"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-7500f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600296292/",
-   "cena 6040 zł poniżej progu 6500 zł"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-8400f-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600297025/",
-   "cena 6170 zł poniżej progu 6500 zł"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-8400f-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600297027/",
-   "cena 6170 zł poniżej progu 6500 zł"
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600288122/",
+   "cena 6100 zł poniżej progu 6500 zł"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 930, do sprawdzenia 637"
+   "monitor": "lista 938, do sprawdzenia 644"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 55, do sprawdzenia 1",
+   "monitor": "lista 61, do sprawdzenia 2",
    "pc": "lista 12, do sprawdzenia 0"
   },
   "plugnplay": {
@@ -92,7 +88,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 1978, do sprawdzenia 1925"
+   "pc": "lista 1474, do sprawdzenia 1404"
   }
  }
 }
