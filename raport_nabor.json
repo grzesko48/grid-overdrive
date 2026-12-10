@@ -1,31 +1,22 @@
 {
- "dopisane_monitory": [
-  "Samsung Essential G3 LS24HG350EUXEN",
-  "Samsung Essential G3 LS27HG350EUXEN"
- ],
+ "dopisane_monitory": [],
  "dopisane_pc": [
-  "Morele | Core i5-14600KF, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
-  "Morele | Core i5-12400F, RX 9070 16GB, 16GB DDR5, 512GB SSD (3)",
-  "Morele | Core i5-12400F, RX 9070 16GB, 16GB DDR5, 512GB SSD (4)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (2)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (6)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (8)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
-  "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (2)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 1TB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 1TB SSD (4)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 2TB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 2TB SSD (4)",
-  "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (2)",
-  "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (3)"
+  "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
+  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (4)",
+  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (5)",
+  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (6)",
+  "Morele | Core i5-12400F, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD",
+  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (4)",
+  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (5)",
+  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
+  "Morele | Core i5-12400F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (2)"
  ],
- "uzupelnione": [],
+ "uzupelnione": [
+  [
+   "ASUS TUF Gaming VG32VQM5B",
+   "mediamarkt"
+  ]
+ ],
  "konflikty": [],
  "pominiete": [
   [
@@ -38,48 +29,92 @@
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 619 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 600 adresów w następnych przebiegach"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600296855/",
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292273/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600292277/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-1-tb-m-2-pcie-windows-11-pro-600273004/",
    "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-ti-512-gb-m-2-pcie-windows-11-pro-600297801/",
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-1-tb-m-2-pcie-windows-11-pro-600293005/",
    "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-32-gb-rtx-5050-1-tb-m-2-pcie-windows-11-pro-600296540/",
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-2-tb-m-2-pcie-windows-11-pro-600297059/",
    "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-32-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600296450/",
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600292950/",
    "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600292954/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600296998/",
+   "brak pola „Model procesora” w specyfikacji (sklep podaje: 'Brak danych')"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600287935/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600287944/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600288027/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600287936/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600287938/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600287981/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-2-tb-m-2-pcie-windows-11-pro-600287983/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
+  ],
+  [
+   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600287890/",
+   "nieczytelna pamięć karty: '16 GB, 8 GB'"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 1379 adresów w następnych przebiegach"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-rtx-5050-512-gb-m-2-pcie-windows-11-pro-600288122/",
-   "cena 6100 zł poniżej progu 6500 zł"
+   "limit pobrań (25 na sklep) — 1116 adresów w następnych przebiegach"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 938, do sprawdzenia 644"
+   "monitor": "lista 918, do sprawdzenia 625"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 61, do sprawdzenia 2",
-   "pc": "lista 12, do sprawdzenia 0"
+   "monitor": "lista 62, do sprawdzenia 1",
+   "pc": "lista 14, do sprawdzenia 0"
   },
   "plugnplay": {
    "pc": "lista 79, do sprawdzenia 0"
@@ -88,7 +123,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 1474, do sprawdzenia 1404"
+   "pc": "lista 1206, do sprawdzenia 1141"
   }
  }
 }
