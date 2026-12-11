@@ -1,5 +1,5 @@
 {
- "katalog_pozycji": 892,
+ "katalog_pozycji": 891,
  "nasze_identyfikatory": 559,
  "zniknely": [
   {
@@ -305,6 +305,11 @@
   {
    "id": "26767",
    "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "26870",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD, 850W, Night Hunter",
    "wpisow": 1
   }
  ],
