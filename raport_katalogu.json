@@ -1,5 +1,5 @@
 {
- "katalog_pozycji": 891,
+ "katalog_pozycji": 893,
  "nasze_identyfikatory": 559,
  "zniknely": [
   {
@@ -20,6 +20,11 @@
   {
    "id": "20267",
    "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD, 650W, Exo ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "20371",
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 Ti 16GB, 32GB DDR5, 1000GB SSD, 650W, Stellar 5F ARGB White",
    "wpisow": 1
   },
   {
@@ -110,6 +115,11 @@
   {
    "id": "22593",
    "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 32GB DDR5, 1000GB SSD, 650W, Stellar 5F ARGB White (2)",
+   "wpisow": 1
+  },
+  {
+   "id": "22615",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB. Vector V100 ARGB White (2)",
    "wpisow": 1
   },
   {
@@ -371,7 +381,7 @@
   {
    "id": "26508",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR, 1TB SSD, 850W, Aquarius 8000",
-   "cena": 9799,
+   "cena": 10599,
    "url": "https://sklep.hard-pc.pl/p26508,zestaw-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr-1tb-ssd-850w-aquarius-8000.html"
   },
   {
@@ -397,6 +407,12 @@
    "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
    "cena": 6919,
    "url": "https://sklep.hard-pc.pl/p26848,zestaw-ryzen-5-7500f-rx-9070-gre-12gb-16gb-ddr5-1tb-ssd-750w-signum-300-argb.html"
+  },
+  {
+   "id": "26914",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Dan A3 Wood",
+   "cena": 11309,
+   "url": "https://sklep.hard-pc.pl/p26914,zestaw-ryzen-7-7800x3d-rx-9070-16gb-32gb-ddr5-2tb-ssd-850w-dan-a3-wood.html"
   }
  ]
 }
