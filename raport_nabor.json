@@ -1,31 +1,33 @@
 {
- "dopisane_monitory": [],
+ "dopisane_monitory": [
+  "Acer SA243YP1bip"
+ ],
  "dopisane_pc": [
-  "Morele | Core i7-12700KF, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (4)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (8)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (9)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (6)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (7)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (8)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (9)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (5)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (6)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (7)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (8)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (4)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (5)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (6)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (7)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (5)",
-  "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (6)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (7)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (5)",
-  "Morele | Core Ultra 5 245KF, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)"
+  "Morele | Core Ultra 7 265KF, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (2)",
+  "Morele | Core Ultra 7 265KF, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (3)",
+  "Morele | Core Ultra 7 265KF, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (2)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (2)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (3)",
+  "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (4)",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (2)",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (2)",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (3)",
+  "Morele | Ryzen 5 7500X3D, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (4)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (2)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 64GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (2)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 64GB DDR5, 2TB SSD (3)"
  ],
  "uzupelnione": [],
  "konflikty": [],
@@ -39,16 +41,12 @@
    "limit pobrań (25 na sklep) — 615 adresów w następnych przebiegach"
   ],
   [
-   "https://mediamarkt.pl/pl/product/_gaming-monitor-philips-evnia-34m2c3500l00-czarny-145617555.html",
-   "przekątna 34\" poza zakresem 23.8–32\""
-  ],
-  [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 130 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 96 adresów w następnych przebiegach"
   ]
  ],
  "sklepy": {
@@ -60,8 +58,8 @@
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 53, do sprawdzenia 2",
-   "pc": "lista 11, do sprawdzenia 0"
+   "monitor": "lista 50, do sprawdzenia 1",
+   "pc": "lista 10, do sprawdzenia 0"
   },
   "plugnplay": {
    "pc": "lista 71, do sprawdzenia 0"
@@ -70,7 +68,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 180, do sprawdzenia 155"
+   "pc": "lista 164, do sprawdzenia 121"
   }
  }
 }
