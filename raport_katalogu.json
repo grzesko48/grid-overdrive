@@ -1,5 +1,5 @@
 {
- "katalog_pozycji": 893,
+ "katalog_pozycji": 894,
  "nasze_identyfikatory": 559,
  "zniknely": [
   {
@@ -327,61 +327,55 @@
   {
    "id": "22648",
    "nazwa": "Zestaw Powered by MSI | Ryzen 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "cena": 9869,
+   "cena": 10069,
    "url": "https://sklep.hard-pc.pl/p22648,zestaw-powered-by-msi-ryzen-7500f-rtx-5070-12gb-32gb-ddr5-1tb-ssd-850w-pano-130r-pz.html"
   },
   {
    "id": "22649",
    "nazwa": "Zestaw Powered by MSI | Ryzen 7 7700, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "cena": 10119,
+   "cena": 10319,
    "url": "https://sklep.hard-pc.pl/p22649,zestaw-powered-by-msi-ryzen-7-7700-rtx-5070-12gb-32gb-ddr5-1tb-ssd-850w-pano-130r-pz.html"
   },
   {
    "id": "22650",
    "nazwa": "Zestaw Powered by MSI | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "cena": 10669,
+   "cena": 10869,
    "url": "https://sklep.hard-pc.pl/p22650,zestaw-powered-by-msi-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr5-1tb-ssd-850w-pano-130r-pz.html"
   },
   {
    "id": "22886",
    "nazwa": "Zestaw Powered by MSI | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "cena": 12139,
+   "cena": 12339,
    "url": "https://sklep.hard-pc.pl/p22886,zestaw-powered-by-msi-ryzen-7-9800x3d-rtx-5070-12gb-32gb-ddr5-1tb-ssd-850w-pano-130r-pz.html"
   },
   {
    "id": "25528",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 1TB SSD, 850W, Aquarius 8000",
-   "cena": 8229,
+   "cena": 8429,
    "url": "https://sklep.hard-pc.pl/p25528,zestaw-ryzen-7-7800x3d-rtx-5070-12gb-1tb-ssd-850w-aquarius-8000.html"
   },
   {
    "id": "25987",
    "nazwa": "Zestaw Redragon | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, GC 623 ARGB",
-   "cena": 10489,
+   "cena": 10689,
    "url": "https://sklep.hard-pc.pl/p25987,zestaw-redragon-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr5-1tb-ssd-850w-gc-623-argb.html"
-  },
-  {
-   "id": "25992",
-   "nazwa": "Zestaw Redragon | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, GC 623 ARGB",
-   "cena": 12439,
-   "url": "https://sklep.hard-pc.pl/p25992,zestaw-redragon-ryzen-7-7800x3d-rtx-5070-ti-16gb-32gb-ddr5-1tb-ssd-850w-gc-623-argb.html"
   },
   {
    "id": "25995",
    "nazwa": "Zestaw Redragon | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, GC 625 ARGB",
-   "cena": 10589,
+   "cena": 10789,
    "url": "https://sklep.hard-pc.pl/p25995,zestaw-redragon-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr5-1tb-ssd-850w-gc-625-argb.html"
   },
   {
    "id": "26035",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 1TB SSD, 850W, Fishtank 6000 Corona",
-   "cena": 8059,
+   "cena": 8259,
    "url": "https://sklep.hard-pc.pl/p26035,zestaw-ryzen-7-7800x3d-rtx-5070-12gb-1tb-ssd-850w-fishtank-6000-corona.html"
   },
   {
    "id": "26508",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR, 1TB SSD, 850W, Aquarius 8000",
-   "cena": 10599,
+   "cena": 10799,
    "url": "https://sklep.hard-pc.pl/p26508,zestaw-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr-1tb-ssd-850w-aquarius-8000.html"
   },
   {
@@ -393,7 +387,7 @@
   {
    "id": "26777",
    "nazwa": "Zestaw | Ryzen 7 7700, RTX 5060 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Define 7 Compact",
-   "cena": 11019,
+   "cena": 11219,
    "url": "https://sklep.hard-pc.pl/p26777,zestaw-ryzen-7-7700-rtx-5060-ti-16gb-32gb-ddr5-1tb-ssd-850w-define-7-compact.html"
   },
   {
@@ -405,13 +399,13 @@
   {
    "id": "26848",
    "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
-   "cena": 6919,
+   "cena": 7419,
    "url": "https://sklep.hard-pc.pl/p26848,zestaw-ryzen-5-7500f-rx-9070-gre-12gb-16gb-ddr5-1tb-ssd-750w-signum-300-argb.html"
   },
   {
    "id": "26914",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Dan A3 Wood",
-   "cena": 11309,
+   "cena": 11709,
    "url": "https://sklep.hard-pc.pl/p26914,zestaw-ryzen-7-7800x3d-rx-9070-16gb-32gb-ddr5-2tb-ssd-850w-dan-a3-wood.html"
   }
  ]
