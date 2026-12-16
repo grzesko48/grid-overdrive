@@ -1,6 +1,6 @@
 {
- "katalog_pozycji": 894,
- "nasze_identyfikatory": 559,
+ "katalog_pozycji": 897,
+ "nasze_identyfikatory": 560,
  "zniknely": [
   {
    "id": "19716",
@@ -407,6 +407,12 @@
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Dan A3 Wood",
    "cena": 11709,
    "url": "https://sklep.hard-pc.pl/p26914,zestaw-ryzen-7-7800x3d-rx-9070-16gb-32gb-ddr5-2tb-ssd-850w-dan-a3-wood.html"
+  },
+  {
+   "id": "26923",
+   "nazwa": "Zestaw | Intel Ultra 5 250Kf, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, Ventum 200",
+   "cena": 7499,
+   "url": "https://sklep.hard-pc.pl/p26923,zestaw-intel-ultra-5-250kf-rtx-5060-8gb-32gb-ddr5-1tb-ssd-650w-ventum-200.html"
   }
  ]
 }

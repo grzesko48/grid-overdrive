@@ -1,8 +1,7 @@
 {
  "dopisane": [
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (2)",
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (2) (custom: 32GB RAM)",
-  "Zestaw | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB"
+  "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB",
+  "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB (custom: 32GB RAM)"
  ],
  "pominiete": [
   [
@@ -16,10 +15,6 @@
   [
    "Zestaw Powered by MSI | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
    "tytuł w nieznanym kształcie: 'Zestaw Powered by MSI | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ'"
-  ],
-  [
-   "Zestaw Powered by MSI | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
-   "tytuł w nieznanym kształcie: 'Zestaw Powered by MSI | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ'"
   ],
   [
    "Zestaw Powered by MSI | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
@@ -266,52 +261,12 @@
    "karta spoza słownika klas: 'RTX 3050 6GB' — dopisz ją do KLASA_GPU z klasą ustaloną na podstawie testów albo pomiń zestaw"
   ],
   [
-   "Zestaw | Intel Ultra 7 265KF, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "cena poza progiem: 12899 zł bez systemu, 13438 z Windowsem"
-  ],
-  [
-   "Zestaw | Ryzen 7 9800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Regnum 400 ARGB",
-   "cena poza progiem: 12949 zł bez systemu, 13488 z Windowsem"
-  ],
-  [
-   "Zestaw | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
-   "cena poza progiem: 12689 zł bez systemu, 13228 z Windowsem"
-  ],
-  [
    "Zestaw | Ryzen 7 7800X3D, RTX 5070 TI 16GB, 32GB DDR5, 1TB SSD, Stellar 5F ARGB WHITE",
    "brak mocy zasilacza"
   ],
   [
-   "Zestaw | Intel Ultra 7 270K Plus, RTX 5070 Ti 16GB, 1TB SSD, 32GB DDR5, 850W, Pano 130 ARGB",
-   "cena poza progiem: 12719 zł bez systemu, 13258 z Windowsem"
-  ],
-  [
-   "Zestaw | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Aquarius 8000",
-   "cena poza progiem: 12669 zł bez systemu, 13208 z Windowsem"
-  ],
-  [
-   "Zestaw | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, PANO 130R PZ ARGB Black",
-   "cena poza progiem: 12729 zł bez systemu, 13268 z Windowsem"
-  ],
-  [
-   "Zestaw | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Fishtank 6000 Corona",
-   "cena poza progiem: 12669 zł bez systemu, 13208 z Windowsem"
-  ],
-  [
-   "Zestaw | Intel Ultra 7 270K Plus, RTX 5070 Ti 16GB, 1TB SSD, 32GB DDR5, 850W, Night Hunter",
-   "cena poza progiem: 12689 zł bez systemu, 13228 z Windowsem"
-  ],
-  [
-   "Zestaw | Intel Ultra 5 250KF Plus, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Pure Base 501",
-   "towar niedostępny"
-  ],
-  [
    "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
    "towar niedostępny"
-  ],
-  [
-   "Zestaw | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Lian li V100 ARGB",
-   "cena poza progiem: 12719 zł bez systemu, 13258 z Windowsem"
   ],
   [
    "Zestaw | Ryzen 7 7700, RTX 5060 Ti 16GB, 32GB DDR5, 1TB SSD, 850W, Define 7 Compact",
@@ -322,8 +277,12 @@
    "towar niedostępny"
   ],
   [
-   "Zestaw | Ryzen 7 9800X3D, RTX 5070 TI 16GB, 32GB DDR5, 1TB SSD, 850W, Lian Li V100",
-   "cena poza progiem: 12799 zł bez systemu, 13338 z Windowsem"
+   "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Dan A3 Wood",
+   "towar niedostępny"
+  ],
+  [
+   "Zestaw | Intel Ultra 5 250Kf, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, Ventum 200",
+   "towar niedostępny"
   ]
  ]
 }
