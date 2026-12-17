@@ -1,15 +1,15 @@
 {
- "data": "16 grudnia 2026",
+ "data": "17 grudnia 2026",
  "pobrano": {
-  "ok": 2312,
+  "ok": 1802,
   "brak_ceny": 0,
-  "wycofany": 53,
+  "wycofany": 16,
   "zablokowane": 0,
   "robots": 0,
-  "blad": 465
+  "blad": 1025
  },
- "pokrycie_proc": 82,
- "zmian_cen": 218,
+ "pokrycie_proc": 63,
+ "zmian_cen": 267,
  "do_przejrzenia": [
   {
    "nazwa": "Samsung Odyssey G6 LS27BG650EUXEN",
@@ -17,6 +17,13 @@
    "stara": 6909,
    "nowa": 1378,
    "zmiana_proc": -80
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
+   "sklep": "morele",
+   "stara": 1452,
+   "nowa": 2388,
+   "zmiana_proc": 64
   },
   {
    "nazwa": "LG UltraGear 27GX704A-B",
@@ -33,46 +40,32 @@
    "zmiana_proc": 51
   },
   {
-   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
-   "sklep": "mediamarkt",
-   "stara": 1732,
-   "nowa": 2472,
-   "zmiana_proc": 43
-  },
-  {
    "nazwa": "Acer Nitro ED270P0bmipx",
    "sklep": "morele",
    "stara": 521,
-   "nowa": 788,
-   "zmiana_proc": 51
+   "nowa": 790,
+   "zmiana_proc": 52
   },
   {
    "nazwa": "Acer Predator XB253QF3bmiiprx",
    "sklep": "morele",
    "stara": 529,
-   "nowa": 769,
-   "zmiana_proc": 45
+   "nowa": 770,
+   "zmiana_proc": 46
   },
   {
    "nazwa": "Acer Vero B8 B278UGbemiqprcuzx",
    "sklep": "morele",
    "stara": 1069,
-   "nowa": 1556,
+   "nowa": 1560,
    "zmiana_proc": 46
-  },
-  {
-   "nazwa": "AG Neovo LA-2403",
-   "sklep": "morele",
-   "stara": 351,
-   "nowa": 809,
-   "zmiana_proc": 130
   },
   {
    "nazwa": "AG Neovo LH-2404",
    "sklep": "morele",
    "stara": 423,
-   "nowa": 1170,
-   "zmiana_proc": 177
+   "nowa": 1169,
+   "zmiana_proc": 176
   },
   {
    "nazwa": "AOC C27G42E",
@@ -96,95 +89,97 @@
    "zmiana_proc": 73
   },
   {
-   "nazwa": "ASUS TUF Gaming VG279Q3R",
-   "sklep": "morele",
-   "stara": 597,
-   "nowa": 938,
-   "zmiana_proc": 57
-  },
-  {
    "nazwa": "AOC 24G4XE",
    "sklep": "morele",
    "stara": 383,
    "nowa": 800,
    "zmiana_proc": 109
-  },
-  {
-   "nazwa": "LENOVO Legion T5 30IAS10 (Core Ultra 5 225, RTX 5060 8GB)",
-   "sklep": "mediamarkt",
-   "stara": 6899,
-   "nowa": 10599,
-   "zmiana_proc": 54
   }
  ],
  "zmiany_dostepnosci": [
   {
-   "nazwa": "Gigabyte GO27Q24A",
+   "nazwa": "Gigabyte GO27Q24",
    "bylo": [
+    "mediamarkt",
     "morele"
    ],
+   "jest": []
+  },
+  {
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
+   "bylo": [],
    "jest": [
-    "mediamarkt",
     "morele"
    ]
   },
   {
-   "nazwa": "MSI MAG 274QP QD-OLED X24",
-   "bylo": [
-    "morele"
-   ],
-   "jest": [
-    "mediamarkt",
-    "morele"
-   ]
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27AQDMG",
+   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
    "bylo": [],
    "jest": [
     "mediamarkt"
    ]
   },
   {
-   "nazwa": "LG UltraGear 27GS95QE-B",
-   "bylo": [],
-   "jest": [
-    "morele"
-   ]
-  },
-  {
-   "nazwa": "Gigabyte G27Q3 EK",
-   "bylo": [],
-   "jest": [
-    "morele"
-   ]
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQL3A",
+   "nazwa": "AOC 24G2U/BK",
    "bylo": [
     "morele"
    ],
    "jest": []
   },
   {
-   "nazwa": "ASUS VZ249HG",
+   "nazwa": "AOC 24G4HA",
    "bylo": [
     "morele"
    ],
    "jest": []
+  },
+  {
+   "nazwa": "Acer ED320QW0bmiipx",
+   "bylo": [
+    "morele"
+   ],
+   "jest": []
+  },
+  {
+   "nazwa": "Acer Nitro XZ270W0bmiiphx",
+   "bylo": [],
+   "jest": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "Acer SA242YH1",
+   "bylo": [],
+   "jest": [
+    "morele"
+   ]
   }
  ],
  "doplaty_systemu": [],
  "ukryte": [
   {
-   "nazwa": "LG UltraGear 27GS95QE-B",
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
    "rodzaj": "monitor",
    "sklepy": [
     "morele"
    ]
   },
   {
-   "nazwa": "Gigabyte G27Q3 EK",
+   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
+   "rodzaj": "monitor",
+   "sklepy": [
+    "mediamarkt"
+   ]
+  },
+  {
+   "nazwa": "Acer Nitro XZ270W0bmiiphx",
+   "rodzaj": "monitor",
+   "sklepy": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "Acer SA242YH1",
    "rodzaj": "monitor",
    "sklepy": [
     "morele"
@@ -193,14 +188,14 @@
  ],
  "przywrocone": [
   {
-   "nazwa": "ASUS TUF Gaming VG27AQL3A",
+   "nazwa": "AOC 24G2U/BK",
    "rodzaj": "monitor",
    "sklepy": [
     "morele"
    ]
   },
   {
-   "nazwa": "ASUS VZ249HG",
+   "nazwa": "AOC 24G4HA",
    "rodzaj": "monitor",
    "sklepy": [
     "morele"
@@ -4155,2056 +4150,2509 @@
    "nazwa": "Philips Evnia 27M2N3501PA/00",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 846,
-   "nowa": 838,
-   "roznica": -8,
-   "naglowek": 838
+   "stara": 838,
+   "nowa": 840,
+   "roznica": 2,
+   "naglowek": 840
   },
   {
-   "nazwa": "AOC Q27G42ZE",
+   "nazwa": "AOC Q27G4ZR",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 779,
-   "nowa": 817,
-   "roznica": 38
+   "sklep": "mediamarkt",
+   "stara": 858,
+   "nowa": 851,
+   "roznica": -7
   },
   {
-   "nazwa": "iiyama G-Master GB2791QSU-B1 Gold Phoenix",
+   "nazwa": "Lenovo Legion 27Q-10",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 759,
+   "nowa": 719,
+   "roznica": -40
+  },
+  {
+   "nazwa": "Lenovo Legion 27Q-10",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1012,
-   "nowa": 899,
-   "roznica": -113,
-   "naglowek": 899
+   "stara": 719,
+   "nowa": 749,
+   "roznica": 30,
+   "naglowek": 749
   },
   {
    "nazwa": "Gigabyte MO27Q2A",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2389,
-   "nowa": 2361,
-   "roznica": -28
+   "stara": 2361,
+   "nowa": 2208,
+   "roznica": -153
   },
   {
    "nazwa": "Gigabyte MO27Q2A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2168,
-   "nowa": 2096,
-   "roznica": -72,
-   "naglowek": 2096
+   "stara": 2096,
+   "nowa": 2104,
+   "roznica": 8,
+   "naglowek": 2104
+  },
+  {
+   "nazwa": "Asus TUF Gaming VG27AQML5A",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1333,
+   "nowa": 1460,
+   "roznica": 127,
+   "naglowek": 1460
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQM5A",
    "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1587,
-   "nowa": 1588,
-   "roznica": 1
+   "sklep": "morele",
+   "stara": 949,
+   "nowa": 899,
+   "roznica": -50,
+   "naglowek": 899
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1614,
-   "nowa": 1610,
-   "roznica": -4
+   "stara": 1610,
+   "nowa": 1637,
+   "roznica": 27
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
+   "nazwa": "Gigabyte GO27Q24",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 1716,
+   "nowa": 1729,
+   "roznica": 13
+  },
+  {
+   "nazwa": "Gigabyte GO27Q24",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1453,
-   "nowa": 1452,
-   "roznica": -1,
-   "naglowek": 1452
+   "stara": 1549,
+   "nowa": 1649,
+   "roznica": 100,
+   "naglowek": 1649
   },
   {
    "nazwa": "AOC Q27G41ZDF",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1984,
-   "nowa": 1985,
-   "roznica": 1
+   "stara": 1985,
+   "nowa": 2276,
+   "roznica": 291
   },
   {
-   "nazwa": "AOC Q27G41ZDF",
+   "nazwa": "AOC Q27G4ZDR",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 1654,
+   "nowa": 1669,
+   "roznica": 15
+  },
+  {
+   "nazwa": "MSI MAG 274QP QD-OLED X24",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1586,
-   "nowa": 1581,
-   "roznica": -5,
-   "naglowek": 1581
+   "stara": 1595,
+   "nowa": 1575,
+   "roznica": -20,
+   "naglowek": 1575
   },
   {
    "nazwa": "AOC Q27G4SRU",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1028,
-   "nowa": 1096,
-   "roznica": 68,
-   "naglowek": 1096
+   "stara": 1096,
+   "nowa": 1158,
+   "roznica": 62,
+   "naglowek": 1158
   },
   {
    "nazwa": "AOC AGON PRO AG276QZD2",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 3584,
-   "nowa": 3587,
-   "roznica": 3
-  },
-  {
-   "nazwa": "AOC AGON PRO AG276QZD2",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1851,
-   "nowa": 1799,
-   "roznica": -52,
-   "naglowek": 1799
-  },
-  {
-   "nazwa": "AOC Q27G4ZD",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1776,
-   "nowa": 1773,
-   "roznica": -3
+   "stara": 3587,
+   "nowa": 3586,
+   "roznica": -1
   },
   {
    "nazwa": "Gigabyte GO27Q24G",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2071,
-   "nowa": 2074,
-   "roznica": 3
+   "stara": 2074,
+   "nowa": 2046,
+   "roznica": -28
   },
   {
    "nazwa": "Gigabyte GO27Q24G",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1839,
-   "nowa": 1845,
-   "roznica": 6,
-   "naglowek": 1845
+   "stara": 1845,
+   "nowa": 1747,
+   "roznica": -98,
+   "naglowek": 1747
   },
   {
    "nazwa": "Lenovo Legion Pro 27Q-10",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2025,
-   "nowa": 2014,
-   "roznica": -11,
-   "naglowek": 2014
+   "stara": 2014,
+   "nowa": 2028,
+   "roznica": 14,
+   "naglowek": 2028
   },
   {
    "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2088,
-   "nowa": 2064,
-   "roznica": -24
+   "stara": 2064,
+   "nowa": 2088,
+   "roznica": 24
   },
   {
    "nazwa": "Gigabyte MO27Q2A Ice",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2215,
-   "nowa": 2006,
-   "roznica": -209
+   "stara": 2006,
+   "nowa": 1979,
+   "roznica": -27
   },
   {
    "nazwa": "Gigabyte MO27Q2A Ice",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2113,
-   "nowa": 2073,
-   "roznica": -40
+   "stara": 2073,
+   "nowa": 1937,
+   "roznica": -136
   },
   {
    "nazwa": "Lenovo Legion 27Q-10 OLED",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1591,
-   "nowa": 1823,
-   "roznica": 232,
-   "naglowek": 1823
+   "stara": 1823,
+   "nowa": 1826,
+   "roznica": 3,
+   "naglowek": 1826
   },
   {
    "nazwa": "AOC Q27G4SDR",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2327,
-   "nowa": 2323,
-   "roznica": -4
+   "stara": 2323,
+   "nowa": 1785,
+   "roznica": -538
   },
   {
    "nazwa": "AOC Q27G4SDR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2159,
-   "nowa": 2157,
-   "roznica": -2,
-   "naglowek": 2157
+   "stara": 2157,
+   "nowa": 2104,
+   "roznica": -53,
+   "naglowek": 2104
   },
   {
-   "nazwa": "Philips Evnia 27M2N6501L/00",
+   "nazwa": "ASUS ROG Strix XG27WCMS",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2294,
-   "nowa": 2295,
-   "roznica": 1
+   "stara": 1549,
+   "nowa": 1629,
+   "roznica": 80,
+   "naglowek": 1629
   },
   {
-   "nazwa": "Acer CE270UXwmiipprx",
+   "nazwa": "ASUS ROG Strix XG27WCMS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1702,
-   "nowa": 1647,
-   "roznica": -55,
-   "naglowek": 1647
+   "stara": 1549,
+   "nowa": 1548,
+   "roznica": -1,
+   "naglowek": 1548
   },
   {
    "nazwa": "Acer Predator X27UZ1bmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1889,
-   "nowa": 1944,
-   "roznica": 55,
-   "naglowek": 1944
+   "stara": 1944,
+   "nowa": 1948,
+   "roznica": 4,
+   "naglowek": 1948
   },
   {
    "nazwa": "MSI MAG 272QP QD-OLED X24",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2845,
-   "nowa": 2875,
-   "roznica": 30
-  },
-  {
-   "nazwa": "AOC AGON PRO AG276QKD2",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 2891,
-   "nowa": 2895,
-   "roznica": 4,
-   "naglowek": 2895
+   "stara": 2875,
+   "nowa": 2892,
+   "roznica": 17
   },
   {
    "nazwa": "ASUS ROG Strix XG27AQDMG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2632,
-   "nowa": 2827,
-   "roznica": 195
+   "stara": 2827,
+   "nowa": 2832,
+   "roznica": 5
   },
   {
    "nazwa": "Samsung Odyssey OLED G60SD",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2291,
-   "nowa": 2336,
-   "roznica": 45,
-   "naglowek": 2336
+   "stara": 2336,
+   "nowa": 2299,
+   "roznica": -37,
+   "naglowek": 2299
   },
   {
    "nazwa": "Gigabyte MO27Q3",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2244,
-   "nowa": 2212,
-   "roznica": -32
+   "stara": 2212,
+   "nowa": 2196,
+   "roznica": -16
   },
   {
    "nazwa": "Philips Evnia 27M2N8500/00",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2015,
-   "nowa": 2021,
-   "roznica": 6,
-   "naglowek": 2021
+   "stara": 2021,
+   "nowa": 2019,
+   "roznica": -2,
+   "naglowek": 2019
   },
   {
    "nazwa": "Acer X27UF5bmiippruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2863,
-   "nowa": 2861,
-   "roznica": -2,
-   "naglowek": 2861
+   "stara": 2861,
+   "nowa": 2866,
+   "roznica": 5,
+   "naglowek": 2866
   },
   {
    "nazwa": "Acer XV270UF3BMIIPRX",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1306,
-   "nowa": 1035,
-   "roznica": -271,
-   "naglowek": 1035
+   "stara": 1035,
+   "nowa": 1037,
+   "roznica": 2,
+   "naglowek": 1037
+  },
+  {
+   "nazwa": "AOC Agon Pro AG276QSG2 Pulsar",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 3513,
+   "nowa": 3431,
+   "roznica": -82,
+   "naglowek": 3431
   },
   {
    "nazwa": "ASRock Phantom Gaming PGO27QFS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1818,
-   "nowa": 1815,
-   "roznica": -3,
-   "naglowek": 1815
+   "stara": 1815,
+   "nowa": 1820,
+   "roznica": 5,
+   "naglowek": 1820
   },
   {
    "nazwa": "ASUS ROG Strix Pulsar XG27AQNGV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2699,
-   "nowa": 2695,
-   "roznica": -4,
-   "naglowek": 2695
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27ACDNG",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 2849,
-   "nowa": 2602,
-   "roznica": -247
+   "stara": 2695,
+   "nowa": 2399,
+   "roznica": -296,
+   "naglowek": 2399
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2226,
-   "nowa": 1895,
-   "roznica": -331,
-   "naglowek": 1895
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDNG",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 3131,
-   "nowa": 2486,
-   "roznica": -645
+   "stara": 1895,
+   "nowa": 1896,
+   "roznica": 1,
+   "naglowek": 1896
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 4128,
-   "nowa": 4194,
-   "roznica": 66
+   "stara": 4194,
+   "nowa": 4206,
+   "roznica": 12
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3828,
-   "nowa": 3748,
-   "roznica": -80,
-   "naglowek": 3748
+   "stara": 3748,
+   "nowa": 3755,
+   "roznica": 7,
+   "naglowek": 3755
   },
   {
    "nazwa": "ASUS ROG Strix Tandem OLED XG27AQWMG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2039,
-   "nowa": 2368,
-   "roznica": 329,
-   "naglowek": 2368
+   "stara": 2368,
+   "nowa": 2599,
+   "roznica": 231,
+   "naglowek": 2599
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27AQM5F",
+   "nazwa": "ASUS ROG Strix WOLED XG27AQDMGR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1293,
-   "nowa": 1292,
-   "roznica": -1,
-   "naglowek": 1292
+   "stara": 1899,
+   "nowa": 2012,
+   "roznica": 113
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQME5F",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1049,
+   "nowa": 1084,
+   "roznica": 35,
+   "naglowek": 1084
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQML5F",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1595,
-   "nowa": 1676,
-   "roznica": 81,
-   "naglowek": 1676
+   "stara": 1676,
+   "nowa": 1595,
+   "roznica": -81,
+   "naglowek": 1595
+  },
+  {
+   "nazwa": "BenQ EX271QMZ",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 1854,
+   "nowa": 1825,
+   "roznica": -29
   },
   {
    "nazwa": "BenQ Mobiuz EX271QZ",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3512,
-   "nowa": 3509,
-   "roznica": -3,
-   "naglowek": 3509
+   "stara": 3509,
+   "nowa": 3541,
+   "roznica": 32,
+   "naglowek": 3541
+  },
+  {
+   "nazwa": "Dahua Technology LM27-E341AY",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 789,
+   "nowa": 656,
+   "roznica": -133,
+   "naglowek": 656
   },
   {
    "nazwa": "Dell Alienware AW2725D QD-OLED",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2462,
-   "nowa": 2426,
-   "roznica": -36
+   "stara": 2426,
+   "nowa": 2441,
+   "roznica": 15
   },
   {
-   "nazwa": "Dell Alienware AW2725D QD-OLED",
+   "nazwa": "Dell Alienware AW2726DL",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1739,
-   "nowa": 1799,
-   "roznica": 60,
-   "naglowek": 1799
+   "stara": 809,
+   "nowa": 839,
+   "roznica": 30,
+   "naglowek": 839
   },
   {
    "nazwa": "Gigabyte Aorus FO27Q5P",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3437,
-   "nowa": 3434,
-   "roznica": -3,
-   "naglowek": 3434
-  },
-  {
-   "nazwa": "Gigabyte G27Q3 EK",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1094,
-   "nowa": 1078,
-   "roznica": -16,
-   "naglowek": 1078
+   "stara": 3434,
+   "nowa": 3435,
+   "roznica": 1,
+   "naglowek": 3435
   },
   {
    "nazwa": "LC-Power LC-M27QO",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1850,
-   "nowa": 1941,
-   "roznica": 91,
-   "naglowek": 1941
+   "stara": 1941,
+   "nowa": 1947,
+   "roznica": 6,
+   "naglowek": 1947
   },
   {
    "nazwa": "LG UltraGear OLED 27GS93QE-B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2959,
-   "nowa": 2929,
-   "roznica": -30,
-   "naglowek": 2929
+   "stara": 2929,
+   "nowa": 2959,
+   "roznica": 30,
+   "naglowek": 2959
   },
   {
    "nazwa": "LG UltraGear OLED 27GX790A-B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2449,
-   "nowa": 2437,
-   "roznica": -12,
-   "naglowek": 2437
+   "stara": 2437,
+   "nowa": 3109,
+   "roznica": 672,
+   "naglowek": 3109
   },
   {
    "nazwa": "MSI 272QRF X36 Pulsar",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3367,
-   "nowa": 3209,
-   "roznica": -158,
-   "naglowek": 3209
+   "stara": 3209,
+   "nowa": 3365,
+   "roznica": 156,
+   "naglowek": 3365
   },
   {
    "nazwa": "MSI MAG 272QPW QD-OLED X28",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2147,
-   "nowa": 2143,
-   "roznica": -4,
-   "naglowek": 2143
-  },
-  {
-   "nazwa": "Rampage Slice SL27F275Q",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 939,
-   "nowa": 799,
-   "roznica": -140,
-   "naglowek": 799
+   "stara": 2143,
+   "nowa": 2147,
+   "roznica": 4,
+   "naglowek": 2147
   },
   {
    "nazwa": "Samsung Odyssey G6 LS27FG606EUXEN",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1281,
-   "nowa": 1318,
-   "roznica": 37,
-   "naglowek": 1318
+   "stara": 1318,
+   "nowa": 1322,
+   "roznica": 4,
+   "naglowek": 1322
   },
   {
    "nazwa": "Samsung Odyssey G6 OLED LS27DG600SUXEN",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2497,
-   "nowa": 2495,
-   "roznica": -2,
-   "naglowek": 2495
+   "stara": 2495,
+   "nowa": 2497,
+   "roznica": 2,
+   "naglowek": 2497
   },
   {
-   "nazwa": "Samsung Odyssey G6 OLED LS27FG602SUXEN",
+   "nazwa": "Samsung Odyssey G6 OLED LS27DG610SUXEN",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 2897,
-   "nowa": 3261,
-   "roznica": 364,
-   "naglowek": 3261
+   "sklep": "mediamarkt",
+   "stara": 2299,
+   "nowa": 2339,
+   "roznica": 40
   },
   {
    "nazwa": "ViewSonic XG272-2K-OLED",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 4903,
-   "nowa": 4936,
-   "roznica": 33,
-   "naglowek": 4936
+   "stara": 4936,
+   "nowa": 4917,
+   "roznica": -19,
+   "naglowek": 4917
   },
   {
    "nazwa": "Koorui G2721E",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1809,
-   "nowa": 1799,
-   "roznica": -10,
-   "naglowek": 1799
+   "stara": 1799,
+   "nowa": 1809,
+   "roznica": 10,
+   "naglowek": 1809
+  },
+  {
+   "nazwa": "Gigabyte MO27Q28G OLED",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 2401,
+   "nowa": 2490,
+   "roznica": 89,
+   "naglowek": 2490
   },
   {
    "nazwa": "LG 27GS95QX-B",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2576,
-   "nowa": 2596,
-   "roznica": 20,
-   "naglowek": 2596
+   "stara": 2596,
+   "nowa": 2592,
+   "roznica": -4,
+   "naglowek": 2592
   },
   {
    "nazwa": "MSI MAG 272QP QD-OLED X50",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 3022,
-   "nowa": 3032,
-   "roznica": 10,
-   "naglowek": 3032
+   "stara": 3032,
+   "nowa": 3052,
+   "roznica": 20,
+   "naglowek": 3052
+  },
+  {
+   "nazwa": "Acer XF270UF3",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 919,
+   "nowa": 899,
+   "roznica": -20,
+   "naglowek": 899
   },
   {
    "nazwa": "MSI MAG 272QPDE QD-OLED X24",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2308,
-   "nowa": 2691,
-   "roznica": 383,
-   "naglowek": 2691
+   "stara": 2691,
+   "nowa": 2732,
+   "roznica": 41,
+   "naglowek": 2732
+  },
+  {
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMES",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 2117,
+   "nowa": 2029,
+   "roznica": -88,
+   "naglowek": 2029
   },
   {
    "nazwa": "Acer B247YD3bmiqprcuzxv",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 724,
-   "nowa": 723,
-   "roznica": -1,
-   "naglowek": 723
+   "stara": 723,
+   "nowa": 725,
+   "roznica": 2,
+   "naglowek": 725
   },
   {
    "nazwa": "Acer B247YGbemiqpruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 853,
-   "nowa": 852,
-   "roznica": -1,
-   "naglowek": 852
+   "stara": 852,
+   "nowa": 854,
+   "roznica": 2,
+   "naglowek": 854
   },
   {
    "nazwa": "Acer B247YGbmiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 511,
-   "nowa": 513,
+   "stara": 513,
+   "nowa": 515,
    "roznica": 2,
-   "naglowek": 513
-  },
-  {
-   "nazwa": "Acer B247YGbmiqpruzx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1022,
-   "nowa": 1021,
-   "roznica": -1,
-   "naglowek": 1021
+   "naglowek": 515
   },
   {
    "nazwa": "Acer B248YEbemiqprcuzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1007,
-   "nowa": 1008,
-   "roznica": 1,
-   "naglowek": 1008
-  },
-  {
-   "nazwa": "Acer B277Gbmiqprx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 719,
-   "nowa": 710,
-   "roznica": -9,
-   "naglowek": 710
-  },
-  {
-   "nazwa": "Acer B277Gbmiqprzx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 590,
-   "nowa": 591,
-   "roznica": 1,
-   "naglowek": 591
+   "stara": 1008,
+   "nowa": 1196,
+   "roznica": 188,
+   "naglowek": 1196
   },
   {
    "nazwa": "Acer B277KLBbmiiprzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1213,
-   "nowa": 1211,
-   "roznica": -2,
-   "naglowek": 1211
+   "stara": 1211,
+   "nowa": 1215,
+   "roznica": 4,
+   "naglowek": 1215
   },
   {
    "nazwa": "Acer B277KLBbmipruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1329,
-   "nowa": 1472,
-   "roznica": 143,
-   "naglowek": 1472
+   "stara": 1472,
+   "nowa": 1465,
+   "roznica": -7,
+   "naglowek": 1465
   },
   {
    "nazwa": "Acer B277UGbemiqpruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1354,
-   "nowa": 1355,
-   "roznica": 1,
-   "naglowek": 1355
+   "stara": 1355,
+   "nowa": 1422,
+   "roznica": 67,
+   "naglowek": 1422
   },
   {
    "nazwa": "Acer B277UGbmiiqprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 928,
-   "nowa": 963,
-   "roznica": 35,
-   "naglowek": 963
+   "stara": 963,
+   "nowa": 964,
+   "roznica": 1,
+   "naglowek": 964
   },
   {
    "nazwa": "Acer B277UGbmiqpruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1099,
-   "nowa": 1100,
-   "roznica": 1,
-   "naglowek": 1100
+   "stara": 1100,
+   "nowa": 1097,
+   "roznica": -3,
+   "naglowek": 1097
   },
   {
    "nazwa": "Acer B278UEbemiqprcuzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1277,
-   "nowa": 1281,
-   "roznica": 4,
-   "naglowek": 1281
+   "stara": 1281,
+   "nowa": 1280,
+   "roznica": -1,
+   "naglowek": 1280
   },
   {
    "nazwa": "Acer CB2 CB272UGbmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 751,
-   "nowa": 748,
-   "roznica": -3,
-   "naglowek": 748
+   "stara": 748,
+   "nowa": 764,
+   "roznica": 16,
+   "naglowek": 764
   },
   {
    "nazwa": "Acer CB272P6bmiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 622,
-   "nowa": 621,
-   "roznica": -1,
-   "naglowek": 621
+   "stara": 621,
+   "nowa": 684,
+   "roznica": 63,
+   "naglowek": 684
   },
   {
    "nazwa": "Acer ED320QUS3BMIIPX",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 872,
-   "nowa": 916,
-   "roznica": 44,
-   "naglowek": 916
+   "stara": 916,
+   "nowa": 979,
+   "roznica": 63,
+   "naglowek": 979
   },
   {
    "nazwa": "Acer EK251Q P6",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 377,
-   "nowa": 376,
-   "roznica": -1,
-   "naglowek": 376
+   "stara": 376,
+   "nowa": 377,
+   "roznica": 1,
+   "naglowek": 377
+  },
+  {
+   "nazwa": "Acer KA242YP6b",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 332,
+   "nowa": 333,
+   "roznica": 1,
+   "naglowek": 333
   },
   {
    "nazwa": "Acer KA272UGbmiipx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 691,
-   "nowa": 767,
-   "roznica": 76,
-   "naglowek": 767
+   "stara": 767,
+   "nowa": 748,
+   "roznica": -19,
+   "naglowek": 748
   },
   {
    "nazwa": "Acer Nitro KG272U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 839,
-   "nowa": 899,
-   "roznica": 60,
-   "naglowek": 899
+   "stara": 899,
+   "nowa": 769,
+   "roznica": -130,
+   "naglowek": 769
   },
   {
    "nazwa": "Acer Nitro VG240YP6BMIPX",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 447,
-   "nowa": 441,
-   "roznica": -6,
-   "naglowek": 441
+   "stara": 441,
+   "nowa": 447,
+   "roznica": 6,
+   "naglowek": 447
   },
   {
    "nazwa": "Acer Nitro VG270P6bmipx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 542,
-   "nowa": 539,
-   "roznica": -3,
-   "naglowek": 539
+   "stara": 539,
+   "nowa": 538,
+   "roznica": -1,
+   "naglowek": 538
   },
   {
-   "nazwa": "Acer Predator XB3 XB273KV4bmiiprx",
+   "nazwa": "Acer Nitro XV240YW3bmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1158,
-   "nowa": 1098,
-   "roznica": -60,
-   "naglowek": 1098
+   "stara": 429,
+   "nowa": 449,
+   "roznica": 20,
+   "naglowek": 449
+  },
+  {
+   "nazwa": "Acer Vero B7 B247YGbmiprzx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 592,
+   "nowa": 593,
+   "roznica": 1,
+   "naglowek": 593
+  },
+  {
+   "nazwa": "Acer Vero B7 B247YGbmiqprzx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 607,
+   "nowa": 605,
+   "roznica": -2,
+   "naglowek": 605
+  },
+  {
+   "nazwa": "Acer Vero B7 B277Gbmiprzx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 728,
+   "nowa": 769,
+   "roznica": 41,
+   "naglowek": 769
   },
   {
    "nazwa": "Acer Vero CB2 CB242YP6bipr",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 408,
-   "nowa": 406,
-   "roznica": -2,
-   "naglowek": 406
+   "stara": 406,
+   "nowa": 408,
+   "roznica": 2,
+   "naglowek": 408
   },
   {
    "nazwa": "Acer Vero CB2 CB272P6bipr",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 553,
-   "nowa": 551,
-   "roznica": -2,
-   "naglowek": 551
+   "stara": 551,
+   "nowa": 553,
+   "roznica": 2,
+   "naglowek": 553
   },
   {
    "nazwa": "Acer XB253QFbmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 875,
-   "nowa": 874,
-   "roznica": -1,
-   "naglowek": 874
+   "stara": 874,
+   "nowa": 876,
+   "roznica": 2,
+   "naglowek": 876
   },
   {
-   "nazwa": "Acer XV272UX1bmiiprx",
+   "nazwa": "AG Neovo LA-2403",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 598,
-   "nowa": 663,
-   "roznica": 65
+   "stara": 351,
+   "nowa": 334,
+   "roznica": -17,
+   "naglowek": 334
+  },
+  {
+   "nazwa": "Alienware AW3226DM",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1226,
+   "nowa": 1197,
+   "roznica": -29,
+   "naglowek": 1197
+  },
+  {
+   "nazwa": "AOC 24B3HA2",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 354,
+   "nowa": 355,
+   "roznica": 1,
+   "naglowek": 355
   },
   {
    "nazwa": "AOC 24E4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 733,
-   "nowa": 732,
+   "stara": 732,
+   "nowa": 731,
    "roznica": -1,
-   "naglowek": 732
+   "naglowek": 731
   },
   {
    "nazwa": "AOC 24E4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 562,
-   "nowa": 561,
-   "roznica": -1,
-   "naglowek": 561
+   "stara": 561,
+   "nowa": 541,
+   "roznica": -20,
+   "naglowek": 541
+  },
+  {
+   "nazwa": "AOC 24G2U/BK",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1569,
+   "nowa": 1584,
+   "roznica": 15,
+   "naglowek": 1584
+  },
+  {
+   "nazwa": "AOC 24G4HA",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 574,
+   "nowa": 640,
+   "roznica": 66,
+   "naglowek": 640
   },
   {
    "nazwa": "AOC 24G4HRE",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 451,
-   "nowa": 438,
-   "roznica": -13,
-   "naglowek": 438
+   "stara": 438,
+   "nowa": 449,
+   "roznica": 11,
+   "naglowek": 449
   },
   {
    "nazwa": "AOC 24G50F",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 359,
-   "nowa": 382,
-   "roznica": 23,
-   "naglowek": 382
-  },
-  {
-   "nazwa": "AOC 24P4CV",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 992,
-   "nowa": 988,
-   "roznica": -4,
-   "naglowek": 988
-  },
-  {
-   "nazwa": "AOC 24P4U",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 604,
-   "nowa": 601,
-   "roznica": -3,
-   "naglowek": 601
-  },
-  {
-   "nazwa": "AOC 25G3ZM/BK",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 599,
-   "nowa": 645,
-   "roznica": 46,
-   "naglowek": 645
-  },
-  {
-   "nazwa": "AOC 25G4SRE",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 656,
-   "nowa": 712,
-   "roznica": 56,
-   "naglowek": 712
-  },
-  {
-   "nazwa": "AOC 27B3CA2",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 552,
-   "nowa": 551,
-   "roznica": -1
-  },
-  {
-   "nazwa": "AOC 27B3HA2",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 472,
-   "nowa": 439,
-   "roznica": -33,
-   "naglowek": 439
+   "stara": 382,
+   "nowa": 359,
+   "roznica": -23,
+   "naglowek": 359
   },
   {
    "nazwa": "AOC 27E4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 698,
-   "nowa": 696,
-   "roznica": -2,
-   "naglowek": 696
+   "stara": 696,
+   "nowa": 698,
+   "roznica": 2,
+   "naglowek": 698
   },
   {
    "nazwa": "AOC 27E4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 703,
-   "nowa": 701,
-   "roznica": -2,
-   "naglowek": 701
+   "stara": 701,
+   "nowa": 703,
+   "roznica": 2,
+   "naglowek": 703
   },
   {
    "nazwa": "AOC 27G42E",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 514,
-   "nowa": 540,
-   "roznica": 26,
-   "naglowek": 540
+   "stara": 540,
+   "nowa": 541,
+   "roznica": 1,
+   "naglowek": 541
   },
   {
    "nazwa": "AOC 27G4X",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 716,
-   "nowa": 733,
-   "roznica": 17,
-   "naglowek": 733
+   "stara": 733,
+   "nowa": 735,
+   "roznica": 2,
+   "naglowek": 735
   },
   {
    "nazwa": "AOC 27G4ZR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 687,
-   "nowa": 641,
-   "roznica": -46,
-   "naglowek": 641
+   "stara": 641,
+   "nowa": 628,
+   "roznica": -13,
+   "naglowek": 628
   },
   {
-   "nazwa": "AOC 27G50F",
+   "nazwa": "AOC C27G42FE",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 442,
-   "nowa": 439,
-   "roznica": -3,
-   "naglowek": 439
-  },
-  {
-   "nazwa": "AOC C32G42ZE",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 847,
-   "nowa": 799,
-   "roznica": -48,
-   "naglowek": 799
+   "stara": 515,
+   "nowa": 516,
+   "roznica": 1,
+   "naglowek": 516
   },
   {
    "nazwa": "AOC CQ32G4VE",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 904,
-   "nowa": 886,
-   "roznica": -18,
-   "naglowek": 886
+   "stara": 886,
+   "nowa": 747,
+   "roznica": -139,
+   "naglowek": 747
+  },
+  {
+   "nazwa": "AOC Q24B36X",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 519,
+   "nowa": 543,
+   "roznica": 24,
+   "naglowek": 543
   },
   {
    "nazwa": "AOC Q25G4SR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 939,
-   "nowa": 960,
-   "roznica": 21,
-   "naglowek": 960
+   "stara": 960,
+   "nowa": 959,
+   "roznica": -1,
+   "naglowek": 959
   },
   {
    "nazwa": "AOC Q27E4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1037,
-   "nowa": 1030,
-   "roznica": -7,
-   "naglowek": 1030
-  },
-  {
-   "nazwa": "AOC Q27G42XE",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 660,
-   "nowa": 579,
-   "roznica": -81,
-   "naglowek": 579
+   "stara": 1030,
+   "nowa": 1032,
+   "roznica": 2,
+   "naglowek": 1032
   },
   {
    "nazwa": "AOC Q27P4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1263,
-   "nowa": 1176,
-   "roznica": -87,
-   "naglowek": 1176
+   "stara": 1176,
+   "nowa": 1177,
+   "roznica": 1,
+   "naglowek": 1177
+  },
+  {
+   "nazwa": "AOC Q27P4U",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 789,
+   "nowa": 788,
+   "roznica": -1,
+   "naglowek": 788
   },
   {
    "nazwa": "AOC Q32E4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1103,
-   "nowa": 1115,
-   "roznica": 12,
-   "naglowek": 1115
+   "stara": 1115,
+   "nowa": 1117,
+   "roznica": 2,
+   "naglowek": 1117
   },
   {
    "nazwa": "AOC U27G4R",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1463,
-   "nowa": 1460,
-   "roznica": -3,
-   "naglowek": 1460
+   "stara": 1460,
+   "nowa": 1465,
+   "roznica": 5,
+   "naglowek": 1465
   },
   {
    "nazwa": "AOC U27G4XM",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1890,
-   "nowa": 1881,
-   "roznica": -9,
-   "naglowek": 1881
+   "stara": 1881,
+   "nowa": 1799,
+   "roznica": -82,
+   "naglowek": 1799
   },
   {
    "nazwa": "Arozzi Nova 24 AZ-NO-24T1K200-BK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 818,
-   "nowa": 816,
-   "roznica": -2
+   "stara": 816,
+   "nowa": 818,
+   "roznica": 2
   },
   {
    "nazwa": "Arozzi Nova 27 AZ-NO-27T2K180-BK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1153,
-   "nowa": 1150,
-   "roznica": -3
+   "stara": 1150,
+   "nowa": 1152,
+   "roznica": 2
   },
   {
    "nazwa": "Arozzi Nova 32 AZ-NO-32T2K180-BK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1391,
-   "nowa": 1388,
-   "roznica": -3,
-   "naglowek": 1388
+   "stara": 1388,
+   "nowa": 1390,
+   "roznica": 2,
+   "naglowek": 1390
   },
   {
    "nazwa": "ASRock PG27FFS2E",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 732,
-   "nowa": 733,
-   "roznica": 1,
-   "naglowek": 733
-  },
-  {
-   "nazwa": "ASRock PG32QFT",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1178,
-   "nowa": 1180,
-   "roznica": 2,
-   "naglowek": 1180
+   "stara": 733,
+   "nowa": 711,
+   "roznica": -22,
+   "naglowek": 711
   },
   {
    "nazwa": "ASRock Phantom Gaming PG27F15RS1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 880,
-   "nowa": 884,
-   "roznica": 4,
-   "naglowek": 884
+   "stara": 884,
+   "nowa": 886,
+   "roznica": 2,
+   "naglowek": 886
+  },
+  {
+   "nazwa": "ASRock Phantom Gaming PG27QFT1B",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 744,
+   "nowa": 745,
+   "roznica": 1,
+   "naglowek": 745
   },
   {
    "nazwa": "ASRock Phantom Gaming PG27QFT2A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 834,
-   "nowa": 836,
-   "roznica": 2,
-   "naglowek": 836
+   "stara": 836,
+   "nowa": 826,
+   "roznica": -10,
+   "naglowek": 826
   },
   {
    "nazwa": "ASUS BE249CGN",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 952,
-   "nowa": 964,
-   "roznica": 12,
-   "naglowek": 964
+   "stara": 964,
+   "nowa": 966,
+   "roznica": 2,
+   "naglowek": 966
   },
   {
    "nazwa": "ASUS BE27AQG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1203,
-   "nowa": 1084,
-   "roznica": -119,
-   "naglowek": 1084
+   "stara": 1084,
+   "nowa": 1203,
+   "roznica": 119,
+   "naglowek": 1203
   },
   {
    "nazwa": "ASUS Business BE249QG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 754,
-   "nowa": 753,
-   "roznica": -1,
-   "naglowek": 753
+   "stara": 753,
+   "nowa": 755,
+   "roznica": 2,
+   "naglowek": 755
   },
   {
    "nazwa": "ASUS Eye Care Gaming VY249HGR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 637,
-   "nowa": 636,
-   "roznica": -1,
-   "naglowek": 636
+   "stara": 636,
+   "nowa": 638,
+   "roznica": 2,
+   "naglowek": 638
+  },
+  {
+   "nazwa": "ASUS ProArt PA249CGV",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 986,
+   "nowa": 879,
+   "roznica": -107,
+   "naglowek": 879
   },
   {
    "nazwa": "ASUS ProArt PA278CGV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1583,
-   "nowa": 1725,
-   "roznica": 142,
-   "naglowek": 1725
+   "stara": 1725,
+   "nowa": 1728,
+   "roznica": 3,
+   "naglowek": 1728
   },
   {
    "nazwa": "ASUS ROG Strix XG259QNS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2012,
-   "nowa": 2014,
-   "roznica": 2,
-   "naglowek": 2014
+   "stara": 2014,
+   "nowa": 1970,
+   "roznica": -44,
+   "naglowek": 1970
   },
   {
    "nazwa": "ASUS ROG Strix XG27ACS-W Gen2",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1278,
-   "nowa": 1277,
-   "roznica": -1,
-   "naglowek": 1277
+   "stara": 1277,
+   "nowa": 1156,
+   "roznica": -121,
+   "naglowek": 1156
   },
   {
    "nazwa": "ASUS ROG Strix XG27ACSR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1434,
-   "nowa": 1395,
-   "roznica": -39,
-   "naglowek": 1395
+   "stara": 1395,
+   "nowa": 1417,
+   "roznica": 22,
+   "naglowek": 1417
   },
   {
    "nazwa": "ASUS ROG Strix XG27UCG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1699,
-   "nowa": 1703,
-   "roznica": 4,
-   "naglowek": 1703
+   "stara": 1703,
+   "nowa": 1706,
+   "roznica": 3,
+   "naglowek": 1706
   },
   {
    "nazwa": "ASUS ROG Strix XG27WCS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 883,
-   "nowa": 1089,
-   "roznica": 206,
-   "naglowek": 1089
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG32WCMS",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1915,
-   "nowa": 2009,
-   "roznica": 94,
-   "naglowek": 2009
+   "stara": 1089,
+   "nowa": 853,
+   "roznica": -236,
+   "naglowek": 853
   },
   {
    "nazwa": "ASUS ROG Strix XG32WCS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1372,
-   "nowa": 1371,
-   "roznica": -1,
-   "naglowek": 1371
+   "stara": 1371,
+   "nowa": 1505,
+   "roznica": 134,
+   "naglowek": 1505
   },
   {
    "nazwa": "ASUS TUF Gaming VG249QE5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 489,
-   "nowa": 487,
-   "roznica": -2,
-   "naglowek": 487
+   "stara": 487,
+   "nowa": 489,
+   "roznica": 2,
+   "naglowek": 489
   },
   {
    "nazwa": "ASUS TUF Gaming VG249QM5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 655,
-   "nowa": 694,
-   "roznica": 39,
-   "naglowek": 694
+   "stara": 694,
+   "nowa": 579,
+   "roznica": -115,
+   "naglowek": 579
   },
   {
    "nazwa": "ASUS TUF Gaming VG259QM5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 626,
-   "nowa": 619,
-   "roznica": -7,
-   "naglowek": 619
+   "stara": 619,
+   "nowa": 680,
+   "roznica": 61,
+   "naglowek": 680
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG259QMR5A",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 669,
+   "nowa": 680,
+   "roznica": 11
   },
   {
    "nazwa": "ASUS TUF Gaming VG279Q5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 784,
-   "nowa": 782,
-   "roznica": -2,
-   "naglowek": 782
+   "stara": 782,
+   "nowa": 717,
+   "roznica": -65,
+   "naglowek": 717
   },
   {
    "nazwa": "ASUS TUF Gaming VG279QE5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 643,
-   "nowa": 677,
-   "roznica": 34,
-   "naglowek": 677
+   "stara": 677,
+   "nowa": 676,
+   "roznica": -1,
+   "naglowek": 676
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQ5A",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 749,
+   "nowa": 699,
+   "roznica": -50,
+   "naglowek": 699
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG27AQ5F",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 799,
+   "nowa": 729,
+   "roznica": -70,
+   "naglowek": 729
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQA1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 963,
-   "nowa": 942,
-   "roznica": -21,
-   "naglowek": 942
+   "stara": 942,
+   "nowa": 943,
+   "roznica": 1,
+   "naglowek": 943
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQL3A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1329,
-   "nowa": 1533,
-   "roznica": 204,
-   "naglowek": 1533
+   "stara": 1533,
+   "nowa": 1534,
+   "roznica": 1,
+   "naglowek": 1534
   },
   {
    "nazwa": "ASUS TUF Gaming VG27UQ1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1780,
-   "nowa": 1779,
-   "roznica": -1,
-   "naglowek": 1779
+   "stara": 1779,
+   "nowa": 1782,
+   "roznica": 3,
+   "naglowek": 1782
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27WQ3B",
+   "nazwa": "ASUS TUF Gaming VG27VQ3B",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 815,
-   "nowa": 735,
-   "roznica": -80,
-   "naglowek": 735
+   "sklep": "mediamarkt",
+   "stara": 639,
+   "nowa": 699,
+   "roznica": 60,
+   "naglowek": 699
   },
   {
    "nazwa": "ASUS TUF Gaming VG32AQA1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1259,
-   "nowa": 1192,
-   "roznica": -67,
-   "naglowek": 1192
+   "stara": 1192,
+   "nowa": 1183,
+   "roznica": -9,
+   "naglowek": 1183
   },
   {
    "nazwa": "ASUS TUF Gaming VG32WQ3B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 926,
-   "nowa": 925,
-   "roznica": -1,
-   "naglowek": 925
+   "stara": 925,
+   "nowa": 927,
+   "roznica": 2,
+   "naglowek": 927
+  },
+  {
+   "nazwa": "ASUS VA249HG",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 672,
+   "nowa": 555,
+   "roznica": -117,
+   "naglowek": 555
   },
   {
    "nazwa": "ASUS VA249QG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 615,
-   "nowa": 612,
-   "roznica": -3,
-   "naglowek": 612
+   "stara": 612,
+   "nowa": 519,
+   "roznica": -93,
+   "naglowek": 519
   },
   {
    "nazwa": "ASUS VA249QGS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 632,
-   "nowa": 631,
-   "roznica": -1,
-   "naglowek": 631
+   "stara": 631,
+   "nowa": 633,
+   "roznica": 2,
+   "naglowek": 633
   },
   {
    "nazwa": "ASUS VA24DQFS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 584,
-   "nowa": 586,
-   "roznica": 2,
-   "naglowek": 586
+   "stara": 586,
+   "nowa": 584,
+   "roznica": -2,
+   "naglowek": 584
   },
   {
    "nazwa": "ASUS VA259HGA",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 487,
-   "nowa": 506,
-   "roznica": 19,
-   "naglowek": 506
+   "stara": 506,
+   "nowa": 487,
+   "roznica": -19,
+   "naglowek": 487
   },
   {
-   "nazwa": "ASUS VA279HG",
+   "nazwa": "ASUS VA279QGS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 477,
-   "nowa": 547,
-   "roznica": 70,
-   "naglowek": 547
+   "stara": 872,
+   "nowa": 874,
+   "roznica": 2
+  },
+  {
+   "nazwa": "ASUS VA279QGSE",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 743,
+   "nowa": 742,
+   "roznica": -1,
+   "naglowek": 742
   },
   {
    "nazwa": "ASUS VA27DQFS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 690,
-   "nowa": 815,
-   "roznica": 125,
-   "naglowek": 815
+   "stara": 815,
+   "nowa": 817,
+   "roznica": 2,
+   "naglowek": 817
   },
   {
-   "nazwa": "ASUS VU249HFI-W",
+   "nazwa": "ASUS VU249CFE-G",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 604,
-   "nowa": 648,
-   "roznica": 44,
-   "naglowek": 648
+   "stara": 774,
+   "nowa": 775,
+   "roznica": 1,
+   "naglowek": 775
   },
   {
    "nazwa": "ASUS VU279CFE-B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 958,
-   "nowa": 960,
-   "roznica": 2
+   "stara": 960,
+   "nowa": 973,
+   "roznica": 13
   },
   {
    "nazwa": "ASUS VY249HF-W",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 549,
-   "nowa": 554,
-   "roznica": 5,
-   "naglowek": 554
-  },
-  {
-   "nazwa": "ASUS VZ249HG",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 467,
-   "nowa": 478,
-   "roznica": 11,
-   "naglowek": 478
+   "stara": 554,
+   "nowa": 555,
+   "roznica": 1,
+   "naglowek": 555
   },
   {
    "nazwa": "ASUS VZ279HG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 682,
-   "nowa": 681,
-   "roznica": -1,
-   "naglowek": 681
+   "stara": 681,
+   "nowa": 683,
+   "roznica": 2,
+   "naglowek": 683
+  },
+  {
+   "nazwa": "BenQ BL2490C",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 478,
+   "nowa": 475,
+   "roznica": -3,
+   "naglowek": 475
   },
   {
    "nazwa": "BenQ BL2790",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 524,
-   "nowa": 534,
-   "roznica": 10
+   "stara": 534,
+   "nowa": 527,
+   "roznica": -7
+  },
+  {
+   "nazwa": "BenQ BL2790TC",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 800,
+   "nowa": 803,
+   "roznica": 3,
+   "naglowek": 803
+  },
+  {
+   "nazwa": "BenQ BL2791P",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 537,
+   "nowa": 536,
+   "roznica": -1,
+   "naglowek": 536
   },
   {
    "nazwa": "BenQ EW270Q",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 879,
-   "nowa": 878,
-   "roznica": -1,
-   "naglowek": 878
+   "stara": 878,
+   "nowa": 880,
+   "roznica": 2,
+   "naglowek": 880
   },
   {
    "nazwa": "BenQ GW2486TC",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 776,
-   "nowa": 775,
-   "roznica": -1,
-   "naglowek": 775
+   "stara": 775,
+   "nowa": 776,
+   "roznica": 1,
+   "naglowek": 776
   },
   {
    "nazwa": "BenQ GW2490T",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 670,
-   "nowa": 667,
-   "roznica": -3,
-   "naglowek": 667
+   "stara": 667,
+   "nowa": 668,
+   "roznica": 1,
+   "naglowek": 668
   },
   {
    "nazwa": "BenQ GW2490TC",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 701,
-   "nowa": 700,
-   "roznica": -1,
-   "naglowek": 700
+   "stara": 700,
+   "nowa": 701,
+   "roznica": 1,
+   "naglowek": 701
   },
   {
    "nazwa": "BenQ GW2491P",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 374,
-   "nowa": 383,
-   "roznica": 9,
-   "naglowek": 383
+   "stara": 383,
+   "nowa": 369,
+   "roznica": -14,
+   "naglowek": 369
   },
   {
    "nazwa": "BenQ GW2790P",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 501,
-   "nowa": 499,
-   "roznica": -2,
-   "naglowek": 499
+   "stara": 499,
+   "nowa": 501,
+   "roznica": 2,
+   "naglowek": 501
   },
   {
    "nazwa": "BenQ GW2790TC",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 637,
-   "nowa": 640,
-   "roznica": 3,
-   "naglowek": 640
+   "stara": 640,
+   "nowa": 621,
+   "roznica": -19,
+   "naglowek": 621
   },
   {
-   "nazwa": "Acer Nitro VG270UP6bmiipx",
+   "nazwa": "Acer ED320QW0bmiipx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 667,
-   "nowa": 668,
-   "roznica": 1
+   "stara": 774,
+   "nowa": 974,
+   "roznica": 200
   },
   {
-   "nazwa": "Samsung Essential Monitor S3 6GD",
+   "nazwa": "iiyama G-Master G2771HS-B1 Red Eagle",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 437,
-   "nowa": 412,
-   "roznica": -25,
-   "naglowek": 412
+   "stara": 559,
+   "nowa": 549,
+   "roznica": -10
+  },
+  {
+   "nazwa": "iiyama G-Master G2771HSU-B1 Red Eagle",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 599,
+   "nowa": 589,
+   "roznica": -10,
+   "naglowek": 589
   },
   {
    "nazwa": "Samsung LS27FG502SUXEN",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1522,
-   "nowa": 1536,
-   "roznica": 14,
-   "naglowek": 1536
-  },
-  {
-   "nazwa": "Samsung Odyssey G3 LS27HG302EUXEN",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 450,
-   "nowa": 470,
-   "roznica": 20,
-   "naglowek": 470
-  },
-  {
-   "nazwa": "LG UltraGear 24GS60F-B",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 569,
-   "nowa": 579,
-   "roznica": 10,
-   "naglowek": 579
+   "stara": 1536,
+   "nowa": 1526,
+   "roznica": -10,
+   "naglowek": 1526
   },
   {
    "nazwa": "AOC G4CQ32VE",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1010,
-   "nowa": 1028,
-   "roznica": 18,
-   "naglowek": 1028
-  },
-  {
-   "nazwa": "BenQ Mobiuz EX251 9H.LN9LA.TBE",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 643,
-   "nowa": 630,
-   "roznica": -13,
-   "naglowek": 630
+   "stara": 1028,
+   "nowa": 808,
+   "roznica": -220,
+   "naglowek": 808
   },
   {
    "nazwa": "AOC Monitor AOC LED 27 27B3HA2",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 634,
-   "nowa": 635,
-   "roznica": 1,
-   "naglowek": 635
+   "stara": 635,
+   "nowa": 485,
+   "roznica": -150,
+   "naglowek": 485
+  },
+  {
+   "nazwa": "Philips 1000 series24E1N1100A/00",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 351,
+   "nowa": 370,
+   "roznica": 19,
+   "naglowek": 370
   },
   {
    "nazwa": "Amzfast AMZG27C1Q Pro",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1209,
-   "nowa": 1219,
-   "roznica": 10,
-   "naglowek": 1219
+   "stara": 1219,
+   "nowa": 1469,
+   "roznica": 250,
+   "naglowek": 1469
   },
   {
-   "nazwa": "LG UltraGear G5 27G550B-B",
+   "nazwa": "iiyama G-Master GB2771UHSU-B1 Red Eagle",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 799,
-   "nowa": 949,
-   "roznica": 150,
-   "naglowek": 949
+   "stara": 1247,
+   "nowa": 1263,
+   "roznica": 16,
+   "naglowek": 1263
   },
   {
-   "nazwa": "LG 27GS60F",
+   "nazwa": "iiyama G-Master GB3261UHSCP-B1 RedEagle",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 569,
-   "nowa": 579,
-   "roznica": 10,
-   "naglowek": 579
+   "stara": 1508,
+   "nowa": 1399,
+   "roznica": -109,
+   "naglowek": 1399
   },
   {
    "nazwa": "MSI MAG 321CQF E18",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1346,
-   "nowa": 1340,
-   "roznica": -6,
-   "naglowek": 1340
+   "stara": 1340,
+   "nowa": 1350,
+   "roznica": 10,
+   "naglowek": 1350
   },
   {
    "nazwa": "ASUS BE249QFK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 938,
-   "nowa": 937,
-   "roznica": -1,
-   "naglowek": 937
-  },
-  {
-   "nazwa": "LG 24G411B-B",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 430,
-   "nowa": 428,
-   "roznica": -2,
-   "naglowek": 428
+   "stara": 937,
+   "nowa": 939,
+   "roznica": 2,
+   "naglowek": 939
   },
   {
    "nazwa": "AG Neovo ME-2701 ME2710B1E0000",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1902,
-   "nowa": 1895,
-   "roznica": -7,
-   "naglowek": 1895
+   "stara": 1895,
+   "nowa": 1894,
+   "roznica": -1,
+   "naglowek": 1894
   },
   {
    "nazwa": "Acer Vero CB243Y Ebemipruzxv",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 788,
-   "nowa": 789,
-   "roznica": 1,
-   "naglowek": 789
+   "stara": 789,
+   "nowa": 787,
+   "roznica": -2,
+   "naglowek": 787
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27AQL5F",
+   "nazwa": "ASUS TUF Gaming VG27AQMEL5F",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1025,
-   "nowa": 1024,
+   "stara": 1249,
+   "nowa": 1248,
    "roznica": -1,
-   "naglowek": 1024
+   "naglowek": 1248
   },
   {
    "nazwa": "LG UltraGear 27GS75Q-B",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1293,
-   "nowa": 1278,
-   "roznica": -15,
-   "naglowek": 1278
+   "stara": 1278,
+   "nowa": 1284,
+   "roznica": 6,
+   "naglowek": 1284
   },
   {
    "nazwa": "ASUS BE279QFK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1480,
-   "nowa": 1478,
-   "roznica": -2,
-   "naglowek": 1478
+   "stara": 1478,
+   "nowa": 1482,
+   "roznica": 4,
+   "naglowek": 1482
   },
   {
    "nazwa": "ASUS 90LM0CS0-B01371",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1996,
-   "nowa": 1716,
-   "roznica": -280,
-   "naglowek": 1716
+   "stara": 1716,
+   "nowa": 1721,
+   "roznica": 5,
+   "naglowek": 1721
   },
   {
-   "nazwa": "Acer KG240YP0bi",
+   "nazwa": "MSI MAG 272F X24",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 303,
-   "nowa": 302,
-   "roznica": -1,
-   "naglowek": 302
+   "sklep": "mediamarkt",
+   "stara": 620,
+   "nowa": 673,
+   "roznica": 53,
+   "naglowek": 673
   },
   {
-   "nazwa": "Acer Nitro XZ270W0bmiiphx",
+   "nazwa": "ODYS XP32-X",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 507,
-   "nowa": 547,
-   "roznica": 40,
-   "naglowek": 547
-  },
-  {
-   "nazwa": "ASUS Eye Care Gaming VY279HG2",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 483,
-   "nowa": 484,
-   "roznica": 1,
-   "naglowek": 484
+   "sklep": "mediamarkt",
+   "stara": 1317,
+   "nowa": 1311,
+   "roznica": -6,
+   "naglowek": 1311
   },
   {
    "nazwa": "ASUS VA329QG3",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 837,
-   "nowa": 836,
-   "roznica": -1,
-   "naglowek": 836
+   "stara": 836,
+   "nowa": 838,
+   "roznica": 2,
+   "naglowek": 838
   },
   {
-   "nazwa": "LG UltraGear G6 27G610A-B",
+   "nazwa": "Samsung OdysseyG60F",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 729,
-   "nowa": 699,
-   "roznica": -30,
-   "naglowek": 699
+   "stara": 1190,
+   "nowa": 1209,
+   "roznica": 19,
+   "naglowek": 1209
   },
   {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
+   "nazwa": "Acer B247YGbmiqprx",
+   "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 10429,
-   "nowa": 10449,
-   "roznica": 20,
-   "naglowek": 10449
+   "stara": 577,
+   "nowa": 578,
+   "roznica": 1,
+   "naglowek": 578
   },
   {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
+   "nazwa": "Acer B247YGwmiprzx",
+   "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 12559,
-   "nowa": 12579,
-   "roznica": 20,
-   "naglowek": 12579
+   "stara": 708,
+   "nowa": 710,
+   "roznica": 2,
+   "naglowek": 710
   },
   {
-   "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
+   "nazwa": "ASUS TUF Gaming VG249QM5F",
+   "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 7559,
-   "nowa": 7569,
-   "roznica": 10,
-   "naglowek": 7569
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7109,
-   "nowa": 7129,
-   "roznica": 20,
-   "naglowek": 7129
+   "stara": 780,
+   "nowa": 785,
+   "roznica": 5,
+   "naglowek": 785
   },
   {
    "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 8759,
-   "nowa": 8769,
+   "stara": 8769,
+   "nowa": 8779,
    "roznica": 10,
-   "naglowek": 8769
+   "naglowek": 8779
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 12989,
-   "nowa": 13089,
-   "roznica": 100,
-   "naglowek": 13089
+   "stara": 13089,
+   "nowa": 13109,
+   "roznica": 20,
+   "naglowek": 13109
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 7809,
-   "nowa": 7819,
+   "stara": 7819,
+   "nowa": 7829,
    "roznica": 10,
-   "naglowek": 7819
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7369,
-   "nowa": 7379,
-   "roznica": 10,
-   "naglowek": 7379
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 9009,
-   "nowa": 9029,
-   "roznica": 20,
-   "naglowek": 9029
+   "naglowek": 7829
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 11409,
-   "nowa": 11509,
-   "roznica": 100,
-   "naglowek": 11509
+   "stara": 11509,
+   "nowa": 11529,
+   "roznica": 20,
+   "naglowek": 11529
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 7299,
-   "nowa": 7319,
-   "roznica": 20,
-   "naglowek": 7319
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7569,
-   "nowa": 7589,
-   "roznica": 20,
-   "naglowek": 7589
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7299,
-   "nowa": 7319,
-   "roznica": 20,
-   "naglowek": 7319
+   "stara": 7319,
+   "nowa": 7299,
+   "roznica": -20,
+   "naglowek": 7299
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 8949,
-   "nowa": 8959,
+   "stara": 8959,
+   "nowa": 8969,
    "roznica": 10,
-   "naglowek": 8959
+   "naglowek": 8969
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 10859,
-   "nowa": 10959,
-   "roznica": 100,
-   "naglowek": 10959
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 12829,
-   "nowa": 12849,
+   "stara": 10959,
+   "nowa": 10979,
    "roznica": 20,
-   "naglowek": 12849
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 10989,
-   "nowa": 10999,
-   "roznica": 10,
-   "naglowek": 10999
+   "naglowek": 10979
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 64GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13799,
-   "nowa": 13919,
-   "roznica": 120,
-   "naglowek": 13919
+   "stara": 13919,
+   "nowa": 13939,
+   "roznica": 20,
+   "naglowek": 13939
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 9219,
-   "nowa": 9229,
+   "stara": 9229,
+   "nowa": 9239,
    "roznica": 10,
-   "naglowek": 9229
+   "naglowek": 9239
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 7749,
-   "nowa": 7759,
+   "stara": 7759,
+   "nowa": 7769,
    "roznica": 10,
-   "naglowek": 7759
+   "naglowek": 7769
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13539,
-   "nowa": 13639,
-   "roznica": 100,
-   "naglowek": 13639
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 13379,
-   "nowa": 13399,
+   "stara": 13639,
+   "nowa": 13659,
    "roznica": 20,
-   "naglowek": 13399
+   "naglowek": 13659
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 64GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13249,
-   "nowa": 13369,
-   "roznica": 120,
-   "naglowek": 13369
+   "stara": 13369,
+   "nowa": 13389,
+   "roznica": 20,
+   "naglowek": 13389
   },
   {
    "nazwa": "Morele | Core Ultra 7 265F, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 11659,
-   "nowa": 11633,
-   "roznica": -26,
-   "naglowek": 11633
+   "stara": 11633,
+   "nowa": 11657,
+   "roznica": 24,
+   "naglowek": 11657
   },
   {
    "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 8815,
-   "nowa": 8843,
-   "roznica": 28,
-   "naglowek": 8843
+   "stara": 8843,
+   "nowa": 8850,
+   "roznica": 7,
+   "naglowek": 8850
   },
   {
    "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (4)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 10186,
-   "nowa": 10230,
-   "roznica": 44,
-   "naglowek": 10230
+   "stara": 10230,
+   "nowa": 10241,
+   "roznica": 11,
+   "naglowek": 10241
   },
   {
    "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 10300,
-   "nowa": 10305,
-   "roznica": 5,
-   "naglowek": 10305
+   "stara": 10305,
+   "nowa": 10321,
+   "roznica": 16,
+   "naglowek": 10321
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 11180,
-   "nowa": 11282,
-   "roznica": 102,
-   "naglowek": 11282
+   "stara": 11282,
+   "nowa": 11295,
+   "roznica": 13,
+   "naglowek": 11295
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (9)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8499,
+   "nowa": 8899,
+   "roznica": 400,
+   "naglowek": 8899
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9222,
+   "nowa": 9622,
+   "roznica": 400,
+   "naglowek": 9622
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (10)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8569,
+   "nowa": 8969,
+   "roznica": 400,
+   "naglowek": 8969
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9349,
+   "nowa": 9049,
+   "roznica": -300,
+   "naglowek": 9049
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (11)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8299,
+   "nowa": 8699,
+   "roznica": 400,
+   "naglowek": 8699
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 10546,
-   "nowa": 10555,
-   "roznica": 9,
-   "naglowek": 10555
+   "stara": 10555,
+   "nowa": 10592,
+   "roznica": 37,
+   "naglowek": 10592
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7149,
+   "nowa": 7249,
+   "roznica": 100,
+   "naglowek": 7249
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8399,
+   "nowa": 8449,
+   "roznica": 50,
+   "naglowek": 8449
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6810,
+   "nowa": 6920,
+   "roznica": 110,
+   "naglowek": 6920
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6960,
+   "nowa": 7060,
+   "roznica": 100,
+   "naglowek": 7060
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6940,
+   "nowa": 7040,
+   "roznica": 100,
+   "naglowek": 7040
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9199,
+   "nowa": 9149,
+   "roznica": -50,
+   "naglowek": 9149
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8249,
+   "nowa": 8349,
+   "roznica": 100,
+   "naglowek": 8349
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8849,
+   "nowa": 8949,
+   "roznica": 100,
+   "naglowek": 8949
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7610,
+   "nowa": 7710,
+   "roznica": 100,
+   "naglowek": 7710
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6680,
+   "nowa": 6780,
+   "roznica": 100,
+   "naglowek": 6780
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7400,
+   "nowa": 7500,
+   "roznica": 100,
+   "naglowek": 7500
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7420,
+   "nowa": 7520,
+   "roznica": 100,
+   "naglowek": 7520
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6530,
+   "nowa": 6640,
+   "roznica": 110,
+   "naglowek": 6640
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7890,
+   "nowa": 8000,
+   "roznica": 110,
+   "naglowek": 8000
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6860,
+   "nowa": 6970,
+   "roznica": 110,
+   "naglowek": 6970
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6860,
+   "nowa": 6970,
+   "roznica": 110,
+   "naglowek": 6970
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7510,
+   "nowa": 7620,
+   "roznica": 110,
+   "naglowek": 7620
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7400,
+   "nowa": 7500,
+   "roznica": 100,
+   "naglowek": 7500
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7400,
+   "nowa": 7500,
+   "roznica": 100,
+   "naglowek": 7500
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (8)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7510,
+   "nowa": 7620,
+   "roznica": 110,
+   "naglowek": 7620
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6700,
+   "nowa": 6800,
+   "roznica": 100,
+   "naglowek": 6800
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6720,
+   "nowa": 6820,
+   "roznica": 100,
+   "naglowek": 6820
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7700,
+   "nowa": 7800,
+   "roznica": 100,
+   "naglowek": 7800
   },
   {
    "nazwa": "Morele | Ryzen 7 9700X, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 11953,
-   "nowa": 11850,
-   "roznica": -103,
-   "naglowek": 11850
+   "stara": 11850,
+   "nowa": 11836,
+   "roznica": -14,
+   "naglowek": 11836
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6840,
+   "nowa": 6950,
+   "roznica": 110,
+   "naglowek": 6950
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (10)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7840,
+   "nowa": 7940,
+   "roznica": 100,
+   "naglowek": 7940
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7790,
+   "nowa": 7890,
+   "roznica": 100,
+   "naglowek": 7890
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6950,
+   "nowa": 7050,
+   "roznica": 100,
+   "naglowek": 7050
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7620,
+   "nowa": 7720,
+   "roznica": 100,
+   "naglowek": 7720
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7480,
+   "nowa": 7580,
+   "roznica": 100,
+   "naglowek": 7580
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7650,
+   "nowa": 7750,
+   "roznica": 100,
+   "naglowek": 7750
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7650,
+   "nowa": 7750,
+   "roznica": 100,
+   "naglowek": 7750
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (11)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7170,
+   "nowa": 7270,
+   "roznica": 100,
+   "naglowek": 7270
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7390,
+   "nowa": 7500,
+   "roznica": 110,
+   "naglowek": 7500
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7930,
+   "nowa": 8030,
+   "roznica": 100,
+   "naglowek": 8030
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9270,
+   "nowa": 9370,
+   "roznica": 100,
+   "naglowek": 9370
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7700,
+   "nowa": 7800,
+   "roznica": 100,
+   "naglowek": 7800
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6960,
+   "nowa": 7060,
+   "roznica": 100,
+   "naglowek": 7060
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7510,
+   "nowa": 7620,
+   "roznica": 110,
+   "naglowek": 7620
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6680,
+   "nowa": 6780,
+   "roznica": 100,
+   "naglowek": 6780
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6810,
+   "nowa": 6920,
+   "roznica": 110,
+   "naglowek": 6920
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6990,
+   "nowa": 7090,
+   "roznica": 100,
+   "naglowek": 7090
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6990,
+   "nowa": 7090,
+   "roznica": 100,
+   "naglowek": 7090
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7640,
+   "nowa": 7740,
+   "roznica": 100,
+   "naglowek": 7740
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7520,
+   "nowa": 7630,
+   "roznica": 110,
+   "naglowek": 7630
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6830,
+   "nowa": 6940,
+   "roznica": 110,
+   "naglowek": 6940
   }
  ],
- "pros_cen_zsynchronizowane": [],
+ "pros_cen_zsynchronizowane": [
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
+   "bylo": "7890",
+   "jest": "8000"
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
+   "bylo": "6840",
+   "jest": "6950"
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 512GB SSD (4)",
+   "bylo": "6950",
+   "jest": "7050"
+  }
+ ],
  "zmiany_sprzedawcow": [
   {
+   "nazwa": "Samsung Odyssey G6 LS27FG602EUXEN",
+   "sprzedawcy": {
+    "mediamarkt": "Adex PL"
+   }
+  },
+  {
+   "nazwa": "AOC Q27G4ZR",
+   "sprzedawcy": {
+    "mediamarkt": "Action S.A. PL"
+   }
+  },
+  {
    "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
+   "sprzedawcy": {
+    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
+   }
+  },
+  {
+   "nazwa": "AOC Q27G4SDR",
+   "sprzedawcy": {
+    "mediamarkt": "Mirapol Next"
+   }
+  },
+  {
+   "nazwa": "ASUS TUF Gaming VG259QMR5A",
+   "sprzedawcy": {
+    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
+   }
+  },
+  {
+   "nazwa": "AOC G4CQ32VE",
+   "sprzedawcy": {
+    "mediamarkt": "Action S.A. PL"
+   }
+  },
+  {
+   "nazwa": "AOC Monitor AOC LED 27 27B3HA2",
+   "sprzedawcy": {
+    "mediamarkt": "Action S.A. PL"
+   }
+  },
+  {
+   "nazwa": "Philips 1000 series24E1N1100A/00",
+   "sprzedawcy": {
+    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
+   }
+  },
+  {
+   "nazwa": "iiyama G-Master GB3261UHSCP-B1 RedEagle",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "MSI MAG 272F X24",
    "sprzedawcy": {
     "mediamarkt": "Electronic Shops PL"
    }
   },
   {
-   "nazwa": "Gigabyte MO27Q2A Ice",
+   "nazwa": "Samsung OdysseyG60F",
    "sprzedawcy": {
-    "mediamarkt": "Action S.A. PL"
+    "mediamarkt": "Adex PL"
    }
   },
   {
-   "nazwa": "Gigabyte MO27Q3",
-   "sprzedawcy": {
-    "mediamarkt": "Action S.A. PL"
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27ACDMS",
-   "sprzedawcy": {
-    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
-   }
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27ACDNG",
-   "sprzedawcy": {
-    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
-   }
-  },
-  {
-   "nazwa": "Samsung Essential Monitor S3 6GD",
-   "sprzedawcy": {
-    "mediamarkt": "Action S.A. PL"
-   }
-  },
-  {
-   "nazwa": "LG 24G411B-B",
-   "sprzedawcy": {
-    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
-   }
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (4)",
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (4)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (2)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (3)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (2)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (5)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (4)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (6)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 512GB SSD",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (2)",
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (2)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 1TB SSD (2)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (2)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (4)",
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 512GB SSD (2)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (5)",
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (4)",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (2)",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (9)",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (10)",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 245KF, RTX 5050 8GB, 16GB DDR5, 1TB SSD",
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)",
    "sprzedawcy": {}
   }
  ],
@@ -6215,7 +6663,7 @@
    "adresow": 3
   },
   "hardpc": {
-   "ok": 560,
+   "ok": 0,
    "adresow": 560
   },
   "mediaexpert": {
@@ -6227,8 +6675,8 @@
    "adresow": 158
   },
   "morele": {
-   "ok": 1567,
-   "adresow": 1567
+   "ok": 1580,
+   "adresow": 1580
   },
   "plugnplay": {
    "ok": 79,
