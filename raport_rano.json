@@ -1,15 +1,15 @@
 {
- "data": "17 grudnia 2026",
+ "data": "18 grudnia 2026",
  "pobrano": {
-  "ok": 1802,
+  "ok": 2320,
   "brak_ceny": 0,
-  "wycofany": 16,
+  "wycofany": 89,
   "zablokowane": 0,
   "robots": 0,
-  "blad": 1025
+  "blad": 465
  },
- "pokrycie_proc": 63,
- "zmian_cen": 267,
+ "pokrycie_proc": 81,
+ "zmian_cen": 486,
  "do_przejrzenia": [
   {
    "nazwa": "Samsung Odyssey G6 LS27BG650EUXEN",
@@ -17,20 +17,6 @@
    "stara": 6909,
    "nowa": 1378,
    "zmiana_proc": -80
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
-   "sklep": "morele",
-   "stara": 1452,
-   "nowa": 2388,
-   "zmiana_proc": 64
-  },
-  {
-   "nazwa": "LG UltraGear 27GX704A-B",
-   "sklep": "mediamarkt",
-   "stara": 1499,
-   "nowa": 2199,
-   "zmiana_proc": 47
   },
   {
    "nazwa": "Acer Predator X27UW3bmiiprx",
@@ -43,22 +29,15 @@
    "nazwa": "Acer Nitro ED270P0bmipx",
    "sklep": "morele",
    "stara": 521,
-   "nowa": 790,
-   "zmiana_proc": 52
-  },
-  {
-   "nazwa": "Acer Predator XB253QF3bmiiprx",
-   "sklep": "morele",
-   "stara": 529,
-   "nowa": 770,
-   "zmiana_proc": 46
+   "nowa": 787,
+   "zmiana_proc": 51
   },
   {
    "nazwa": "Acer Vero B8 B278UGbemiqprcuzx",
    "sklep": "morele",
    "stara": 1069,
-   "nowa": 1560,
-   "zmiana_proc": 46
+   "nowa": 1554,
+   "zmiana_proc": 45
   },
   {
    "nazwa": "AG Neovo LH-2404",
@@ -89,6 +68,13 @@
    "zmiana_proc": 73
   },
   {
+   "nazwa": "ASUS TUF Gaming VG279Q3R",
+   "sklep": "morele",
+   "stara": 597,
+   "nowa": 1306,
+   "zmiana_proc": 119
+  },
+  {
    "nazwa": "AOC 24G4XE",
    "sklep": "morele",
    "stara": 383,
@@ -99,14 +85,44 @@
  "zmiany_dostepnosci": [
   {
    "nazwa": "Gigabyte GO27Q24",
+   "bylo": [],
+   "jest": [
+    "mediamarkt"
+   ]
+  },
+  {
+   "nazwa": "Gigabyte GO27Q24A",
    "bylo": [
     "mediamarkt",
+    "morele"
+   ],
+   "jest": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "Philips Evnia 27M2N6501L/00",
+   "bylo": [],
+   "jest": [
+    "mediamarkt"
+   ]
+  },
+  {
+   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
+   "bylo": [
     "morele"
    ],
    "jest": []
   },
   {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
+   "nazwa": "MSI MPG 271QR QD-OLED X50",
+   "bylo": [
+    "morele"
+   ],
+   "jest": []
+  },
+  {
+   "nazwa": "Koorui G2721E",
    "bylo": [],
    "jest": [
     "morele"
@@ -114,50 +130,612 @@
   },
   {
    "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
-   "bylo": [],
-   "jest": [
+   "bylo": [
     "mediamarkt"
-   ]
+   ],
+   "jest": []
   },
   {
-   "nazwa": "AOC 24G2U/BK",
+   "nazwa": "Acer VG270W3bmiipx",
    "bylo": [
     "morele"
    ],
    "jest": []
   },
   {
-   "nazwa": "AOC 24G4HA",
+   "nazwa": "AOC 25G3ZM/BK",
    "bylo": [
     "morele"
    ],
    "jest": []
   },
   {
-   "nazwa": "Acer ED320QW0bmiipx",
-   "bylo": [
-    "morele"
-   ],
-   "jest": []
-  },
-  {
-   "nazwa": "Acer Nitro XZ270W0bmiiphx",
+   "nazwa": "ASUS Eye Care Gaming VY279HGR",
    "bylo": [],
    "jest": [
     "morele"
    ]
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG259QNS",
+   "bylo": [],
+   "jest": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "ASUS VU279CFE-B",
+   "bylo": [],
+   "jest": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "Acer XB323QKV4bmiiprx",
+   "bylo": [
+    "morele"
+   ],
+   "jest": []
   },
   {
    "nazwa": "Acer SA242YH1",
+   "bylo": [
+    "morele"
+   ],
+   "jest": []
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron",
    "bylo": [],
    "jest": [
-    "morele"
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (custom: 32GB RAM)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (custom: 32GB RAM)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (2)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (2) (custom: 32GB RAM)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 850W, V100R",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Exo ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir (2)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel I7-14700KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Flux Pro",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 750W, Hunter 3",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ (2)",
+   "bylo": [],
+   "jest": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "bylo": [],
+   "jest": [
+    "hardpc"
    ]
   }
  ],
  "doplaty_systemu": [],
  "ukryte": [
   {
+   "nazwa": "Koorui G2721E",
+   "rodzaj": "monitor",
+   "sklepy": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG259QNS",
+   "rodzaj": "monitor",
+   "sklepy": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (2)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (2) (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 850W, V100R",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Exo ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir (2)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel I7-14700KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Flux Pro",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 750W, Hunter 3",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ (2)",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "sklepy": [
+    "hardpc"
+   ]
+  }
+ ],
+ "przywrocone": [
+  {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
    "rodzaj": "monitor",
    "sklepy": [
@@ -172,7 +750,14 @@
    ]
   },
   {
-   "nazwa": "Acer Nitro XZ270W0bmiiphx",
+   "nazwa": "Acer VG270W3bmiipx",
+   "rodzaj": "monitor",
+   "sklepy": [
+    "morele"
+   ]
+  },
+  {
+   "nazwa": "Acer XB323QKV4bmiiprx",
    "rodzaj": "monitor",
    "sklepy": [
     "morele"
@@ -180,22 +765,6 @@
   },
   {
    "nazwa": "Acer SA242YH1",
-   "rodzaj": "monitor",
-   "sklepy": [
-    "morele"
-   ]
-  }
- ],
- "przywrocone": [
-  {
-   "nazwa": "AOC 24G2U/BK",
-   "rodzaj": "monitor",
-   "sklepy": [
-    "morele"
-   ]
-  },
-  {
-   "nazwa": "AOC 24G4HA",
    "rodzaj": "monitor",
    "sklepy": [
     "morele"
@@ -208,11 +777,6 @@
    "nazwa": "Samsung Odyssey G6 LS27FG602EUXEN",
    "sklep": "mediamarkt",
    "na_stronie": "Gaming-monitor SAMSUNG OdysseyG60F Czarny"
-  },
-  {
-   "nazwa": "Samsung Essential G3 LS24HG310EUXEN",
-   "sklep": "mediamarkt",
-   "na_stronie": "Monitor SAMSUNG LS24HG302EUXEN Czarny"
   },
   {
    "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 1TB SSD",
@@ -4143,6 +4707,21 @@
    "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (4)",
    "sklep": "morele",
    "na_stronie": "Komputer Altreo Game Gaming, Ryzen 7 7700, 16 GB, Radeon RX 9060 XT, 1 TB M.2 PCIe Windows 11 Pro"
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (5)",
+   "sklep": "morele",
+   "na_stronie": "Komputer Altreo Game Gaming, Ryzen 7 7700, 16 GB, Radeon RX 9060 XT, 1 TB M.2 PCIe Windows 11 Pro"
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+   "sklep": "morele",
+   "na_stronie": "Komputer Altreo Game Gaming, Ryzen 7 7700, 16 GB, Radeon RX 9060 XT, 2 TB M.2 PCIe Windows 11 Pro"
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (4)",
+   "sklep": "morele",
+   "na_stronie": "Komputer Altreo Game Gaming, Ryzen 7 7700, 16 GB, Radeon RX 9060 XT, 2 TB M.2 PCIe Windows 11 Pro"
   }
  ],
  "zmiany": [
@@ -4150,2360 +4729,3018 @@
    "nazwa": "Philips Evnia 27M2N3501PA/00",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 838,
-   "nowa": 840,
-   "roznica": 2,
-   "naglowek": 840
+   "stara": 840,
+   "nowa": 819,
+   "roznica": -21,
+   "naglowek": 819
+  },
+  {
+   "nazwa": "AOC Q27G42ZE",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 817,
+   "nowa": 719,
+   "roznica": -98
   },
   {
    "nazwa": "AOC Q27G4ZR",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 858,
-   "nowa": 851,
-   "roznica": -7
-  },
-  {
-   "nazwa": "Lenovo Legion 27Q-10",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 759,
-   "nowa": 719,
-   "roznica": -40
-  },
-  {
-   "nazwa": "Lenovo Legion 27Q-10",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 719,
-   "nowa": 749,
-   "roznica": 30,
-   "naglowek": 749
+   "stara": 851,
+   "nowa": 859,
+   "roznica": 8
   },
   {
    "nazwa": "Gigabyte MO27Q2A",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2361,
-   "nowa": 2208,
-   "roznica": -153
+   "stara": 2208,
+   "nowa": 2329,
+   "roznica": 121
   },
   {
    "nazwa": "Gigabyte MO27Q2A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2096,
-   "nowa": 2104,
-   "roznica": 8,
-   "naglowek": 2104
-  },
-  {
-   "nazwa": "Asus TUF Gaming VG27AQML5A",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1333,
-   "nowa": 1460,
-   "roznica": 127,
-   "naglowek": 1460
+   "stara": 2104,
+   "nowa": 1792,
+   "roznica": -312,
+   "naglowek": 1792
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQM5A",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 949,
-   "nowa": 899,
-   "roznica": -50,
-   "naglowek": 899
+   "sklep": "mediamarkt",
+   "stara": 1588,
+   "nowa": 1590,
+   "roznica": 2
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1610,
-   "nowa": 1637,
-   "roznica": 27
+   "stara": 1637,
+   "nowa": 2247,
+   "roznica": 610
   },
   {
-   "nazwa": "Gigabyte GO27Q24",
+   "nazwa": "ASUS TUF Gaming VG27AQML1A-W",
    "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1716,
-   "nowa": 1729,
-   "roznica": 13
+   "sklep": "morele",
+   "stara": 1452,
+   "nowa": 1919,
+   "roznica": 467,
+   "naglowek": 1919
   },
   {
    "nazwa": "Gigabyte GO27Q24",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1549,
-   "nowa": 1649,
-   "roznica": 100,
-   "naglowek": 1649
+   "stara": 1649,
+   "nowa": 1600,
+   "roznica": -49,
+   "naglowek": 1600
+  },
+  {
+   "nazwa": "Gigabyte GO27Q24A",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 2715,
+   "nowa": 2592,
+   "roznica": -123
   },
   {
    "nazwa": "AOC Q27G41ZDF",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1985,
-   "nowa": 2276,
-   "roznica": 291
+   "stara": 2276,
+   "nowa": 2249,
+   "roznica": -27
   },
   {
-   "nazwa": "AOC Q27G4ZDR",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1654,
-   "nowa": 1669,
-   "roznica": 15
-  },
-  {
-   "nazwa": "MSI MAG 274QP QD-OLED X24",
+   "nazwa": "AOC Q27G41ZDF",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1595,
-   "nowa": 1575,
-   "roznica": -20,
-   "naglowek": 1575
+   "stara": 1581,
+   "nowa": 1574,
+   "roznica": -7,
+   "naglowek": 1574
   },
   {
    "nazwa": "AOC Q27G4SRU",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1096,
-   "nowa": 1158,
-   "roznica": 62,
-   "naglowek": 1158
+   "stara": 1158,
+   "nowa": 1156,
+   "roznica": -2,
+   "naglowek": 1156
   },
   {
    "nazwa": "AOC AGON PRO AG276QZD2",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 3587,
-   "nowa": 3586,
-   "roznica": -1
+   "stara": 3586,
+   "nowa": 3591,
+   "roznica": 5
   },
   {
    "nazwa": "Gigabyte GO27Q24G",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2074,
-   "nowa": 2046,
-   "roznica": -28
+   "stara": 2046,
+   "nowa": 2081,
+   "roznica": 35
   },
   {
    "nazwa": "Gigabyte GO27Q24G",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1845,
-   "nowa": 1747,
-   "roznica": -98,
-   "naglowek": 1747
+   "stara": 1747,
+   "nowa": 1823,
+   "roznica": 76,
+   "naglowek": 1823
   },
   {
    "nazwa": "Lenovo Legion Pro 27Q-10",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2014,
-   "nowa": 2028,
-   "roznica": 14,
-   "naglowek": 2028
-  },
-  {
-   "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 2064,
-   "nowa": 2088,
-   "roznica": 24
+   "stara": 2028,
+   "nowa": 2019,
+   "roznica": -9,
+   "naglowek": 2019
   },
   {
    "nazwa": "Gigabyte MO27Q2A Ice",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2006,
-   "nowa": 1979,
-   "roznica": -27
+   "stara": 1979,
+   "nowa": 2499,
+   "roznica": 520
   },
   {
    "nazwa": "Gigabyte MO27Q2A Ice",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2073,
-   "nowa": 1937,
-   "roznica": -136
+   "stara": 1937,
+   "nowa": 1894,
+   "roznica": -43
   },
   {
    "nazwa": "Lenovo Legion 27Q-10 OLED",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1823,
-   "nowa": 1826,
-   "roznica": 3,
-   "naglowek": 1826
-  },
-  {
-   "nazwa": "AOC Q27G4SDR",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 2323,
-   "nowa": 1785,
-   "roznica": -538
+   "stara": 1826,
+   "nowa": 1673,
+   "roznica": -153,
+   "naglowek": 1673
   },
   {
    "nazwa": "AOC Q27G4SDR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2157,
-   "nowa": 2104,
-   "roznica": -53,
-   "naglowek": 2104
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27WCMS",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1549,
-   "nowa": 1629,
-   "roznica": 80,
-   "naglowek": 1629
+   "stara": 2104,
+   "nowa": 2138,
+   "roznica": 34,
+   "naglowek": 2138
   },
   {
    "nazwa": "ASUS ROG Strix XG27WCMS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1549,
-   "nowa": 1548,
-   "roznica": -1,
-   "naglowek": 1548
+   "stara": 1548,
+   "nowa": 1648,
+   "roznica": 100,
+   "naglowek": 1648
+  },
+  {
+   "nazwa": "Acer CE270UXwmiipprx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1647,
+   "nowa": 1689,
+   "roznica": 42,
+   "naglowek": 1689
   },
   {
    "nazwa": "Acer Predator X27UZ1bmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1944,
-   "nowa": 1948,
-   "roznica": 4,
-   "naglowek": 1948
+   "stara": 1948,
+   "nowa": 1940,
+   "roznica": -8,
+   "naglowek": 1940
   },
   {
    "nazwa": "MSI MAG 272QP QD-OLED X24",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2875,
-   "nowa": 2892,
-   "roznica": 17
+   "stara": 2892,
+   "nowa": 2839,
+   "roznica": -53
   },
   {
    "nazwa": "ASUS ROG Strix XG27AQDMG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2827,
-   "nowa": 2832,
-   "roznica": 5
+   "stara": 2832,
+   "nowa": 2743,
+   "roznica": -89
   },
   {
    "nazwa": "Samsung Odyssey OLED G60SD",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2336,
-   "nowa": 2299,
-   "roznica": -37,
-   "naglowek": 2299
+   "stara": 2299,
+   "nowa": 2347,
+   "roznica": 48,
+   "naglowek": 2347
   },
   {
-   "nazwa": "Gigabyte MO27Q3",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 2212,
-   "nowa": 2196,
-   "roznica": -16
-  },
-  {
-   "nazwa": "Philips Evnia 27M2N8500/00",
+   "nazwa": "MSI MPG 271QRX QD-OLED",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2021,
-   "nowa": 2019,
-   "roznica": -2,
-   "naglowek": 2019
+   "stara": 2199,
+   "nowa": 2499,
+   "roznica": 300
   },
   {
    "nazwa": "Acer X27UF5bmiippruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2861,
-   "nowa": 2866,
-   "roznica": 5,
-   "naglowek": 2866
+   "stara": 2866,
+   "nowa": 3290,
+   "roznica": 424,
+   "naglowek": 3290
   },
   {
    "nazwa": "Acer XV270UF3BMIIPRX",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1035,
-   "nowa": 1037,
-   "roznica": 2,
-   "naglowek": 1037
+   "stara": 1037,
+   "nowa": 1088,
+   "roznica": 51,
+   "naglowek": 1088
   },
   {
    "nazwa": "AOC Agon Pro AG276QSG2 Pulsar",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3513,
-   "nowa": 3431,
-   "roznica": -82,
-   "naglowek": 3431
+   "stara": 3431,
+   "nowa": 3520,
+   "roznica": 89,
+   "naglowek": 3520
   },
   {
    "nazwa": "ASRock Phantom Gaming PGO27QFS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1815,
-   "nowa": 1820,
-   "roznica": 5,
-   "naglowek": 1820
-  },
-  {
-   "nazwa": "ASUS ROG Strix Pulsar XG27AQNGV",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 2695,
-   "nowa": 2399,
-   "roznica": -296,
-   "naglowek": 2399
+   "stara": 1820,
+   "nowa": 1813,
+   "roznica": -7,
+   "naglowek": 1813
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMESZ",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1895,
-   "nowa": 1896,
-   "roznica": 1,
-   "naglowek": 1896
+   "stara": 1896,
+   "nowa": 2217,
+   "roznica": 321,
+   "naglowek": 2217
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 4194,
-   "nowa": 4206,
-   "roznica": 12
+   "stara": 4206,
+   "nowa": 4185,
+   "roznica": -21
   },
   {
    "nazwa": "ASUS ROG Strix QD-OLED XG27AQDPG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3748,
-   "nowa": 3755,
-   "roznica": 7,
-   "naglowek": 3755
+   "stara": 3755,
+   "nowa": 3741,
+   "roznica": -14,
+   "naglowek": 3741
   },
   {
    "nazwa": "ASUS ROG Strix Tandem OLED XG27AQWMG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2368,
-   "nowa": 2599,
-   "roznica": 231,
-   "naglowek": 2599
+   "stara": 2599,
+   "nowa": 2317,
+   "roznica": -282,
+   "naglowek": 2317
   },
   {
    "nazwa": "ASUS ROG Strix WOLED XG27AQDMGR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1899,
-   "nowa": 2012,
-   "roznica": 113
+   "stara": 2012,
+   "nowa": 2035,
+   "roznica": 23
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG27ACMEG",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1300,
+   "nowa": 1352,
+   "roznica": 52,
+   "naglowek": 1352
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQME5F",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1049,
-   "nowa": 1084,
-   "roznica": 35,
-   "naglowek": 1084
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQML5F",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1676,
-   "nowa": 1595,
-   "roznica": -81,
-   "naglowek": 1595
+   "stara": 1084,
+   "nowa": 1085,
+   "roznica": 1,
+   "naglowek": 1085
   },
   {
    "nazwa": "BenQ EX271QMZ",
    "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1854,
-   "nowa": 1825,
-   "roznica": -29
+   "sklep": "morele",
+   "stara": 1875,
+   "nowa": 1831,
+   "roznica": -44,
+   "naglowek": 1831
   },
   {
    "nazwa": "BenQ Mobiuz EX271QZ",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3509,
-   "nowa": 3541,
-   "roznica": 32,
-   "naglowek": 3541
+   "stara": 3541,
+   "nowa": 3534,
+   "roznica": -7,
+   "naglowek": 3534
   },
   {
-   "nazwa": "Dahua Technology LM27-E341AY",
+   "nazwa": "Cooler Master GM27QPA",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 789,
-   "nowa": 656,
-   "roznica": -133,
-   "naglowek": 656
+   "stara": 864,
+   "nowa": 861,
+   "roznica": -3,
+   "naglowek": 861
   },
   {
    "nazwa": "Dell Alienware AW2725D QD-OLED",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2426,
-   "nowa": 2441,
-   "roznica": 15
+   "stara": 2441,
+   "nowa": 2291,
+   "roznica": -150
   },
   {
-   "nazwa": "Dell Alienware AW2726DL",
+   "nazwa": "Dell Alienware AW2725D QD-OLED",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 809,
-   "nowa": 839,
-   "roznica": 30,
-   "naglowek": 839
+   "stara": 1799,
+   "nowa": 1927,
+   "roznica": 128,
+   "naglowek": 1927
   },
   {
    "nazwa": "Gigabyte Aorus FO27Q5P",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3434,
-   "nowa": 3435,
-   "roznica": 1,
-   "naglowek": 3435
+   "stara": 3435,
+   "nowa": 3425,
+   "roznica": -10,
+   "naglowek": 3425
   },
   {
    "nazwa": "LC-Power LC-M27QO",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1941,
-   "nowa": 1947,
-   "roznica": 6,
-   "naglowek": 1947
+   "stara": 1947,
+   "nowa": 1939,
+   "roznica": -8,
+   "naglowek": 1939
   },
   {
    "nazwa": "LG UltraGear OLED 27GS93QE-B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2929,
-   "nowa": 2959,
-   "roznica": 30,
-   "naglowek": 2959
+   "stara": 2959,
+   "nowa": 2929,
+   "roznica": -30,
+   "naglowek": 2929
   },
   {
    "nazwa": "LG UltraGear OLED 27GX790A-B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2437,
-   "nowa": 3109,
-   "roznica": 672,
-   "naglowek": 3109
+   "stara": 3109,
+   "nowa": 3096,
+   "roznica": -13,
+   "naglowek": 3096
+  },
+  {
+   "nazwa": "Minifire MFG27F4Q Pro",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1109,
+   "nowa": 1099,
+   "roznica": -10,
+   "naglowek": 1099
   },
   {
    "nazwa": "MSI 272QRF X36 Pulsar",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 3209,
-   "nowa": 3365,
-   "roznica": 156,
-   "naglowek": 3365
+   "stara": 3365,
+   "nowa": 3355,
+   "roznica": -10,
+   "naglowek": 3355
   },
   {
    "nazwa": "MSI MAG 272QPW QD-OLED X28",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2143,
-   "nowa": 2147,
-   "roznica": 4,
-   "naglowek": 2147
+   "stara": 2147,
+   "nowa": 2139,
+   "roznica": -8,
+   "naglowek": 2139
+  },
+  {
+   "nazwa": "MSI MPG 271QR QD-OLED X50",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 2999,
+   "nowa": 3442,
+   "roznica": 443,
+   "naglowek": 3442
   },
   {
    "nazwa": "Samsung Odyssey G6 LS27FG606EUXEN",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1318,
-   "nowa": 1322,
-   "roznica": 4,
-   "naglowek": 1322
+   "stara": 1322,
+   "nowa": 1215,
+   "roznica": -107,
+   "naglowek": 1215
   },
   {
    "nazwa": "Samsung Odyssey G6 OLED LS27DG600SUXEN",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2495,
-   "nowa": 2497,
-   "roznica": 2,
-   "naglowek": 2497
+   "stara": 2497,
+   "nowa": 2518,
+   "roznica": 21,
+   "naglowek": 2518
   },
   {
    "nazwa": "Samsung Odyssey G6 OLED LS27DG610SUXEN",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2299,
-   "nowa": 2339,
-   "roznica": 40
+   "stara": 2339,
+   "nowa": 2369,
+   "roznica": 30
+  },
+  {
+   "nazwa": "Samsung Odyssey G6 OLED LS27FG602SUXEN",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 2799,
+   "nowa": 3475,
+   "roznica": 676
   },
   {
    "nazwa": "ViewSonic XG272-2K-OLED",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 4936,
-   "nowa": 4917,
-   "roznica": -19,
-   "naglowek": 4917
+   "stara": 4917,
+   "nowa": 4914,
+   "roznica": -3,
+   "naglowek": 4914
   },
   {
    "nazwa": "Koorui G2721E",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1799,
-   "nowa": 1809,
-   "roznica": 10,
-   "naglowek": 1809
-  },
-  {
-   "nazwa": "Gigabyte MO27Q28G OLED",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 2401,
-   "nowa": 2490,
-   "roznica": 89,
-   "naglowek": 2490
+   "stara": 1809,
+   "nowa": 2162,
+   "roznica": 353,
+   "naglowek": 2162
   },
   {
    "nazwa": "LG 27GS95QX-B",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2596,
-   "nowa": 2592,
-   "roznica": -4,
-   "naglowek": 2592
+   "stara": 2592,
+   "nowa": 2570,
+   "roznica": -22,
+   "naglowek": 2570
   },
   {
    "nazwa": "MSI MAG 272QP QD-OLED X50",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 3032,
-   "nowa": 3052,
-   "roznica": 20,
-   "naglowek": 3052
+   "stara": 3052,
+   "nowa": 3019,
+   "roznica": -33,
+   "naglowek": 3019
   },
   {
-   "nazwa": "Acer XF270UF3",
+   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 919,
-   "nowa": 899,
-   "roznica": -20,
-   "naglowek": 899
+   "sklep": "mediamarkt",
+   "stara": 1732,
+   "nowa": 1647,
+   "roznica": -85,
+   "naglowek": 1647
   },
   {
    "nazwa": "MSI MAG 272QPDE QD-OLED X24",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 2691,
-   "nowa": 2732,
-   "roznica": 41,
-   "naglowek": 2732
-  },
-  {
-   "nazwa": "ASUS ROG Strix QD-OLED XG27AQDMES",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 2117,
-   "nowa": 2029,
-   "roznica": -88,
-   "naglowek": 2029
+   "stara": 2732,
+   "nowa": 2497,
+   "roznica": -235,
+   "naglowek": 2497
   },
   {
    "nazwa": "Acer B247YD3bmiqprcuzxv",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 723,
-   "nowa": 725,
-   "roznica": 2,
-   "naglowek": 725
+   "stara": 725,
+   "nowa": 722,
+   "roznica": -3,
+   "naglowek": 722
   },
   {
    "nazwa": "Acer B247YGbemiqpruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 852,
-   "nowa": 854,
-   "roznica": 2,
-   "naglowek": 854
+   "stara": 854,
+   "nowa": 832,
+   "roznica": -22,
+   "naglowek": 832
   },
   {
    "nazwa": "Acer B247YGbmiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 513,
-   "nowa": 515,
-   "roznica": 2,
-   "naglowek": 515
+   "stara": 515,
+   "nowa": 410,
+   "roznica": -105,
+   "naglowek": 410
+  },
+  {
+   "nazwa": "Acer B247YGbmiqpruzx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1021,
+   "nowa": 1020,
+   "roznica": -1,
+   "naglowek": 1020
   },
   {
    "nazwa": "Acer B248YEbemiqprcuzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1008,
-   "nowa": 1196,
-   "roznica": 188,
-   "naglowek": 1196
+   "stara": 1196,
+   "nowa": 1248,
+   "roznica": 52,
+   "naglowek": 1248
   },
   {
    "nazwa": "Acer B277KLBbmiiprzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1211,
-   "nowa": 1215,
-   "roznica": 4,
-   "naglowek": 1215
-  },
-  {
-   "nazwa": "Acer B277KLBbmipruzx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1472,
-   "nowa": 1465,
-   "roznica": -7,
-   "naglowek": 1465
+   "stara": 1215,
+   "nowa": 1210,
+   "roznica": -5,
+   "naglowek": 1210
   },
   {
    "nazwa": "Acer B277UGbemiqpruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1355,
-   "nowa": 1422,
-   "roznica": 67,
-   "naglowek": 1422
+   "stara": 1422,
+   "nowa": 1417,
+   "roznica": -5,
+   "naglowek": 1417
   },
   {
    "nazwa": "Acer B277UGbmiiqprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 963,
-   "nowa": 964,
-   "roznica": 1,
-   "naglowek": 964
+   "stara": 964,
+   "nowa": 961,
+   "roznica": -3,
+   "naglowek": 961
   },
   {
    "nazwa": "Acer B277UGbmiqpruzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1100,
-   "nowa": 1097,
-   "roznica": -3,
-   "naglowek": 1097
+   "stara": 1097,
+   "nowa": 1100,
+   "roznica": 3,
+   "naglowek": 1100
   },
   {
    "nazwa": "Acer B278UEbemiqprcuzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1281,
-   "nowa": 1280,
-   "roznica": -1,
-   "naglowek": 1280
-  },
-  {
-   "nazwa": "Acer CB2 CB272UGbmiiprx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 748,
-   "nowa": 764,
-   "roznica": 16,
-   "naglowek": 764
-  },
-  {
-   "nazwa": "Acer CB272P6bmiprx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 621,
-   "nowa": 684,
-   "roznica": 63,
-   "naglowek": 684
+   "stara": 1280,
+   "nowa": 1281,
+   "roznica": 1,
+   "naglowek": 1281
   },
   {
    "nazwa": "Acer ED320QUS3BMIIPX",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 916,
-   "nowa": 979,
-   "roznica": 63,
-   "naglowek": 979
-  },
-  {
-   "nazwa": "Acer EK251Q P6",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 376,
-   "nowa": 377,
-   "roznica": 1,
-   "naglowek": 377
+   "stara": 979,
+   "nowa": 975,
+   "roznica": -4,
+   "naglowek": 975
   },
   {
    "nazwa": "Acer KA242YP6b",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 332,
-   "nowa": 333,
-   "roznica": 1,
-   "naglowek": 333
+   "stara": 333,
+   "nowa": 332,
+   "roznica": -1,
+   "naglowek": 332
   },
   {
    "nazwa": "Acer KA272UGbmiipx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 767,
-   "nowa": 748,
-   "roznica": -19,
-   "naglowek": 748
-  },
-  {
-   "nazwa": "Acer Nitro KG272U",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 899,
-   "nowa": 769,
-   "roznica": -130,
-   "naglowek": 769
+   "stara": 748,
+   "nowa": 814,
+   "roznica": 66,
+   "naglowek": 814
   },
   {
    "nazwa": "Acer Nitro VG240YP6BMIPX",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 441,
-   "nowa": 447,
-   "roznica": 6,
-   "naglowek": 447
+   "stara": 447,
+   "nowa": 439,
+   "roznica": -8,
+   "naglowek": 439
   },
   {
-   "nazwa": "Acer Nitro VG270P6bmipx",
+   "nazwa": "Acer Predator XB253QF3bmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 539,
-   "nowa": 538,
-   "roznica": -1,
-   "naglowek": 538
+   "stara": 529,
+   "nowa": 690,
+   "roznica": 161,
+   "naglowek": 690
   },
   {
-   "nazwa": "Acer Nitro XV240YW3bmiiprx",
+   "nazwa": "Acer Predator XB3 XB273KV4bmiiprx",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 1296,
+   "nowa": 1325,
+   "roznica": 29
+  },
+  {
+   "nazwa": "Acer Predator XB3 XB273KV5bmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 429,
-   "nowa": 449,
-   "roznica": 20,
-   "naglowek": 449
+   "stara": 1716,
+   "nowa": 1820,
+   "roznica": 104,
+   "naglowek": 1820
   },
   {
    "nazwa": "Acer Vero B7 B247YGbmiprzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 592,
-   "nowa": 593,
-   "roznica": 1,
-   "naglowek": 593
-  },
-  {
-   "nazwa": "Acer Vero B7 B247YGbmiqprzx",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 607,
-   "nowa": 605,
+   "stara": 593,
+   "nowa": 591,
    "roznica": -2,
-   "naglowek": 605
+   "naglowek": 591
   },
   {
    "nazwa": "Acer Vero B7 B277Gbmiprzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 728,
-   "nowa": 769,
-   "roznica": 41,
-   "naglowek": 769
+   "stara": 769,
+   "nowa": 795,
+   "roznica": 26,
+   "naglowek": 795
+  },
+  {
+   "nazwa": "Acer Vero B7 B277UGbmiiprzx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 795,
+   "nowa": 626,
+   "roznica": -169,
+   "naglowek": 626
   },
   {
    "nazwa": "Acer Vero CB2 CB242YP6bipr",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 406,
-   "nowa": 408,
-   "roznica": 2,
-   "naglowek": 408
+   "stara": 408,
+   "nowa": 421,
+   "roznica": 13,
+   "naglowek": 421
   },
   {
-   "nazwa": "Acer Vero CB2 CB272P6bipr",
+   "nazwa": "Acer VG270W3bmiipx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 551,
-   "nowa": 553,
-   "roznica": 2,
-   "naglowek": 553
+   "stara": 654,
+   "nowa": 696,
+   "roznica": 42,
+   "naglowek": 696
   },
   {
    "nazwa": "Acer XB253QFbmiiprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 874,
-   "nowa": 876,
-   "roznica": 2,
-   "naglowek": 876
+   "stara": 876,
+   "nowa": 872,
+   "roznica": -4,
+   "naglowek": 872
+  },
+  {
+   "nazwa": "Acer XV272UX1bmiiprx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 663,
+   "nowa": 662,
+   "roznica": -1
   },
   {
    "nazwa": "AG Neovo LA-2403",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 351,
-   "nowa": 334,
-   "roznica": -17,
-   "naglowek": 334
+   "stara": 334,
+   "nowa": 356,
+   "roznica": 22,
+   "naglowek": 356
   },
   {
    "nazwa": "Alienware AW3226DM",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1226,
-   "nowa": 1197,
-   "roznica": -29,
-   "naglowek": 1197
+   "stara": 1197,
+   "nowa": 1192,
+   "roznica": -5,
+   "naglowek": 1192
   },
   {
    "nazwa": "AOC 24B3HA2",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 354,
-   "nowa": 355,
-   "roznica": 1,
-   "naglowek": 355
+   "stara": 355,
+   "nowa": 354,
+   "roznica": -1,
+   "naglowek": 354
   },
   {
    "nazwa": "AOC 24E4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 732,
-   "nowa": 731,
-   "roznica": -1,
-   "naglowek": 731
-  },
-  {
-   "nazwa": "AOC 24E4U",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 561,
-   "nowa": 541,
-   "roznica": -20,
-   "naglowek": 541
-  },
-  {
-   "nazwa": "AOC 24G2U/BK",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1569,
-   "nowa": 1584,
-   "roznica": 15,
-   "naglowek": 1584
+   "stara": 731,
+   "nowa": 728,
+   "roznica": -3,
+   "naglowek": 728
   },
   {
    "nazwa": "AOC 24G4HA",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 574,
-   "nowa": 640,
-   "roznica": 66,
-   "naglowek": 640
+   "stara": 640,
+   "nowa": 689,
+   "roznica": 49,
+   "naglowek": 689
   },
   {
-   "nazwa": "AOC 24G4HRE",
+   "nazwa": "AOC 24G4ZRE",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 438,
-   "nowa": 449,
-   "roznica": 11,
-   "naglowek": 449
+   "sklep": "mediamarkt",
+   "stara": 586,
+   "nowa": 571,
+   "roznica": -15
   },
   {
-   "nazwa": "AOC 24G50F",
+   "nazwa": "AOC 24G4ZRE",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 382,
-   "nowa": 359,
-   "roznica": -23,
-   "naglowek": 359
+   "stara": 489,
+   "nowa": 525,
+   "roznica": 36,
+   "naglowek": 525
+  },
+  {
+   "nazwa": "AOC 24P4CV",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 988,
+   "nowa": 989,
+   "roznica": 1,
+   "naglowek": 989
+  },
+  {
+   "nazwa": "AOC 24P4U",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 601,
+   "nowa": 602,
+   "roznica": 1,
+   "naglowek": 602
+  },
+  {
+   "nazwa": "AOC 25G3ZM/BK",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 645,
+   "nowa": 779,
+   "roznica": 134,
+   "naglowek": 779
+  },
+  {
+   "nazwa": "AOC 25G4SRE",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 712,
+   "nowa": 659,
+   "roznica": -53,
+   "naglowek": 659
   },
   {
    "nazwa": "AOC 27E4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 696,
-   "nowa": 698,
+   "stara": 698,
+   "nowa": 700,
    "roznica": 2,
-   "naglowek": 698
+   "naglowek": 700
   },
   {
    "nazwa": "AOC 27E4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 701,
-   "nowa": 703,
-   "roznica": 2,
-   "naglowek": 703
+   "stara": 703,
+   "nowa": 695,
+   "roznica": -8,
+   "naglowek": 695
   },
   {
    "nazwa": "AOC 27G42E",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 540,
-   "nowa": 541,
-   "roznica": 1,
-   "naglowek": 541
+   "stara": 541,
+   "nowa": 539,
+   "roznica": -2,
+   "naglowek": 539
   },
   {
    "nazwa": "AOC 27G4X",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 733,
-   "nowa": 735,
-   "roznica": 2,
-   "naglowek": 735
+   "stara": 735,
+   "nowa": 732,
+   "roznica": -3,
+   "naglowek": 732
   },
   {
    "nazwa": "AOC 27G4ZR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 641,
-   "nowa": 628,
-   "roznica": -13,
-   "naglowek": 628
+   "stara": 628,
+   "nowa": 634,
+   "roznica": 6,
+   "naglowek": 634
   },
   {
    "nazwa": "AOC C27G42FE",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 515,
-   "nowa": 516,
+   "stara": 516,
+   "nowa": 517,
    "roznica": 1,
-   "naglowek": 516
+   "naglowek": 517
   },
   {
    "nazwa": "AOC CQ32G4VE",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 886,
-   "nowa": 747,
-   "roznica": -139,
-   "naglowek": 747
-  },
-  {
-   "nazwa": "AOC Q24B36X",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 519,
-   "nowa": 543,
-   "roznica": 24,
-   "naglowek": 543
+   "stara": 747,
+   "nowa": 811,
+   "roznica": 64,
+   "naglowek": 811
   },
   {
    "nazwa": "AOC Q25G4SR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 960,
-   "nowa": 959,
-   "roznica": -1,
-   "naglowek": 959
+   "stara": 959,
+   "nowa": 960,
+   "roznica": 1,
+   "naglowek": 960
   },
   {
-   "nazwa": "AOC Q27E4CV",
+   "nazwa": "AOC Q27E4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1030,
-   "nowa": 1032,
-   "roznica": 2,
-   "naglowek": 1032
+   "stara": 699,
+   "nowa": 741,
+   "roznica": 42,
+   "naglowek": 741
+  },
+  {
+   "nazwa": "AOC Q27G42XE",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 579,
+   "nowa": 559,
+   "roznica": -20,
+   "naglowek": 559
   },
   {
    "nazwa": "AOC Q27P4CV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1176,
-   "nowa": 1177,
-   "roznica": 1,
-   "naglowek": 1177
+   "stara": 1177,
+   "nowa": 1179,
+   "roznica": 2,
+   "naglowek": 1179
   },
   {
    "nazwa": "AOC Q27P4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 789,
-   "nowa": 788,
-   "roznica": -1,
-   "naglowek": 788
+   "stara": 788,
+   "nowa": 789,
+   "roznica": 1,
+   "naglowek": 789
   },
   {
    "nazwa": "AOC Q32E4U",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1115,
-   "nowa": 1117,
-   "roznica": 2,
-   "naglowek": 1117
+   "stara": 1117,
+   "nowa": 1105,
+   "roznica": -12,
+   "naglowek": 1105
   },
   {
    "nazwa": "AOC U27G4R",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1460,
-   "nowa": 1465,
-   "roznica": 5,
-   "naglowek": 1465
+   "stara": 1465,
+   "nowa": 1459,
+   "roznica": -6,
+   "naglowek": 1459
   },
   {
    "nazwa": "AOC U27G4XM",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1881,
-   "nowa": 1799,
-   "roznica": -82,
-   "naglowek": 1799
+   "stara": 1799,
+   "nowa": 1758,
+   "roznica": -41,
+   "naglowek": 1758
   },
   {
    "nazwa": "Arozzi Nova 24 AZ-NO-24T1K200-BK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 816,
-   "nowa": 818,
-   "roznica": 2
+   "stara": 818,
+   "nowa": 815,
+   "roznica": -3
   },
   {
    "nazwa": "Arozzi Nova 27 AZ-NO-27T2K180-BK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1150,
-   "nowa": 1152,
-   "roznica": 2
+   "stara": 1152,
+   "nowa": 1148,
+   "roznica": -4
   },
   {
    "nazwa": "Arozzi Nova 32 AZ-NO-32T2K180-BK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1388,
-   "nowa": 1390,
-   "roznica": 2,
-   "naglowek": 1390
+   "stara": 1390,
+   "nowa": 1385,
+   "roznica": -5,
+   "naglowek": 1385
   },
   {
-   "nazwa": "ASRock PG27FFS2E",
+   "nazwa": "ASRock Challenger CL27FFB",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 733,
-   "nowa": 711,
-   "roznica": -22,
-   "naglowek": 711
+   "stara": 385,
+   "nowa": 395,
+   "roznica": 10,
+   "naglowek": 395
+  },
+  {
+   "nazwa": "ASRock PG27FFS1A",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 614,
+   "nowa": 638,
+   "roznica": 24,
+   "naglowek": 638
+  },
+  {
+   "nazwa": "ASRock PG32QFT",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1180,
+   "nowa": 1184,
+   "roznica": 4,
+   "naglowek": 1184
   },
   {
    "nazwa": "ASRock Phantom Gaming PG27F15RS1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 884,
-   "nowa": 886,
-   "roznica": 2,
-   "naglowek": 886
+   "stara": 886,
+   "nowa": 887,
+   "roznica": 1,
+   "naglowek": 887
   },
   {
    "nazwa": "ASRock Phantom Gaming PG27QFT1B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 744,
-   "nowa": 745,
-   "roznica": 1,
-   "naglowek": 745
-  },
-  {
-   "nazwa": "ASRock Phantom Gaming PG27QFT2A",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 836,
-   "nowa": 826,
-   "roznica": -10,
-   "naglowek": 826
+   "stara": 745,
+   "nowa": 742,
+   "roznica": -3,
+   "naglowek": 742
   },
   {
    "nazwa": "ASUS BE249CGN",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 964,
-   "nowa": 966,
-   "roznica": 2,
-   "naglowek": 966
-  },
-  {
-   "nazwa": "ASUS BE27AQG",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1084,
-   "nowa": 1203,
-   "roznica": 119,
-   "naglowek": 1203
+   "stara": 966,
+   "nowa": 958,
+   "roznica": -8,
+   "naglowek": 958
   },
   {
    "nazwa": "ASUS Business BE249QG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 753,
-   "nowa": 755,
-   "roznica": 2,
-   "naglowek": 755
+   "stara": 755,
+   "nowa": 753,
+   "roznica": -2,
+   "naglowek": 753
+  },
+  {
+   "nazwa": "ASUS Business BE27ACGN",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1200,
+   "nowa": 1213,
+   "roznica": 13,
+   "naglowek": 1213
+  },
+  {
+   "nazwa": "ASUS Business VB249QG",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 565,
+   "nowa": 564,
+   "roznica": -1,
+   "naglowek": 564
   },
   {
    "nazwa": "ASUS Eye Care Gaming VY249HGR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 636,
-   "nowa": 638,
-   "roznica": 2,
-   "naglowek": 638
+   "stara": 638,
+   "nowa": 635,
+   "roznica": -3,
+   "naglowek": 635
   },
   {
-   "nazwa": "ASUS ProArt PA249CGV",
+   "nazwa": "ASUS Eye Care Gaming VY279HGR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 986,
-   "nowa": 879,
-   "roznica": -107,
-   "naglowek": 879
+   "stara": 655,
+   "nowa": 528,
+   "roznica": -127,
+   "naglowek": 528
+  },
+  {
+   "nazwa": "ASUS ProArt PA278CGRV",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1199,
+   "nowa": 1489,
+   "roznica": 290,
+   "naglowek": 1489
   },
   {
    "nazwa": "ASUS ProArt PA278CGV",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1725,
-   "nowa": 1728,
-   "roznica": 3,
-   "naglowek": 1728
+   "stara": 1728,
+   "nowa": 1595,
+   "roznica": -133,
+   "naglowek": 1595
   },
   {
    "nazwa": "ASUS ROG Strix XG259QNS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 2014,
-   "nowa": 1970,
-   "roznica": -44,
-   "naglowek": 1970
-  },
-  {
-   "nazwa": "ASUS ROG Strix XG27ACS-W Gen2",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1277,
-   "nowa": 1156,
-   "roznica": -121,
-   "naglowek": 1156
+   "stara": 1970,
+   "nowa": 1972,
+   "roznica": 2,
+   "naglowek": 1972
   },
   {
    "nazwa": "ASUS ROG Strix XG27ACSR",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1395,
-   "nowa": 1417,
-   "roznica": 22,
-   "naglowek": 1417
+   "stara": 1417,
+   "nowa": 1509,
+   "roznica": 92,
+   "naglowek": 1509
   },
   {
    "nazwa": "ASUS ROG Strix XG27UCG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1703,
-   "nowa": 1706,
-   "roznica": 3,
-   "naglowek": 1706
+   "stara": 1706,
+   "nowa": 1699,
+   "roznica": -7,
+   "naglowek": 1699
   },
   {
    "nazwa": "ASUS ROG Strix XG27WCS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1089,
-   "nowa": 853,
-   "roznica": -236,
-   "naglowek": 853
+   "stara": 853,
+   "nowa": 931,
+   "roznica": 78,
+   "naglowek": 931
+  },
+  {
+   "nazwa": "ASUS ROG Strix XG32WCMS",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 2009,
+   "nowa": 2207,
+   "roznica": 198,
+   "naglowek": 2207
   },
   {
    "nazwa": "ASUS ROG Strix XG32WCS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1371,
-   "nowa": 1505,
-   "roznica": 134,
-   "naglowek": 1505
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG249QE5A",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 487,
-   "nowa": 489,
-   "roznica": 2,
-   "naglowek": 489
+   "stara": 1505,
+   "nowa": 1623,
+   "roznica": 118,
+   "naglowek": 1623
   },
   {
    "nazwa": "ASUS TUF Gaming VG249QM5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 694,
-   "nowa": 579,
-   "roznica": -115,
-   "naglowek": 579
+   "stara": 579,
+   "nowa": 752,
+   "roznica": 173,
+   "naglowek": 752
   },
   {
    "nazwa": "ASUS TUF Gaming VG259QM5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 619,
-   "nowa": 680,
-   "roznica": 61,
-   "naglowek": 680
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG259QMR5A",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 669,
-   "nowa": 680,
-   "roznica": 11
+   "stara": 680,
+   "nowa": 626,
+   "roznica": -54,
+   "naglowek": 626
   },
   {
    "nazwa": "ASUS TUF Gaming VG279Q5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 782,
-   "nowa": 717,
-   "roznica": -65,
-   "naglowek": 717
+   "stara": 717,
+   "nowa": 714,
+   "roznica": -3,
+   "naglowek": 714
   },
   {
    "nazwa": "ASUS TUF Gaming VG279QE5A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 677,
-   "nowa": 676,
-   "roznica": -1,
-   "naglowek": 676
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQ5A",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 749,
-   "nowa": 699,
-   "roznica": -50,
-   "naglowek": 699
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQ5F",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 799,
-   "nowa": 729,
-   "roznica": -70,
-   "naglowek": 729
+   "stara": 676,
+   "nowa": 677,
+   "roznica": 1,
+   "naglowek": 677
   },
   {
    "nazwa": "ASUS TUF Gaming VG27AQA1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 942,
-   "nowa": 943,
-   "roznica": 1,
-   "naglowek": 943
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQL3A",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1533,
-   "nowa": 1534,
-   "roznica": 1,
-   "naglowek": 1534
+   "stara": 943,
+   "nowa": 940,
+   "roznica": -3,
+   "naglowek": 940
   },
   {
    "nazwa": "ASUS TUF Gaming VG27UQ1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1779,
-   "nowa": 1782,
-   "roznica": 3,
-   "naglowek": 1782
+   "stara": 1782,
+   "nowa": 1731,
+   "roznica": -51,
+   "naglowek": 1731
   },
   {
-   "nazwa": "ASUS TUF Gaming VG27VQ3B",
+   "nazwa": "ASUS TUF Gaming VG27WQ3B",
    "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 639,
-   "nowa": 699,
-   "roznica": 60,
-   "naglowek": 699
+   "sklep": "morele",
+   "stara": 735,
+   "nowa": 734,
+   "roznica": -1,
+   "naglowek": 734
   },
   {
    "nazwa": "ASUS TUF Gaming VG32AQA1A",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1192,
-   "nowa": 1183,
-   "roznica": -9,
-   "naglowek": 1183
+   "stara": 1183,
+   "nowa": 1180,
+   "roznica": -3,
+   "naglowek": 1180
   },
   {
    "nazwa": "ASUS TUF Gaming VG32WQ3B",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 925,
-   "nowa": 927,
-   "roznica": 2,
-   "naglowek": 927
+   "stara": 927,
+   "nowa": 925,
+   "roznica": -2,
+   "naglowek": 925
   },
   {
    "nazwa": "ASUS VA249HG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 672,
-   "nowa": 555,
-   "roznica": -117,
-   "naglowek": 555
-  },
-  {
-   "nazwa": "ASUS VA249QG",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 612,
-   "nowa": 519,
+   "stara": 555,
+   "nowa": 462,
    "roznica": -93,
-   "naglowek": 519
+   "naglowek": 462
   },
   {
    "nazwa": "ASUS VA249QGS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 631,
-   "nowa": 633,
-   "roznica": 2,
-   "naglowek": 633
+   "stara": 633,
+   "nowa": 631,
+   "roznica": -2,
+   "naglowek": 631
   },
   {
    "nazwa": "ASUS VA24DQFS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 586,
-   "nowa": 584,
-   "roznica": -2,
-   "naglowek": 584
+   "stara": 584,
+   "nowa": 583,
+   "roznica": -1,
+   "naglowek": 583
   },
   {
-   "nazwa": "ASUS VA259HGA",
+   "nazwa": "ASUS VA279QG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 506,
-   "nowa": 487,
-   "roznica": -19,
-   "naglowek": 487
+   "stara": 653,
+   "nowa": 652,
+   "roznica": -1,
+   "naglowek": 652
   },
   {
    "nazwa": "ASUS VA279QGS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 872,
-   "nowa": 874,
-   "roznica": 2
-  },
-  {
-   "nazwa": "ASUS VA279QGSE",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 743,
-   "nowa": 742,
-   "roznica": -1,
-   "naglowek": 742
+   "stara": 874,
+   "nowa": 872,
+   "roznica": -2
   },
   {
    "nazwa": "ASUS VA27DQFS",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 815,
-   "nowa": 817,
-   "roznica": 2,
-   "naglowek": 817
+   "stara": 817,
+   "nowa": 922,
+   "roznica": 105,
+   "naglowek": 922
   },
   {
    "nazwa": "ASUS VU249CFE-G",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 774,
-   "nowa": 775,
-   "roznica": 1,
-   "naglowek": 775
+   "stara": 775,
+   "nowa": 774,
+   "roznica": -1,
+   "naglowek": 774
   },
   {
-   "nazwa": "ASUS VU279CFE-B",
+   "nazwa": "ASUS VU249HFI-W",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 960,
-   "nowa": 973,
-   "roznica": 13
+   "stara": 648,
+   "nowa": 645,
+   "roznica": -3,
+   "naglowek": 645
   },
   {
    "nazwa": "ASUS VY249HF-W",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 554,
-   "nowa": 555,
-   "roznica": 1,
-   "naglowek": 555
+   "stara": 555,
+   "nowa": 553,
+   "roznica": -2,
+   "naglowek": 553
   },
   {
    "nazwa": "ASUS VZ279HG",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 681,
-   "nowa": 683,
-   "roznica": 2,
-   "naglowek": 683
+   "stara": 683,
+   "nowa": 680,
+   "roznica": -3,
+   "naglowek": 680
   },
   {
    "nazwa": "BenQ BL2490C",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 478,
-   "nowa": 475,
-   "roznica": -3,
-   "naglowek": 475
+   "stara": 475,
+   "nowa": 477,
+   "roznica": 2,
+   "naglowek": 477
   },
   {
    "nazwa": "BenQ BL2790",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 534,
-   "nowa": 527,
-   "roznica": -7
+   "stara": 527,
+   "nowa": 533,
+   "roznica": 6
   },
   {
    "nazwa": "BenQ BL2790TC",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 800,
-   "nowa": 803,
-   "roznica": 3,
-   "naglowek": 803
+   "stara": 803,
+   "nowa": 798,
+   "roznica": -5,
+   "naglowek": 798
   },
   {
    "nazwa": "BenQ BL2791P",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 537,
-   "nowa": 536,
-   "roznica": -1,
-   "naglowek": 536
+   "stara": 536,
+   "nowa": 554,
+   "roznica": 18,
+   "naglowek": 554
   },
   {
    "nazwa": "BenQ EW270Q",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 878,
-   "nowa": 880,
-   "roznica": 2,
-   "naglowek": 880
-  },
-  {
-   "nazwa": "BenQ GW2486TC",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 775,
-   "nowa": 776,
-   "roznica": 1,
-   "naglowek": 776
+   "stara": 880,
+   "nowa": 878,
+   "roznica": -2,
+   "naglowek": 878
   },
   {
    "nazwa": "BenQ GW2490T",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 667,
-   "nowa": 668,
-   "roznica": 1,
-   "naglowek": 668
+   "stara": 668,
+   "nowa": 677,
+   "roznica": 9,
+   "naglowek": 677
   },
   {
    "nazwa": "BenQ GW2490TC",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 700,
-   "nowa": 701,
-   "roznica": 1,
-   "naglowek": 701
+   "stara": 701,
+   "nowa": 699,
+   "roznica": -2,
+   "naglowek": 699
   },
   {
-   "nazwa": "BenQ GW2491P",
+   "nazwa": "BenQ GW2786TC",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 383,
-   "nowa": 369,
-   "roznica": -14,
-   "naglowek": 369
+   "stara": 899,
+   "nowa": 897,
+   "roznica": -2,
+   "naglowek": 897
   },
   {
    "nazwa": "BenQ GW2790P",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 499,
-   "nowa": 501,
-   "roznica": 2,
-   "naglowek": 501
+   "stara": 501,
+   "nowa": 500,
+   "roznica": -1,
+   "naglowek": 500
   },
   {
-   "nazwa": "BenQ GW2790TC",
+   "nazwa": "iiyama G-Master GB3290QSU-B1 Gold Phoenix",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 640,
-   "nowa": 621,
-   "roznica": -19,
-   "naglowek": 621
+   "sklep": "mediamarkt",
+   "stara": 1382,
+   "nowa": 1399,
+   "roznica": 17,
+   "naglowek": 1399
   },
   {
    "nazwa": "Acer ED320QW0bmiipx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 774,
-   "nowa": 974,
-   "roznica": 200
+   "stara": 974,
+   "nowa": 1040,
+   "roznica": 66
   },
   {
    "nazwa": "iiyama G-Master G2771HS-B1 Red Eagle",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 559,
-   "nowa": 549,
-   "roznica": -10
+   "stara": 549,
+   "nowa": 559,
+   "roznica": 10
   },
   {
-   "nazwa": "iiyama G-Master G2771HSU-B1 Red Eagle",
+   "nazwa": "iiyama G-Master GB2771HSU-B1 Red Eagle",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 599,
-   "nowa": 589,
-   "roznica": -10,
-   "naglowek": 589
+   "stara": 676,
+   "nowa": 669,
+   "roznica": -7,
+   "naglowek": 669
+  },
+  {
+   "nazwa": "iiyama G-Master GB3295QSU-B1 Gold Phoenix",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 1216,
+   "nowa": 1199,
+   "roznica": -17,
+   "naglowek": 1199
+  },
+  {
+   "nazwa": "AOC B3246X",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 403,
+   "nowa": 410,
+   "roznica": 7,
+   "naglowek": 410
   },
   {
    "nazwa": "Samsung LS27FG502SUXEN",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1536,
-   "nowa": 1526,
-   "roznica": -10,
-   "naglowek": 1526
+   "stara": 1526,
+   "nowa": 1525,
+   "roznica": -1,
+   "naglowek": 1525
+  },
+  {
+   "nazwa": "Samsung Odyssey G3 LS27HG302EUXEN",
+   "rodzaj": "monitor",
+   "sklep": "mediamarkt",
+   "stara": 470,
+   "nowa": 440,
+   "roznica": -30,
+   "naglowek": 440
   },
   {
    "nazwa": "AOC G4CQ32VE",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1028,
-   "nowa": 808,
-   "roznica": -220,
-   "naglowek": 808
-  },
-  {
-   "nazwa": "AOC Monitor AOC LED 27 27B3HA2",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 635,
-   "nowa": 485,
-   "roznica": -150,
-   "naglowek": 485
+   "stara": 808,
+   "nowa": 825,
+   "roznica": 17,
+   "naglowek": 825
   },
   {
    "nazwa": "Philips 1000 series24E1N1100A/00",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 351,
-   "nowa": 370,
-   "roznica": 19,
-   "naglowek": 370
+   "stara": 370,
+   "nowa": 351,
+   "roznica": -19,
+   "naglowek": 351
   },
   {
-   "nazwa": "Amzfast AMZG27C1Q Pro",
+   "nazwa": "iiyama G-Master GB2591HSU-B1 Gold Phoenix",
    "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1219,
-   "nowa": 1469,
-   "roznica": 250,
-   "naglowek": 1469
+   "sklep": "mediamarkt",
+   "stara": 783,
+   "nowa": 739,
+   "roznica": -44,
+   "naglowek": 739
   },
   {
    "nazwa": "iiyama G-Master GB2771UHSU-B1 Red Eagle",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1247,
-   "nowa": 1263,
-   "roznica": 16,
-   "naglowek": 1263
+   "stara": 1263,
+   "nowa": 1199,
+   "roznica": -64,
+   "naglowek": 1199
   },
   {
-   "nazwa": "iiyama G-Master GB3261UHSCP-B1 RedEagle",
+   "nazwa": "AOC G4252E",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1508,
-   "nowa": 1399,
-   "roznica": -109,
-   "naglowek": 1399
+   "stara": 501,
+   "nowa": 499,
+   "roznica": -2,
+   "naglowek": 499
+  },
+  {
+   "nazwa": "Acer XB323QKV4bmiiprx",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 2322,
+   "nowa": 2339,
+   "roznica": 17,
+   "naglowek": 2339
   },
   {
    "nazwa": "MSI MAG 321CQF E18",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1340,
-   "nowa": 1350,
-   "roznica": 10,
-   "naglowek": 1350
+   "stara": 1350,
+   "nowa": 1356,
+   "roznica": 6,
+   "naglowek": 1356
   },
   {
    "nazwa": "ASUS BE249QFK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 937,
-   "nowa": 939,
-   "roznica": 2,
-   "naglowek": 939
+   "stara": 939,
+   "nowa": 1049,
+   "roznica": 110,
+   "naglowek": 1049
   },
   {
    "nazwa": "AG Neovo ME-2701 ME2710B1E0000",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1895,
-   "nowa": 1894,
-   "roznica": -1,
-   "naglowek": 1894
+   "stara": 1894,
+   "nowa": 1898,
+   "roznica": 4,
+   "naglowek": 1898
   },
   {
    "nazwa": "Acer Vero CB243Y Ebemipruzxv",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 789,
-   "nowa": 787,
-   "roznica": -2,
-   "naglowek": 787
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG27AQMEL5F",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 1249,
-   "nowa": 1248,
-   "roznica": -1,
-   "naglowek": 1248
+   "stara": 787,
+   "nowa": 789,
+   "roznica": 2,
+   "naglowek": 789
   },
   {
    "nazwa": "LG UltraGear 27GS75Q-B",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1278,
-   "nowa": 1284,
-   "roznica": 6,
-   "naglowek": 1284
+   "stara": 1284,
+   "nowa": 1274,
+   "roznica": -10,
+   "naglowek": 1274
   },
   {
    "nazwa": "ASUS BE279QFK",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 1478,
-   "nowa": 1482,
-   "roznica": 4,
-   "naglowek": 1482
+   "stara": 1482,
+   "nowa": 1476,
+   "roznica": -6,
+   "naglowek": 1476
   },
   {
    "nazwa": "ASUS 90LM0CS0-B01371",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1716,
-   "nowa": 1721,
-   "roznica": 5,
-   "naglowek": 1721
+   "stara": 1721,
+   "nowa": 1716,
+   "roznica": -5,
+   "naglowek": 1716
   },
   {
    "nazwa": "MSI MAG 272F X24",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 620,
-   "nowa": 673,
-   "roznica": 53,
-   "naglowek": 673
+   "stara": 673,
+   "nowa": 669,
+   "roznica": -4,
+   "naglowek": 669
   },
   {
    "nazwa": "ODYS XP32-X",
    "rodzaj": "monitor",
    "sklep": "mediamarkt",
-   "stara": 1317,
-   "nowa": 1311,
+   "stara": 1311,
+   "nowa": 1305,
    "roznica": -6,
-   "naglowek": 1311
-  },
-  {
-   "nazwa": "ASUS VA329QG3",
-   "rodzaj": "monitor",
-   "sklep": "morele",
-   "stara": 836,
-   "nowa": 838,
-   "roznica": 2,
-   "naglowek": 838
-  },
-  {
-   "nazwa": "Samsung OdysseyG60F",
-   "rodzaj": "monitor",
-   "sklep": "mediamarkt",
-   "stara": 1190,
-   "nowa": 1209,
-   "roznica": 19,
-   "naglowek": 1209
+   "naglowek": 1305
   },
   {
    "nazwa": "Acer B247YGbmiqprx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 577,
-   "nowa": 578,
-   "roznica": 1,
-   "naglowek": 578
+   "stara": 578,
+   "nowa": 573,
+   "roznica": -5,
+   "naglowek": 573
   },
   {
    "nazwa": "Acer B247YGwmiprzx",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 708,
-   "nowa": 710,
-   "roznica": 2,
-   "naglowek": 710
+   "stara": 710,
+   "nowa": 707,
+   "roznica": -3,
+   "naglowek": 707
+  },
+  {
+   "nazwa": "Acer SA242YH1",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 465,
+   "nowa": 443,
+   "roznica": -22,
+   "naglowek": 443
   },
   {
    "nazwa": "ASUS TUF Gaming VG249QM5F",
    "rodzaj": "monitor",
    "sklep": "morele",
-   "stara": 780,
-   "nowa": 785,
-   "roznica": 5,
-   "naglowek": 785
+   "stara": 785,
+   "nowa": 802,
+   "roznica": 17,
+   "naglowek": 802
+  },
+  {
+   "nazwa": "Arozzi Nova 25 AZ-NO-25T1K400-WT",
+   "rodzaj": "monitor",
+   "sklep": "morele",
+   "stara": 1391,
+   "nowa": 1385,
+   "roznica": -6,
+   "naglowek": 1385
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6099,
+   "nowa": 6299,
+   "roznica": 200,
+   "naglowek": 6838
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7298,
+   "nowa": 7498,
+   "roznica": 200,
+   "naglowek": 8037
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 750W, Signum M30",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6049,
+   "nowa": 6249,
+   "roznica": 200,
+   "naglowek": 6788
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 750W, Signum M30 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7248,
+   "nowa": 7448,
+   "roznica": 200,
+   "naglowek": 7987
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6549,
+   "nowa": 6749,
+   "roznica": 200,
+   "naglowek": 7288
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7748,
+   "nowa": 7948,
+   "roznica": 200,
+   "naglowek": 8487
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6129,
+   "nowa": 6329,
+   "roznica": 200,
+   "naglowek": 6868
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7328,
+   "nowa": 7528,
+   "roznica": 200,
+   "naglowek": 8067
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6249,
+   "nowa": 6449,
+   "roznica": 200,
+   "naglowek": 6988
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7448,
+   "nowa": 7648,
+   "roznica": 200,
+   "naglowek": 8187
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6289,
+   "nowa": 6489,
+   "roznica": 200,
+   "naglowek": 7028
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7488,
+   "nowa": 7688,
+   "roznica": 200,
+   "naglowek": 8227
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 TI 8GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6429,
+   "nowa": 6629,
+   "roznica": 200,
+   "naglowek": 7168
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 TI 8GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7628,
+   "nowa": 7828,
+   "roznica": 200,
+   "naglowek": 8367
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 Ti 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6429,
+   "nowa": 6629,
+   "roznica": 200,
+   "naglowek": 7168
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 Ti 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7628,
+   "nowa": 7828,
+   "roznica": 200,
+   "naglowek": 8367
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6649,
+   "nowa": 6849,
+   "roznica": 200,
+   "naglowek": 7388
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7848,
+   "nowa": 8048,
+   "roznica": 200,
+   "naglowek": 8587
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Pano 130R ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6529,
+   "nowa": 6729,
+   "roznica": 200,
+   "naglowek": 7268
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Pano 130R ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7728,
+   "nowa": 7928,
+   "roznica": 200,
+   "naglowek": 8467
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Pano 130R ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6709,
+   "nowa": 6909,
+   "roznica": 200,
+   "naglowek": 7448
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Pano 130R ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7908,
+   "nowa": 8108,
+   "roznica": 200,
+   "naglowek": 8647
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RTX 5060 TI 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6699,
+   "nowa": 6899,
+   "roznica": 200,
+   "naglowek": 7438
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RTX 5060 TI 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7898,
+   "nowa": 8098,
+   "roznica": 200,
+   "naglowek": 8637
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6719,
+   "nowa": 6919,
+   "roznica": 200,
+   "naglowek": 7458
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7918,
+   "nowa": 8118,
+   "roznica": 200,
+   "naglowek": 8657
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 7600 8GB, 32GB DDR5, 500GB SSD, 600W, Nadir (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6469,
+   "nowa": 6669,
+   "roznica": 200,
+   "naglowek": 7208
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 TI 8GB, 16GB DDR5, 1TB SSD, 750W, Stellar 8F ARGB Black",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6879,
+   "nowa": 7079,
+   "roznica": 200,
+   "naglowek": 7618
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 TI 8GB, 16GB DDR5, 1TB SSD, 750W, Stellar 8F ARGB Black (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8078,
+   "nowa": 8278,
+   "roznica": 200,
+   "naglowek": 8817
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6949,
+   "nowa": 7149,
+   "roznica": 200,
+   "naglowek": 7688
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8148,
+   "nowa": 8348,
+   "roznica": 200,
+   "naglowek": 8887
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7099,
+   "nowa": 7299,
+   "roznica": 200,
+   "naglowek": 7838
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7099,
+   "nowa": 7299,
+   "roznica": 200,
+   "naglowek": 7838
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, PANO 130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7049,
+   "nowa": 7249,
+   "roznica": 200,
+   "naglowek": 7788
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 650W, PANO 130R (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8248,
+   "nowa": 8448,
+   "roznica": 200,
+   "naglowek": 8987
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 32GB DDR5, 1000GB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7049,
+   "nowa": 7249,
+   "roznica": 200,
+   "naglowek": 7788
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RTX 5060 Ti 8GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7169,
+   "nowa": 7369,
+   "roznica": 200,
+   "naglowek": 7908
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RTX 5060 Ti 8GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8368,
+   "nowa": 8568,
+   "roznica": 200,
+   "naglowek": 9107
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7129,
+   "nowa": 7329,
+   "roznica": 200,
+   "naglowek": 7868
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 8GB, 32GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7199,
+   "nowa": 7399,
+   "roznica": 200,
+   "naglowek": 7938
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7059,
+   "nowa": 7259,
+   "roznica": 200,
+   "naglowek": 7798
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8258,
+   "nowa": 8458,
+   "roznica": 200,
+   "naglowek": 8997
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1000GB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7199,
+   "nowa": 7399,
+   "roznica": 200,
+   "naglowek": 7938
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7199,
+   "nowa": 7399,
+   "roznica": 200,
+   "naglowek": 7938
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, Ventum",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7199,
+   "nowa": 7399,
+   "roznica": 200,
+   "naglowek": 7938
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 1TB SSD, 650W, PANO 130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7299,
+   "nowa": 7499,
+   "roznica": 200,
+   "naglowek": 8038
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 1TB SSD, 650W, PANO 130R (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8498,
+   "nowa": 8698,
+   "roznica": 200,
+   "naglowek": 9237
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1000GB SSD, 650W, Signum 300 ARGB (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7369,
+   "nowa": 7569,
+   "roznica": 200,
+   "naglowek": 8108
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7349,
+   "nowa": 7549,
+   "roznica": 200,
+   "naglowek": 8088
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8548,
+   "nowa": 8748,
+   "roznica": 200,
+   "naglowek": 9287
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 850W, Hunter 3",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7479,
+   "nowa": 7679,
+   "roznica": 200,
+   "naglowek": 8218
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7519,
+   "nowa": 7719,
+   "roznica": 200,
+   "naglowek": 8258
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 32GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7799,
+   "nowa": 7999,
+   "roznica": 200,
+   "naglowek": 8538
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 32GB DDR5, 500GB SSD, 650W, Pano 130R ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7809,
+   "nowa": 8009,
+   "roznica": 200,
+   "naglowek": 8548
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 32GB DDR5, 1TB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7739,
+   "nowa": 7939,
+   "roznica": 200,
+   "naglowek": 8478
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 TI 8GB, 32GB DDR5, 1000GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7839,
+   "nowa": 8039,
+   "roznica": 200,
+   "naglowek": 8578
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9600X, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 750W, Breeze ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7759,
+   "nowa": 7959,
+   "roznica": 200,
+   "naglowek": 8498
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7999,
+   "nowa": 8199,
+   "roznica": 200,
+   "naglowek": 8738
+  },
+  {
+   "nazwa": "Zestaw Redragon | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 850W, GC 625 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8049,
+   "nowa": 8249,
+   "roznica": 200,
+   "naglowek": 8788
+  },
+  {
+   "nazwa": "Zestaw Redragon | Ryzen 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 850W, GC 623 Evo ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8049,
+   "nowa": 8249,
+   "roznica": 200,
+   "naglowek": 8788
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RTX 5060 Ti 8GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7169,
+   "nowa": 7369,
+   "roznica": 200,
+   "naglowek": 7908
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250KF Plus, RTX 5060 Ti 8GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (2) (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8368,
+   "nowa": 8568,
+   "roznica": 200,
+   "naglowek": 9107
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 850W, Hunter 3 RGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8199,
+   "nowa": 8399,
+   "roznica": 200,
+   "naglowek": 8938
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8499,
+   "nowa": 8699,
+   "roznica": 200,
+   "naglowek": 9238
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 1TB SSD, 32GB DDR5, 850W, Depcool CC560",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8449,
+   "nowa": 8649,
+   "roznica": 200,
+   "naglowek": 9188
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 TI 8GB, 32GB DDR5, 1TB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8699,
+   "nowa": 8899,
+   "roznica": 200,
+   "naglowek": 9438
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8699,
+   "nowa": 8899,
+   "roznica": 200,
+   "naglowek": 9438
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 10309,
+   "nowa": 10509,
+   "roznica": 200,
+   "naglowek": 11048
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 5829,
+   "nowa": 6029,
+   "roznica": 200,
+   "naglowek": 6568
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7028,
+   "nowa": 7228,
+   "roznica": 200,
+   "naglowek": 7767
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 5649,
+   "nowa": 5849,
+   "roznica": 200,
+   "naglowek": 6388
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6848,
+   "nowa": 7048,
+   "roznica": 200,
+   "naglowek": 7587
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 5999,
+   "nowa": 6199,
+   "roznica": 200,
+   "naglowek": 6738
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7198,
+   "nowa": 7398,
+   "roznica": 200,
+   "naglowek": 7937
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 270K Plus, RTX 5060 8GB, 2TB SSD, 32GB DDR5, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9029,
+   "nowa": 9229,
+   "roznica": 200,
+   "naglowek": 9768
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 650W, Exo ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6899,
+   "nowa": 7099,
+   "roznica": 200,
+   "naglowek": 7638
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 270K Plus, RTX 5060 8GB, 2TB SSD, 32GB DDR5, 850W, Night Hunter (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9429,
+   "nowa": 9629,
+   "roznica": 200,
+   "naglowek": 10168
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 650W, CH160 Plus",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6599,
+   "nowa": 6799,
+   "roznica": 200,
+   "naglowek": 7338
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7889,
+   "nowa": 8089,
+   "roznica": 200,
+   "naglowek": 8628
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RTX 5060 TI 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9088,
+   "nowa": 9288,
+   "roznica": 200,
+   "naglowek": 9827
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 7600 8GB, 32GB DDR5, 500GB SSD, 650W, Nadir",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6639,
+   "nowa": 6839,
+   "roznica": 200,
+   "naglowek": 7378
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7549,
+   "nowa": 7749,
+   "roznica": 200,
+   "naglowek": 8288
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7839,
+   "nowa": 8039,
+   "roznica": 200,
+   "naglowek": 8578
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 7600 8GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6679,
+   "nowa": 6879,
+   "roznica": 200,
+   "naglowek": 7418
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 9600X, RTX 5060 8GB, 32GB DDR5, 1000GB SSD, 650W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7499,
+   "nowa": 7699,
+   "roznica": 200,
+   "naglowek": 8238
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6959,
+   "nowa": 7159,
+   "roznica": 200,
+   "naglowek": 7698
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7209,
+   "nowa": 7409,
+   "roznica": 200,
+   "naglowek": 7409
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8309,
+   "nowa": 8509,
+   "roznica": 200,
+   "naglowek": 8509
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7429,
+   "nowa": 7629,
+   "roznica": 200,
+   "naglowek": 7629
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8529,
+   "nowa": 8729,
+   "roznica": 200,
+   "naglowek": 8729
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7629,
+   "nowa": 7829,
+   "roznica": 200,
+   "naglowek": 7829
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8729,
+   "nowa": 8929,
+   "roznica": 200,
+   "naglowek": 8929
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8019,
+   "nowa": 8219,
+   "roznica": 200,
+   "naglowek": 8219
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9119,
+   "nowa": 9319,
+   "roznica": 200,
+   "naglowek": 9319
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8519,
+   "nowa": 8719,
+   "roznica": 200,
+   "naglowek": 8719
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9619,
+   "nowa": 9819,
+   "roznica": 200,
+   "naglowek": 9819
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7329,
+   "nowa": 7529,
+   "roznica": 200,
+   "naglowek": 7529
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8429,
+   "nowa": 8629,
+   "roznica": 200,
+   "naglowek": 8629
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7529,
+   "nowa": 7729,
+   "roznica": 200,
+   "naglowek": 7729
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8629,
+   "nowa": 8829,
+   "roznica": 200,
+   "naglowek": 8829
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7729,
+   "nowa": 7929,
+   "roznica": 200,
+   "naglowek": 7929
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8829,
+   "nowa": 9029,
+   "roznica": 200,
+   "naglowek": 9029
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8119,
+   "nowa": 8319,
+   "roznica": 200,
+   "naglowek": 8319
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9219,
+   "nowa": 9419,
+   "roznica": 200,
+   "naglowek": 9419
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8619,
+   "nowa": 8819,
+   "roznica": 200,
+   "naglowek": 8819
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9719,
+   "nowa": 9919,
+   "roznica": 200,
+   "naglowek": 9919
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9479,
+   "nowa": 9679,
+   "roznica": 200,
+   "naglowek": 9679
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9979,
+   "nowa": 10179,
+   "roznica": 200,
+   "naglowek": 10179
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245Kf, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9249,
+   "nowa": 9449,
+   "roznica": 200,
+   "naglowek": 9449
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250Kf, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9299,
+   "nowa": 9499,
+   "roznica": 200,
+   "naglowek": 9499
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 270K Plus, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9849,
+   "nowa": 10049,
+   "roznica": 200,
+   "naglowek": 10049
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245Kf, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7949,
+   "nowa": 8149,
+   "roznica": 200,
+   "naglowek": 8149
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245Kf, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9049,
+   "nowa": 9249,
+   "roznica": 200,
+   "naglowek": 9249
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250Kf, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7989,
+   "nowa": 8189,
+   "roznica": 200,
+   "naglowek": 8189
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250Kf, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9089,
+   "nowa": 9289,
+   "roznica": 200,
+   "naglowek": 9289
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 270K Plus, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8249,
+   "nowa": 8449,
+   "roznica": 200,
+   "naglowek": 8449
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 7 270K Plus, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9349,
+   "nowa": 9549,
+   "roznica": 200,
+   "naglowek": 9549
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 10449,
+   "nowa": 10509,
+   "roznica": 60,
+   "naglowek": 10509
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 12579,
+   "nowa": 12639,
+   "roznica": 60,
+   "naglowek": 12639
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7569,
+   "nowa": 7589,
+   "roznica": 20,
+   "naglowek": 7589
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7129,
+   "nowa": 7159,
+   "roznica": 30,
+   "naglowek": 7159
   },
   {
    "nazwa": "Morele | Ryzen 5 8400F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 8769,
-   "nowa": 8779,
-   "roznica": 10,
-   "naglowek": 8779
+   "stara": 8779,
+   "nowa": 8809,
+   "roznica": 30,
+   "naglowek": 8809
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13089,
-   "nowa": 13109,
-   "roznica": 20,
-   "naglowek": 13109
+   "stara": 13109,
+   "nowa": 13199,
+   "roznica": 90,
+   "naglowek": 13199
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 7819,
-   "nowa": 7829,
-   "roznica": 10,
-   "naglowek": 7829
+   "stara": 7829,
+   "nowa": 7849,
+   "roznica": 20,
+   "naglowek": 7849
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7379,
+   "nowa": 7419,
+   "roznica": 40,
+   "naglowek": 7419
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9029,
+   "nowa": 9069,
+   "roznica": 40,
+   "naglowek": 9069
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 11509,
-   "nowa": 11529,
-   "roznica": 20,
-   "naglowek": 11529
+   "stara": 11529,
+   "nowa": 11629,
+   "roznica": 100,
+   "naglowek": 11629
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
+   "stara": 7299,
+   "nowa": 7339,
+   "roznica": 40,
+   "naglowek": 7339
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 8700F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7589,
+   "nowa": 7629,
+   "roznica": 40,
+   "naglowek": 7629
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
    "stara": 7319,
-   "nowa": 7299,
-   "roznica": -20,
-   "naglowek": 7299
+   "nowa": 7389,
+   "roznica": 70,
+   "naglowek": 7389
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 8959,
-   "nowa": 8969,
-   "roznica": 10,
-   "naglowek": 8969
+   "stara": 8969,
+   "nowa": 9039,
+   "roznica": 70,
+   "naglowek": 9039
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 10959,
-   "nowa": 10979,
-   "roznica": 20,
-   "naglowek": 10979
+   "stara": 10979,
+   "nowa": 11069,
+   "roznica": 90,
+   "naglowek": 11069
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 12849,
+   "nowa": 12959,
+   "roznica": 110,
+   "naglowek": 12959
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 10999,
+   "nowa": 11059,
+   "roznica": 60,
+   "naglowek": 11059
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 64GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13919,
-   "nowa": 13939,
-   "roznica": 20,
-   "naglowek": 13939
+   "stara": 13939,
+   "nowa": 14069,
+   "roznica": 130,
+   "naglowek": 14069
   },
   {
    "nazwa": "Morele | Ryzen 7 8700F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (2)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 9229,
-   "nowa": 9239,
-   "roznica": 10,
-   "naglowek": 9239
+   "stara": 9239,
+   "nowa": 9279,
+   "roznica": 40,
+   "naglowek": 9279
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 16GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 7759,
-   "nowa": 7769,
-   "roznica": 10,
-   "naglowek": 7769
+   "stara": 7769,
+   "nowa": 7819,
+   "roznica": 50,
+   "naglowek": 7819
   },
   {
    "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13639,
-   "nowa": 13659,
-   "roznica": 20,
-   "naglowek": 13659
+   "stara": 13659,
+   "nowa": 13749,
+   "roznica": 90,
+   "naglowek": 13749
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9800X3D, RTX 5070 12GB, 64GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 13399,
+   "nowa": 13509,
+   "roznica": 110,
+   "naglowek": 13509
   },
   {
    "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 64GB DDR5, 2TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 13369,
-   "nowa": 13389,
-   "roznica": 20,
-   "naglowek": 13389
+   "stara": 13389,
+   "nowa": 13519,
+   "roznica": 130,
+   "naglowek": 13519
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7549,
+   "nowa": 7749,
+   "roznica": 200,
+   "naglowek": 8288
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9429,
+   "nowa": 9629,
+   "roznica": 200,
+   "naglowek": 10168
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 850W, Hunter 3 (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7479,
+   "nowa": 7679,
+   "roznica": 200,
+   "naglowek": 8218
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 850W, V100 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7409,
+   "nowa": 7609,
+   "roznica": 200,
+   "naglowek": 8148
   },
   {
    "nazwa": "Morele | Core Ultra 7 265F, RTX 5060 8GB, 32GB DDR5, 1TB SSD",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 11633,
-   "nowa": 11657,
-   "roznica": 24,
-   "naglowek": 11657
+   "stara": 11657,
+   "nowa": 11614,
+   "roznica": -43,
+   "naglowek": 11614
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Signum 300 ARGB",
    "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8843,
-   "nowa": 8850,
-   "roznica": 7,
-   "naglowek": 8850
+   "sklep": "hardpc",
+   "stara": 9479,
+   "nowa": 9679,
+   "roznica": 200,
+   "naglowek": 10218
   },
   {
-   "nazwa": "Morele | Core Ultra 5 225F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (4)",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 850W, Hunter 3",
    "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 10230,
-   "nowa": 10241,
-   "roznica": 11,
-   "naglowek": 10241
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 10305,
-   "nowa": 10321,
-   "roznica": 16,
-   "naglowek": 10321
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 11282,
-   "nowa": 11295,
-   "roznica": 13,
-   "naglowek": 11295
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (9)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8499,
+   "sklep": "hardpc",
+   "stara": 8699,
    "nowa": 8899,
-   "roznica": 400,
-   "naglowek": 8899
+   "roznica": 200,
+   "naglowek": 9438
   },
   {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (4)",
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (4)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 9222,
-   "nowa": 9622,
-   "roznica": 400,
-   "naglowek": 9622
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (10)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8569,
-   "nowa": 8969,
-   "roznica": 400,
-   "naglowek": 8969
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (2)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 9349,
-   "nowa": 9049,
-   "roznica": -300,
-   "naglowek": 9049
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (11)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8299,
-   "nowa": 8699,
-   "roznica": 400,
-   "naglowek": 8699
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 10555,
-   "nowa": 10592,
-   "roznica": 37,
-   "naglowek": 10592
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7149,
-   "nowa": 7249,
+   "stara": 7770,
+   "nowa": 7870,
    "roznica": 100,
-   "naglowek": 7249
+   "naglowek": 7870
   },
   {
-   "nazwa": "Morele | Ryzen 7 7800X3D, RTX 5070 12GB, 16GB DDR5, 512GB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8399,
-   "nowa": 8449,
-   "roznica": 50,
-   "naglowek": 8449
-  },
-  {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6810,
-   "nowa": 6920,
-   "roznica": 110,
-   "naglowek": 6920
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6960,
-   "nowa": 7060,
-   "roznica": 100,
-   "naglowek": 7060
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6940,
-   "nowa": 7040,
-   "roznica": 100,
-   "naglowek": 7040
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9070 XT 16GB, 16GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 9199,
-   "nowa": 9149,
-   "roznica": -50,
-   "naglowek": 9149
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8249,
-   "nowa": 8349,
-   "roznica": 100,
-   "naglowek": 8349
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 8849,
-   "nowa": 8949,
-   "roznica": 100,
-   "naglowek": 8949
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7610,
-   "nowa": 7710,
-   "roznica": 100,
-   "naglowek": 7710
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6680,
-   "nowa": 6780,
-   "roznica": 100,
-   "naglowek": 6780
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7400,
-   "nowa": 7500,
-   "roznica": 100,
-   "naglowek": 7500
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7420,
-   "nowa": 7520,
-   "roznica": 100,
-   "naglowek": 7520
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6530,
-   "nowa": 6640,
-   "roznica": 110,
-   "naglowek": 6640
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7890,
-   "nowa": 8000,
-   "roznica": 110,
-   "naglowek": 8000
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6860,
-   "nowa": 6970,
-   "roznica": 110,
-   "naglowek": 6970
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6860,
-   "nowa": 6970,
-   "roznica": 110,
-   "naglowek": 6970
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7510,
-   "nowa": 7620,
-   "roznica": 110,
-   "naglowek": 7620
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (6)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7400,
-   "nowa": 7500,
-   "roznica": 100,
-   "naglowek": 7500
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7400,
-   "nowa": 7500,
-   "roznica": 100,
-   "naglowek": 7500
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (8)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7510,
-   "nowa": 7620,
-   "roznica": 110,
-   "naglowek": 7620
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6700,
-   "nowa": 6800,
-   "roznica": 100,
-   "naglowek": 6800
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6720,
-   "nowa": 6820,
-   "roznica": 100,
-   "naglowek": 6820
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7700,
-   "nowa": 7800,
-   "roznica": 100,
-   "naglowek": 7800
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9700X, RTX 5070 12GB, 32GB DDR5, 2TB SSD",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 11850,
-   "nowa": 11836,
-   "roznica": -14,
-   "naglowek": 11836
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6840,
-   "nowa": 6950,
-   "roznica": 110,
-   "naglowek": 6950
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (10)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7840,
-   "nowa": 7940,
-   "roznica": 100,
-   "naglowek": 7940
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (6)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7790,
-   "nowa": 7890,
-   "roznica": 100,
-   "naglowek": 7890
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 512GB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6950,
-   "nowa": 7050,
-   "roznica": 100,
-   "naglowek": 7050
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7620,
-   "nowa": 7720,
-   "roznica": 100,
-   "naglowek": 7720
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (7)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7480,
-   "nowa": 7580,
-   "roznica": 100,
-   "naglowek": 7580
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7650,
-   "nowa": 7750,
-   "roznica": 100,
-   "naglowek": 7750
-  },
-  {
-   "nazwa": "Morele | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7650,
-   "nowa": 7750,
-   "roznica": 100,
-   "naglowek": 7750
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (11)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7170,
-   "nowa": 7270,
-   "roznica": 100,
-   "naglowek": 7270
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (6)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7390,
-   "nowa": 7500,
-   "roznica": 110,
-   "naglowek": 7500
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 2TB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7930,
-   "nowa": 8030,
-   "roznica": 100,
-   "naglowek": 8030
-  },
-  {
-   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (7)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 9270,
-   "nowa": 9370,
-   "roznica": 100,
-   "naglowek": 9370
-  },
-  {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7700,
-   "nowa": 7800,
-   "roznica": 100,
-   "naglowek": 7800
-  },
-  {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (2)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6960,
-   "nowa": 7060,
-   "roznica": 100,
-   "naglowek": 7060
-  },
-  {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (2)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7510,
-   "nowa": 7620,
-   "roznica": 110,
-   "naglowek": 7620
-  },
-  {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (5)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6680,
-   "nowa": 6780,
-   "roznica": 100,
-   "naglowek": 6780
-  },
-  {
-   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (6)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6810,
-   "nowa": 6920,
-   "roznica": 110,
-   "naglowek": 6920
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6990,
-   "nowa": 7090,
-   "roznica": 100,
-   "naglowek": 7090
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 6990,
-   "nowa": 7090,
-   "roznica": 100,
-   "naglowek": 7090
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (4)",
-   "rodzaj": "pc",
-   "sklep": "morele",
-   "stara": 7640,
-   "nowa": 7740,
-   "roznica": 100,
-   "naglowek": 7740
-  },
-  {
-   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
    "rodzaj": "pc",
    "sklep": "morele",
    "stara": 7520,
@@ -6512,147 +7749,1627 @@
    "naglowek": 7630
   },
   {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7540,
+   "nowa": 7650,
+   "roznica": 110,
+   "naglowek": 7650
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (8)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8330,
+   "nowa": 8430,
+   "roznica": 100,
+   "naglowek": 8430
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7630,
+   "nowa": 7730,
+   "roznica": 100,
+   "naglowek": 7730
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (9)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8440,
+   "nowa": 8540,
+   "roznica": 100,
+   "naglowek": 8540
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7630,
+   "nowa": 7730,
+   "roznica": 100,
+   "naglowek": 7730
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8130,
+   "nowa": 8230,
+   "roznica": 100,
+   "naglowek": 8230
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7800X3D, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 11295,
+   "nowa": 11297,
+   "roznica": 2,
+   "naglowek": 11297
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB, 850W",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7789,
+   "nowa": 7989,
+   "roznica": 200,
+   "naglowek": 8528
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB, 850W (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8988,
+   "nowa": 9188,
+   "roznica": 200,
+   "naglowek": 9727
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6920,
+   "nowa": 7020,
+   "roznica": 100,
+   "naglowek": 7020
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (8)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7200,
+   "nowa": 7400,
+   "roznica": 200,
+   "naglowek": 7400
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7060,
+   "nowa": 7160,
+   "roznica": 100,
+   "naglowek": 7160
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7040,
+   "nowa": 7140,
+   "roznica": 100,
+   "naglowek": 7140
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6710,
+   "nowa": 6810,
+   "roznica": 100,
+   "naglowek": 6810
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6600,
+   "nowa": 6700,
+   "roznica": 100,
+   "naglowek": 6700
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6820,
+   "nowa": 6930,
+   "roznica": 110,
+   "naglowek": 6930
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (12)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7700,
+   "nowa": 7800,
+   "roznica": 100,
+   "naglowek": 7800
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8200,
+   "nowa": 8310,
+   "roznica": 110,
+   "naglowek": 8310
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8230,
+   "nowa": 8340,
+   "roznica": 110,
+   "naglowek": 8340
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7710,
+   "nowa": 7810,
+   "roznica": 100,
+   "naglowek": 7810
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7920,
+   "nowa": 8030,
+   "roznica": 110,
+   "naglowek": 8030
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7450,
+   "nowa": 7550,
+   "roznica": 100,
+   "naglowek": 7550
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7470,
+   "nowa": 7570,
+   "roznica": 100,
+   "naglowek": 7570
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7560,
+   "nowa": 7670,
+   "roznica": 110,
+   "naglowek": 7670
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7410,
+   "nowa": 7510,
+   "roznica": 100,
+   "naglowek": 7510
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7990,
+   "nowa": 8090,
+   "roznica": 100,
+   "naglowek": 8090
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7870,
+   "nowa": 7980,
+   "roznica": 110,
+   "naglowek": 7980
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7940,
+   "nowa": 8050,
+   "roznica": 110,
+   "naglowek": 8050
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7060,
+   "nowa": 7160,
+   "roznica": 100,
+   "naglowek": 7160
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8100,
+   "nowa": 8200,
+   "roznica": 100,
+   "naglowek": 8200
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 GRE 12GB, 32GB DDR5, 1TB SSD, 850W, Hunter 3",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 10999,
+   "nowa": 11199,
+   "roznica": 200,
+   "naglowek": 11738
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 850W, Hunter 3",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 6859,
+   "nowa": 7059,
+   "roznica": 200,
+   "naglowek": 7598
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 850W, Hunter 3 (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8058,
+   "nowa": 8258,
+   "roznica": 200,
+   "naglowek": 8797
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7710,
+   "nowa": 7810,
+   "roznica": 100,
+   "naglowek": 7810
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6780,
+   "nowa": 6880,
+   "roznica": 100,
+   "naglowek": 6880
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7840,
+   "nowa": 7940,
+   "roznica": 100,
+   "naglowek": 7940
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7410,
+   "nowa": 7510,
+   "roznica": 100,
+   "naglowek": 7510
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7290,
+   "nowa": 7390,
+   "roznica": 100,
+   "naglowek": 7390
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7500,
+   "nowa": 7610,
+   "roznica": 110,
+   "naglowek": 7610
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7520,
+   "nowa": 7630,
+   "roznica": 110,
+   "naglowek": 7630
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6640,
+   "nowa": 6740,
+   "roznica": 100,
+   "naglowek": 6740
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7010,
+   "nowa": 7110,
+   "roznica": 100,
+   "naglowek": 7110
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7030,
+   "nowa": 7130,
+   "roznica": 100,
+   "naglowek": 7130
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7160,
+   "nowa": 7270,
+   "roznica": 110,
+   "naglowek": 7270
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7470,
+   "nowa": 7570,
+   "roznica": 100,
+   "naglowek": 7570
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7930,
+   "nowa": 8040,
+   "roznica": 110,
+   "naglowek": 8040
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8160,
+   "nowa": 8260,
+   "roznica": 100,
+   "naglowek": 8260
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7330,
+   "nowa": 7430,
+   "roznica": 100,
+   "naglowek": 7430
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8000,
+   "nowa": 8100,
+   "roznica": 100,
+   "naglowek": 8100
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9700X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7740,
+   "nowa": 7840,
+   "roznica": 100,
+   "naglowek": 7840
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9070 16GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8130,
+   "nowa": 8390,
+   "roznica": 260,
+   "naglowek": 8390
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9070 16GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8150,
+   "nowa": 8410,
+   "roznica": 260,
+   "naglowek": 8410
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6900,
+   "nowa": 7090,
+   "roznica": 190,
+   "naglowek": 7090
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6920,
+   "nowa": 7110,
+   "roznica": 190,
+   "naglowek": 7110
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6970,
+   "nowa": 7070,
+   "roznica": 100,
+   "naglowek": 7070
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6970,
+   "nowa": 7070,
+   "roznica": 100,
+   "naglowek": 7070
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7620,
+   "nowa": 7720,
+   "roznica": 100,
+   "naglowek": 7720
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7500,
+   "nowa": 7610,
+   "roznica": 110,
+   "naglowek": 7610
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7500,
+   "nowa": 7610,
+   "roznica": 110,
+   "naglowek": 7610
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (8)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7620,
+   "nowa": 7720,
+   "roznica": 100,
+   "naglowek": 7720
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6800,
+   "nowa": 6910,
+   "roznica": 110,
+   "naglowek": 6910
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6820,
+   "nowa": 6930,
+   "roznica": 110,
+   "naglowek": 6930
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8000,
+   "nowa": 8100,
+   "roznica": 100,
+   "naglowek": 8100
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7470,
+   "nowa": 7670,
+   "roznica": 200,
+   "naglowek": 7670
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7490,
+   "nowa": 7690,
+   "roznica": 200,
+   "naglowek": 7690
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7890,
+   "nowa": 8090,
+   "roznica": 200,
+   "naglowek": 8090
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7890,
+   "nowa": 8090,
+   "roznica": 200,
+   "naglowek": 8090
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7060,
+   "nowa": 7260,
+   "roznica": 200,
+   "naglowek": 7260
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7800,
+   "nowa": 7900,
+   "roznica": 100,
+   "naglowek": 7900
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (2)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 7949,
+   "nowa": 8149,
+   "roznica": 200,
+   "naglowek": 8149
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB (2) (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9049,
+   "nowa": 9249,
+   "roznica": 200,
+   "naglowek": 9249
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7700,
+   "nowa": 7800,
+   "roznica": 100,
+   "naglowek": 7800
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7700,
+   "nowa": 7800,
+   "roznica": 100,
+   "naglowek": 7800
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7680,
+   "nowa": 7780,
+   "roznica": 100,
+   "naglowek": 7780
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7000,
+   "nowa": 7100,
+   "roznica": 100,
+   "naglowek": 7100
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8230,
+   "nowa": 8340,
+   "roznica": 110,
+   "naglowek": 8340
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8210,
+   "nowa": 8320,
+   "roznica": 110,
+   "naglowek": 8320
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8350,
+   "nowa": 8450,
+   "roznica": 100,
+   "naglowek": 8450
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7420,
+   "nowa": 7520,
+   "roznica": 100,
+   "naglowek": 7520
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7980,
+   "nowa": 8080,
+   "roznica": 100,
+   "naglowek": 8080
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7980,
+   "nowa": 8080,
+   "roznica": 100,
+   "naglowek": 8080
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7270,
+   "nowa": 7370,
+   "roznica": 100,
+   "naglowek": 7370
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6720,
+   "nowa": 6820,
+   "roznica": 100,
+   "naglowek": 6820
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6610,
+   "nowa": 6710,
+   "roznica": 100,
+   "naglowek": 6710
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6610,
+   "nowa": 6710,
+   "roznica": 100,
+   "naglowek": 6710
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7520,
+   "nowa": 7630,
+   "roznica": 110,
+   "naglowek": 7630
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7650,
+   "nowa": 7750,
+   "roznica": 100,
+   "naglowek": 7750
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6700,
+   "nowa": 6800,
+   "roznica": 100,
+   "naglowek": 6800
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6810,
+   "nowa": 6920,
+   "roznica": 110,
+   "naglowek": 6920
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7140,
+   "nowa": 7250,
+   "roznica": 110,
+   "naglowek": 7250
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8040,
+   "nowa": 8140,
+   "roznica": 100,
+   "naglowek": 8140
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8170,
+   "nowa": 8270,
+   "roznica": 100,
+   "naglowek": 8270
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7350,
+   "nowa": 7450,
+   "roznica": 100,
+   "naglowek": 7450
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7350,
+   "nowa": 7450,
+   "roznica": 100,
+   "naglowek": 7450
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7210,
+   "nowa": 7320,
+   "roznica": 110,
+   "naglowek": 7320
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6950,
+   "nowa": 7050,
+   "roznica": 100,
+   "naglowek": 7050
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (10)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7940,
+   "nowa": 8050,
+   "roznica": 110,
+   "naglowek": 8050
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7890,
+   "nowa": 8000,
+   "roznica": 110,
+   "naglowek": 8000
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7050,
+   "nowa": 7150,
+   "roznica": 100,
+   "naglowek": 7150
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7720,
+   "nowa": 7820,
+   "roznica": 100,
+   "naglowek": 7820
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7580,
+   "nowa": 7690,
+   "roznica": 110,
+   "naglowek": 7690
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7750,
+   "nowa": 7850,
+   "roznica": 100,
+   "naglowek": 7850
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 9700X, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7750,
+   "nowa": 7850,
+   "roznica": 100,
+   "naglowek": 7850
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (11)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7270,
+   "nowa": 7370,
+   "roznica": 100,
+   "naglowek": 7370
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7500,
+   "nowa": 7600,
+   "roznica": 100,
+   "naglowek": 7600
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 Ti 8GB, 32GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8030,
+   "nowa": 8140,
+   "roznica": 110,
+   "naglowek": 8140
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD (13)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8230,
+   "nowa": 8330,
+   "roznica": 100,
+   "naglowek": 8330
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 2TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 8760,
+   "nowa": 8870,
+   "roznica": 110,
+   "naglowek": 8870
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RTX 5070 12GB, 32GB DDR5, 1TB SSD (7)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9370,
+   "nowa": 9470,
+   "roznica": 100,
+   "naglowek": 9470
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9710,
+   "nowa": 10020,
+   "roznica": 310,
+   "naglowek": 10020
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9070 XT 16GB, 32GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9990,
+   "nowa": 10300,
+   "roznica": 310,
+   "naglowek": 10300
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 9490,
+   "nowa": 9750,
+   "roznica": 260,
+   "naglowek": 9750
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 7500F, RX 9070 XT 16GB, 32GB DDR5, 2TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 10240,
+   "nowa": 10550,
+   "roznica": 310,
+   "naglowek": 10550
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 8299,
+   "nowa": 8499,
+   "roznica": 200,
+   "naglowek": 9038
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB (custom: 32GB RAM)",
+   "rodzaj": "pc",
+   "sklep": "hardpc",
+   "stara": 9498,
+   "nowa": 9698,
+   "roznica": 200,
+   "naglowek": 10237
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 Ti 8GB, 32GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7800,
+   "nowa": 7900,
+   "roznica": 100,
+   "naglowek": 7900
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7010,
+   "nowa": 7200,
+   "roznica": 190,
+   "naglowek": 7200
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6900,
+   "nowa": 7090,
+   "roznica": 190,
+   "naglowek": 7090
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7060,
+   "nowa": 7160,
+   "roznica": 100,
+   "naglowek": 7160
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7620,
+   "nowa": 7720,
+   "roznica": 100,
+   "naglowek": 7720
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6780,
+   "nowa": 6880,
+   "roznica": 100,
+   "naglowek": 6880
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6920,
+   "nowa": 7020,
+   "roznica": 100,
+   "naglowek": 7020
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7190,
+   "nowa": 7390,
+   "roznica": 200,
+   "naglowek": 7390
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6500,
+   "nowa": 6700,
+   "roznica": 200,
+   "naglowek": 6700
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6880,
+   "nowa": 7080,
+   "roznica": 200,
+   "naglowek": 7080
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7040,
+   "nowa": 7230,
+   "roznica": 190,
+   "naglowek": 7230
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7090,
+   "nowa": 7190,
+   "roznica": 100,
+   "naglowek": 7190
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD (6)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7090,
+   "nowa": 7190,
+   "roznica": 100,
+   "naglowek": 7190
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7740,
+   "nowa": 7840,
+   "roznica": 100,
+   "naglowek": 7840
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 2TB SSD (5)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7630,
+   "nowa": 7730,
+   "roznica": 100,
+   "naglowek": 7730
+  },
+  {
    "nazwa": "Morele | Core Ultra 5 225F, RTX 5060 Ti 8GB, 16GB DDR5, 512GB SSD (2)",
    "rodzaj": "pc",
    "sklep": "morele",
-   "stara": 6830,
-   "nowa": 6940,
+   "stara": 6940,
+   "nowa": 7040,
+   "roznica": 100,
+   "naglowek": 7040
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (9)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7200,
+   "nowa": 7400,
+   "roznica": 200,
+   "naglowek": 7400
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 32GB DDR5, 512GB SSD (10)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7340,
+   "nowa": 7530,
+   "roznica": 190,
+   "naglowek": 7530
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 245KF, RTX 5050 8GB, 16GB DDR5, 1TB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6600,
+   "nowa": 6790,
+   "roznica": 190,
+   "naglowek": 6790
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7400,
+   "nowa": 7500,
+   "roznica": 100,
+   "naglowek": 7500
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7550,
+   "nowa": 7660,
    "roznica": 110,
-   "naglowek": 6940
+   "naglowek": 7660
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6850,
+   "nowa": 6960,
+   "roznica": 110,
+   "naglowek": 6960
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6740,
+   "nowa": 6840,
+   "roznica": 100,
+   "naglowek": 6840
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7390,
+   "nowa": 7490,
+   "roznica": 100,
+   "naglowek": 7490
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (4)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7280,
+   "nowa": 7380,
+   "roznica": 100,
+   "naglowek": 7380
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 512GB SSD",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 6570,
+   "nowa": 6670,
+   "roznica": 100,
+   "naglowek": 6670
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7850,
+   "nowa": 7960,
+   "roznica": 110,
+   "naglowek": 7960
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7850,
+   "nowa": 7960,
+   "roznica": 110,
+   "naglowek": 7960
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 512GB SSD (2)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7550,
+   "nowa": 7660,
+   "roznica": 110,
+   "naglowek": 7660
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7920,
+   "nowa": 8030,
+   "roznica": 110,
+   "naglowek": 8030
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7920,
+   "nowa": 8030,
+   "roznica": 110,
+   "naglowek": 8030
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)",
+   "rodzaj": "pc",
+   "sklep": "morele",
+   "stara": 7940,
+   "nowa": 8050,
+   "roznica": 110,
+   "naglowek": 8050
   }
  ],
  "pros_cen_zsynchronizowane": [
   {
+   "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Hunter 2",
+   "bylo": "6638",
+   "jest": "6838"
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 750W, Signum M30",
+   "bylo": "6588",
+   "jest": "6788"
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB",
+   "bylo": "7088",
+   "jest": "7288"
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 850W, Pano PZ130R",
+   "bylo": "6668",
+   "jest": "6868"
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
+   "bylo": "6368",
+   "jest": "6568"
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
+   "bylo": "6188",
+   "jest": "6388"
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 225F, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 650W, Hunter 2 ARGB",
+   "bylo": "6538",
+   "jest": "6738"
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 650W, Exo ARGB",
+   "bylo": "7438",
+   "jest": "7638"
+  },
+  {
+   "nazwa": "Zestaw | Ryzen 7 7700, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 650W, CH160 Plus",
+   "bylo": "7138",
+   "jest": "7338"
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 245Kf, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "bylo": "7949",
+   "jest": "8149"
+  },
+  {
+   "nazwa": "Zestaw | Intel Ultra 5 250Kf, RX 9070 GRE 12GB, 16GB DDR5, 500GB SSD, 850W, Pano 130 ARGB",
+   "bylo": "7989",
+   "jest": "8189"
+  },
+  {
    "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
-   "bylo": "7890",
-   "jest": "8000"
+   "bylo": "8000",
+   "jest": "8100"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (2)",
+   "bylo": "6900",
+   "jest": "7090"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
+   "bylo": "6920",
+   "jest": "7110"
   },
   {
    "nazwa": "Morele | Ryzen 5 7500F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
-   "bylo": "6840",
-   "jest": "6950"
+   "bylo": "6950",
+   "jest": "7050"
   },
   {
    "nazwa": "Morele | Ryzen 5 9600X, RTX 5060 8GB, 16GB DDR5, 512GB SSD (4)",
-   "bylo": "6950",
-   "jest": "7050"
+   "bylo": "7050",
+   "jest": "7150"
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (3)",
+   "bylo": "7010",
+   "jest": "7200"
+  },
+  {
+   "nazwa": "Morele | Core i5-14400F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (4)",
+   "bylo": "6900",
+   "jest": "7090"
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 1TB SSD (2)",
+   "bylo": "6500",
+   "jest": "6700"
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (4)",
+   "bylo": "6880",
+   "jest": "7080"
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 225F, RTX 5050 8GB, 16GB DDR5, 2TB SSD (5)",
+   "bylo": "7040",
+   "jest": "7230"
+  },
+  {
+   "nazwa": "Morele | Core Ultra 5 245KF, RTX 5050 8GB, 16GB DDR5, 1TB SSD",
+   "bylo": "6600",
+   "jest": "6790"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
+   "bylo": "6850",
+   "jest": "6960"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (3)",
+   "bylo": "6740",
+   "jest": "6840"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
+   "bylo": "7390",
+   "jest": "7490"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (4)",
+   "bylo": "7280",
+   "jest": "7380"
+  },
+  {
+   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 512GB SSD",
+   "bylo": "6570",
+   "jest": "6670"
   }
  ],
  "zmiany_sprzedawcow": [
   {
-   "nazwa": "Samsung Odyssey G6 LS27FG602EUXEN",
-   "sprzedawcy": {
-    "mediamarkt": "Adex PL"
-   }
-  },
-  {
    "nazwa": "AOC Q27G4ZR",
    "sprzedawcy": {
-    "mediamarkt": "Action S.A. PL"
+    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
    }
   },
   {
-   "nazwa": "Samsung Odyssey G6 LS27HG612SUXEN",
+   "nazwa": "Gigabyte MO27Q2A Ice",
    "sprzedawcy": {
     "mediamarkt": "MORELE.NET SP. Z O.O. PL"
    }
   },
   {
-   "nazwa": "AOC Q27G4SDR",
-   "sprzedawcy": {
-    "mediamarkt": "Mirapol Next"
-   }
-  },
-  {
-   "nazwa": "ASUS TUF Gaming VG259QMR5A",
-   "sprzedawcy": {
-    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
-   }
-  },
-  {
-   "nazwa": "AOC G4CQ32VE",
-   "sprzedawcy": {
-    "mediamarkt": "Action S.A. PL"
-   }
-  },
-  {
-   "nazwa": "AOC Monitor AOC LED 27 27B3HA2",
-   "sprzedawcy": {
-    "mediamarkt": "Action S.A. PL"
-   }
-  },
-  {
-   "nazwa": "Philips 1000 series24E1N1100A/00",
-   "sprzedawcy": {
-    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
-   }
-  },
-  {
-   "nazwa": "iiyama G-Master GB3261UHSCP-B1 RedEagle",
-   "sprzedawcy": {}
-  },
-  {
-   "nazwa": "MSI MAG 272F X24",
+   "nazwa": "Samsung Odyssey G6 OLED LS27FG602SUXEN",
    "sprzedawcy": {
     "mediamarkt": "Electronic Shops PL"
    }
   },
   {
-   "nazwa": "Samsung OdysseyG60F",
+   "nazwa": "Lenovo 27Q-10 26.5 2xHDMI, DP",
    "sprzedawcy": {
-    "mediamarkt": "Adex PL"
+    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
    }
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
+   "nazwa": "ASUS TUF Gaming VG279QM5F",
+   "sprzedawcy": {
+    "mediamarkt": "Action S.A. PL"
+   }
+  },
+  {
+   "nazwa": "iiyama G-Master GB3290QSU-B1 Gold Phoenix",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
+   "nazwa": "iiyama G-Master GB2771HSU-B1 Red Eagle",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
+   "nazwa": "iiyama G-Master GB3295QSU-B1 Gold Phoenix",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (3)",
+   "nazwa": "Samsung Essential G3 LS24HG310EUXEN",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
+   "nazwa": "Philips 1000 series24E1N1100A/00",
+   "sprzedawcy": {
+    "mediamarkt": "Action S.A. PL"
+   }
+  },
+  {
+   "nazwa": "iiyama G-Master GB2591HSU-B1 Gold Phoenix",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (4)",
+   "nazwa": "iiyama G-Master GB2771UHSU-B1 Red Eagle",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 512GB SSD",
+   "nazwa": "Philips 24M2N3201PL/00 - Panel Fast",
+   "sprzedawcy": {
+    "mediamarkt": "MORELE.NET SP. Z O.O. PL"
+   }
+  },
+  {
+   "nazwa": "Morele | Core Ultra 7 265KF, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (2)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (2)",
+   "nazwa": "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (8)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (2)",
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (3)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 512GB SSD (2)",
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (4)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (3)",
    "sprzedawcy": {}
   },
   {
-   "nazwa": "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)",
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (4)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (5)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (6)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (7)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (8)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (4)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (5)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (6)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (4)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (7)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (8)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (9)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (5)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+   "sprzedawcy": {}
+  },
+  {
+   "nazwa": "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (4)",
    "sprzedawcy": {}
   }
  ],
@@ -6663,20 +9380,20 @@
    "adresow": 3
   },
   "hardpc": {
-   "ok": 0,
-   "adresow": 560
+   "ok": 562,
+   "adresow": 562
   },
   "mediaexpert": {
    "ok": 0,
    "adresow": 19
   },
   "mediamarkt": {
-   "ok": 156,
-   "adresow": 158
+   "ok": 158,
+   "adresow": 160
   },
   "morele": {
-   "ok": 1580,
-   "adresow": 1580
+   "ok": 1607,
+   "adresow": 1607
   },
   "plugnplay": {
    "ok": 79,

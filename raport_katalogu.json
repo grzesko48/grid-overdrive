@@ -1,7 +1,102 @@
 {
- "katalog_pozycji": 900,
- "nasze_identyfikatory": 560,
+ "katalog_pozycji": 862,
+ "nasze_identyfikatory": 562,
  "zniknely": [
+  {
+   "id": "19237",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19238",
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19239",
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir (2)",
+   "wpisow": 1
+  },
+  {
+   "id": "19240",
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19242",
+   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19243",
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19244",
+   "nazwa": "Zestaw | Intel I7-14700KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19245",
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19246",
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "19262",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19263",
+   "nazwa": "Zestaw | Ryzen 5 7600, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19264",
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19265",
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19267",
+   "nazwa": "Zestaw | Ryzen 9 7900, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19268",
+   "nazwa": "Zestaw | Intel I5-14600KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19270",
+   "nazwa": "Zestaw | Intel Ultra 5 245KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19271",
+   "nazwa": "Zestaw | Intel Ultra 7 265KF, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "19277",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, ARX 700 ARGB (2)",
+   "wpisow": 1
+  },
+  {
+   "id": "19668",
+   "nazwa": "Zestaw | Ryzen 5 7600X, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
   {
    "id": "19716",
    "nazwa": "Zestaw | Ryzen 7 7700, RX 7700 XT 12GB, 32GB DDR5, 2TB SSD, 850W, Ventum 200 Solid",
@@ -30,6 +125,11 @@
   {
    "id": "20458",
    "nazwa": "Zestaw | Ryzen 7500f, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD, 850W, Exo ARGB",
+   "wpisow": 1
+  },
+  {
+   "id": "20472",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Exo ARGB",
    "wpisow": 1
   },
   {
@@ -153,6 +253,16 @@
    "wpisow": 1
   },
   {
+   "id": "22743",
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "wpisow": 1
+  },
+  {
+   "id": "22775",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R ARGB",
+   "wpisow": 1
+  },
+  {
    "id": "22859",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9060 XT 16GB, 32GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
    "wpisow": 1
@@ -160,6 +270,16 @@
   {
    "id": "25205",
    "nazwa": "Zestaw | Ryzen 5 8400F, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Atron",
+   "wpisow": 2
+  },
+  {
+   "id": "25209",
+   "nazwa": "Zestaw | Ryzen 5 8400F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron",
+   "wpisow": 2
+  },
+  {
+   "id": "25210",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron",
    "wpisow": 2
   },
   {
@@ -195,6 +315,11 @@
   {
    "id": "25457",
    "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 650W, P30 ARGB",
+   "wpisow": 2
+  },
+  {
+   "id": "25486",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 16GB DDR5, 500GB SSD, 650W, Atron (2)",
    "wpisow": 2
   },
   {
@@ -248,6 +373,11 @@
    "wpisow": 1
   },
   {
+   "id": "26200",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ",
+   "wpisow": 1
+  },
+  {
    "id": "26210",
    "nazwa": "Zestaw | Ryzen 5 9500F, RTX 5060 Ti 8GB, 32GB DDR5, 2TB SSD, 750W, Night Hunter",
    "wpisow": 1
@@ -298,6 +428,11 @@
    "wpisow": 1
   },
   {
+   "id": "26445",
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 850W, V100R",
+   "wpisow": 1
+  },
+  {
    "id": "26485",
    "nazwa": "Zestaw | Ryzen 5 9600X, RTX 5060 Ti 8GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
    "wpisow": 1
@@ -308,8 +443,33 @@
    "wpisow": 1
   },
   {
+   "id": "26621",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Flux Pro",
+   "wpisow": 1
+  },
+  {
    "id": "26639",
    "nazwa": "Zestaw | Ryzen 5 7500F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD, 650W, Signum 300 ARGB (5)",
+   "wpisow": 1
+  },
+  {
+   "id": "26640",
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Nadir",
+   "wpisow": 1
+  },
+  {
+   "id": "26674",
+   "nazwa": "Zestaw | Ryzen 7 9800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Night Hunter",
+   "wpisow": 1
+  },
+  {
+   "id": "26719",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 850W, Night Hunter",
+   "wpisow": 1
+  },
+  {
+   "id": "26758",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
    "wpisow": 1
   },
   {
@@ -318,8 +478,28 @@
    "wpisow": 1
   },
   {
+   "id": "26812",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 1TB SSD, 750W, Hunter 3",
+   "wpisow": 1
+  },
+  {
+   "id": "26849",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 16GB DDR5, 500GB SSD, 850W, Signum 300 ARGB",
+   "wpisow": 2
+  },
+  {
+   "id": "26868",
+   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Pano 130R PZ (2)",
+   "wpisow": 1
+  },
+  {
    "id": "26870",
    "nazwa": "Zestaw | Ryzen 7 7800X3D, RTX 5070 12GB, 32GB DDR5, 2TB SSD, 850W, Night Hunter",
+   "wpisow": 1
+  },
+  {
+   "id": "26906",
+   "nazwa": "Zestaw | Ryzen 7 7700, RX 9070 16GB, 32GB DDR5, 1TB SSD, 850W, Night Hunter",
    "wpisow": 1
   }
  ],
@@ -379,9 +559,15 @@
    "url": "https://sklep.hard-pc.pl/p26508,zestaw-ryzen-7-7800x3d-rtx-5070-12gb-32gb-ddr-1tb-ssd-850w-aquarius-8000.html"
   },
   {
+   "id": "26651",
+   "nazwa": "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 16GB DDR5, 500GB, 650W, Signum 300 ARGB",
+   "cena": 6619,
+   "url": "https://sklep.hard-pc.pl/p26651,zestaw-ryzen-5-7500x3d-rtx-5060-8gb-16gb-ddr5-500gb-650w-signum-300-argb.html"
+  },
+  {
    "id": "26748",
    "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
-   "cena": 6529,
+   "cena": 6729,
    "url": "https://sklep.hard-pc.pl/p26748,zestaw-ryzen-5-7500f-rtx-5060-ti-8gb-16gb-ddr5-1tb-ssd-650w-signum-300-argb.html"
   },
   {
@@ -399,19 +585,19 @@
   {
    "id": "26848",
    "nazwa": "Zestaw | Ryzen 5 7500F, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, Signum 300 ARGB",
-   "cena": 7419,
+   "cena": 7619,
    "url": "https://sklep.hard-pc.pl/p26848,zestaw-ryzen-5-7500f-rx-9070-gre-12gb-16gb-ddr5-1tb-ssd-750w-signum-300-argb.html"
   },
   {
-   "id": "26914",
-   "nazwa": "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Dan A3 Wood",
-   "cena": 11709,
-   "url": "https://sklep.hard-pc.pl/p26914,zestaw-ryzen-7-7800x3d-rx-9070-16gb-32gb-ddr5-2tb-ssd-850w-dan-a3-wood.html"
+   "id": "26873",
+   "nazwa": "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1000GB SSD, 650W, Pano 130 ARGB",
+   "cena": 6619,
+   "url": "https://sklep.hard-pc.pl/p26873,zestaw-ryzen-5-7500f-rtx-5060-ti-8gb-16gb-ddr5-1000gb-ssd-650w-pano-130-argb.html"
   },
   {
    "id": "26923",
    "nazwa": "Zestaw | Intel Ultra 5 250Kf, RTX 5060 8GB, 32GB DDR5, 1TB SSD, 650W, Ventum 200",
-   "cena": 7499,
+   "cena": 7699,
    "url": "https://sklep.hard-pc.pl/p26923,zestaw-intel-ultra-5-250kf-rtx-5060-8gb-32gb-ddr5-1tb-ssd-650w-ventum-200.html"
   }
  ]

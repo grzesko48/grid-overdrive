@@ -1,7 +1,9 @@
 {
  "dopisane": [
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB",
-  "Zestaw | Ryzen 7 7800X3D, RX 9070 GRE 12GB, 16GB DDR5, 1TB SSD, 750W, ARX 700 ARGB (custom: 32GB RAM)"
+  "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB",
+  "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 16GB DDR5, 500GB SSD, 650W, Signum 300 ARGB (custom: 32GB RAM)",
+  "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 500GB SSD, 16GB DDR5, 650W, Signum 300 ARGB",
+  "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 500GB SSD, 16GB DDR5, 650W, Signum 300 ARGB (custom: 32GB RAM)"
  ],
  "pominiete": [
   [
@@ -265,6 +267,10 @@
    "brak mocy zasilacza"
   ],
   [
+   "Zestaw | Ryzen 5 7500X3D, RTX 5060 8GB, 16GB DDR5, 500GB, 650W, Signum 300 ARGB",
+   "brak danych o dysku ani w tytule, ani w specyfikacji"
+  ],
+  [
    "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, 650W, Signum 300 ARGB",
    "towar niedostępny"
   ],
@@ -277,7 +283,7 @@
    "towar niedostępny"
   ],
   [
-   "Zestaw | Ryzen 7 7800X3D, RX 9070 16GB, 32GB DDR5, 2TB SSD, 850W, Dan A3 Wood",
+   "Zestaw | Ryzen 5 7500F, RTX 5060 Ti 8GB, 16GB DDR5, 1000GB SSD, 650W, Pano 130 ARGB",
    "towar niedostępny"
   ],
   [

@@ -1,21 +1,42 @@
 {
- "dopisane_monitory": [],
- "dopisane_pc": [
-  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (3)",
-  "Morele | Core i5-12400F, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (4)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (2)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (3)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 2TB SSD (4)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 16GB DDR5, 512GB SSD",
-  "Morele | Core i5-12400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (2)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 1TB SSD (2)",
-  "Morele | Core i5-12400F, RTX 5060 8GB, 32GB DDR5, 512GB SSD (2)",
-  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (8)",
-  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (9)",
-  "Morele | Core i5-14400F, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (10)"
+ "dopisane_monitory": [
+  "AG Neovo LA2704",
+  "AOC 24E4CW",
+  "Arozzi Nova 25 AZ-NO-25T1K400-WT",
+  "Philips 24M2N3201PL/00 - Panel Fast"
  ],
- "uzupelnione": [],
+ "dopisane_pc": [
+  "Morele | Core Ultra 7 265KF, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (2)",
+  "Morele | Ryzen 5 7600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (8)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (3)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 16GB DDR5, 512GB SSD (4)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 1TB SSD",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 1TB SSD (4)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (4)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (5)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (6)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (7)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 16GB, 32GB DDR5, 512GB SSD (8)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (4)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (5)",
+  "Morele | Ryzen 5 8400F, RX 9060 XT 8GB, 32GB DDR5, 512GB SSD (6)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 1TB SSD (3)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (4)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (5)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (7)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (8)",
+  "Morele | Ryzen 5 9600X, RX 9060 XT 16GB, 16GB DDR5, 512GB SSD (9)",
+  "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 1TB SSD (5)",
+  "Morele | Ryzen 7 7700, RX 9060 XT 16GB, 16GB DDR5, 2TB SSD (3)",
+  "Morele | Ryzen 7 7700, RX 9060 XT 8GB, 16GB DDR5, 2TB SSD (4)"
+ ],
+ "uzupelnione": [
+  [
+   "ASUS TUF Gaming VG279QM5F",
+   "mediamarkt"
+  ]
+ ],
  "konflikty": [],
  "pominiete": [
   [
@@ -24,80 +45,32 @@
   ],
   [
    "morele",
-   "limit pobrań (25 na sklep) — 613 adresów w następnych przebiegach"
-  ],
-  [
-   "https://mediamarkt.pl/pl/product/_monitor-lg-electronics-msd-34g630a-b-34-cale-864-cm-va-3440x1440-240hz-displ-czarny-166610333.html",
-   "przekątna 34\" poza zakresem 23.8–32\""
+   "limit pobrań (25 na sklep) — 632 adresów w następnych przebiegach"
   ],
   [
    "https://goblinpc.pl/product/widmo",
    "brak zdjęcia do pobrania zgodnie z robots.txt (adresów: 4, wszystkie zabronione)"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600287898/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600287980/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600287987/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600287969/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600288046/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-32-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600288050/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600287919/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-32-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600287922/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-14400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600287958/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-14400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600288030/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-14400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-windows-11-pro-600288038/",
-   "nieczytelna pamięć karty: '16 GB, 8 GB'"
-  ],
-  [
    "morele_pc",
-   "limit pobrań (25 na sklep) — 1112 adresów w następnych przebiegach"
+   "limit pobrań (25 na sklep) — 692 adresów w następnych przebiegach"
   ],
   [
-   "https://www.morele.net/komputer-altreo-game-gaming-core-i5-12400f-16-gb-rtx-5060-512-gb-m-2-pcie-windows-11-pro-600288407/",
-   "cena 6430 zł poniżej progu 6500 zł"
+   "https://www.morele.net/komputer-altreo-game-gaming-ryzen-5-7500f-16-gb-radeon-rx-9060-xt-512-gb-m-2-pcie-windows-11-pro-600296185/",
+   "cena 6420 zł poniżej progu 6500 zł"
   ]
  ],
  "sklepy": {
   "morele": {
-   "monitor": "lista 925, do sprawdzenia 638"
+   "monitor": "lista 944, do sprawdzenia 657"
   },
   "xkom": {
    "monitor": "lista 0, do sprawdzenia 0",
    "pc": "lista 0, do sprawdzenia 0"
   },
   "mediamarkt": {
-   "monitor": "lista 59, do sprawdzenia 2",
-   "pc": "lista 13, do sprawdzenia 0"
+   "monitor": "lista 63, do sprawdzenia 3",
+   "pc": "lista 12, do sprawdzenia 0"
   },
   "plugnplay": {
    "pc": "lista 71, do sprawdzenia 0"
@@ -106,7 +79,7 @@
    "pc": "lista 4, do sprawdzenia 1"
   },
   "morele_pc": {
-   "pc": "lista 1209, do sprawdzenia 1137"
+   "pc": "lista 819, do sprawdzenia 717"
   }
  }
 }
