@@ -569,6 +569,8 @@
  "morele_pc|https://www.morele.net/komputer-artrel-ryzen-7-8700f-32gb-rx-7600-1tb-m-2-pcie-windows-11-pro-600481131/": "cena 6099 zł poniżej progu 6500 zł",
  "morele_pc|https://www.morele.net/komputer-artrel-sirius-mini-argb-ryzen-5-7500f-32gb-rtx-5050-1tb-m-2-pcie-windows-11-pro-600481156/": "cena 6099 zł poniżej progu 6500 zł",
  "morele_pc|https://www.morele.net/komputer-artrel-sirius-mini-argb-ryzen-5-7500f-32gb-rtx-5060-1tb-m-2-pcie-windows-11-pro-600481121/": "cena 6499 zł poniżej progu 6500 zł",
+ "morele_pc|https://www.morele.net/komputer-asus-tuf-gaming-t500-mini-tower-core-5-210h-16gb-rtx-5060-512gb-m-2-pcie-windows-11-home-600417075/": "procesor bez reguły klasy: 'Intel Core 5 210H' — dopisz regułę w klasa_cpu()",
+ "morele_pc|https://www.morele.net/komputer-asus-tuf-gaming-t500mv-core-5-210h-32-gb-512-gb-w11-rtx-5060-t500mv-05210h202w-600011215/": "pamięć RAM w tytule (512 GB) różni się od specyfikacji (32 GB)",
  "morele_pc|https://www.morele.net/komputer-bsg-raptor-v21-core-i5-14400f-32gb-rtx-5060-1tb-m-2-pcie-windows-11-pro-15298322/": "brak pola „Moc” w specyfikacji",
  "morele_pc|https://www.morele.net/komputer-error-gaming-pc-core-i5-14400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575729/": "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków",
  "morele_pc|https://www.morele.net/komputer-error-gaming-pc-core-i5-14400f-16-gb-radeon-rx-9060-xt-1-tb-m-2-pcie-1-tb-ssd-windows-11-600575754/": "kilka pól dysku bez jednoznacznej pojemności w tytule — nie wiem, ile jest dysków",
